@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-11-30",
+  "retrieved_at": "2026-11-29T11:59:25+00:00",
+  "first_seen_at": "2026-11-29T11:59:25+00:00",
+  "last_changed_at": "2026-11-29T11:59:25+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "809d6ab03fc7a4340467b4fc8ac90310b0f154146067d28ef76d0aee9c1cd197",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-11-30",
+  "school_code": "114659",
+  "school_name": "市立麻豆國小",
+  "dishes": [
+    {
+      "name": "紫米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "馬鈴薯燉肉",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "塔香海茸豆包",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "薑絲小白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "麻油雞湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.kses.tn.edu.tw/index.php?period=2026-11-30",
+  "retrieved_at": "2026-11-29T11:58:27+00:00",
+  "first_seen_at": "2026-11-29T11:58:27+00:00",
+  "last_changed_at": "2026-11-29T11:58:27+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "55314a3261de7155d6bd4f6d8f386f2d4bbba89ca91fb1304533bdfed602428f",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-11-30",
+  "school_code": "114776",
+  "school_name": "市立崑山國小",
+  "dishes": [
+    {
+      "name": "麥片米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "白醬雞丁",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "西芹炒百頁",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "莧菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "白菜肉片湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
