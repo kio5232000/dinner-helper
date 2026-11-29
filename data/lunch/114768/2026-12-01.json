@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-01",
+  "retrieved_at": "2026-11-29T23:29:35+00:00",
+  "first_seen_at": "2026-11-29T23:29:35+00:00",
+  "last_changed_at": "2026-11-29T23:29:35+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "a25f95cc590120bac3bbeeecf62786e4af25ac8828dc1b89f0843a2d35da61ca",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-01",
+  "school_code": "114768",
+  "school_name": "市立新嘉國小",
+  "dishes": [
+    {
+      "name": "糙米飯",
+      "category": "主食",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409190389102592"
+    },
+    {
+      "name": "彩椒雞丁",
+      "category": "主菜",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1778722931092939"
+    },
+    {
+      "name": "蔥燒油腐",
+      "category": "副菜",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1779933983002863"
+    },
+    {
+      "name": "炒有機青松菜",
+      "category": "蔬菜",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1476672524334178"
+    },
+    {
+      "name": "三絲湯",
+      "category": "湯品",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1774679299026495"
+    },
+    {
+      "name": "橘子",
+      "category": "附餐",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1413182925234577"
+    }
+  ]
+}
