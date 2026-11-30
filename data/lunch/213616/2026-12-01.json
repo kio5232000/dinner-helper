@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-01",
+  "retrieved_at": "2026-11-30T12:17:24+00:00",
+  "first_seen_at": "2026-11-30T12:17:24+00:00",
+  "last_changed_at": "2026-11-30T12:17:24+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "3eb72f15f7bc1ae60f60b344a361d0007a499effa01fbbbc3d47c911f3c0bb47",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-01",
+  "school_code": "213616",
+  "school_name": "市立立人國小",
+  "dishes": [
+    {
+      "name": "麥片飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蒜泥肉片",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "紅蘿蔔炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機蔬菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "冬瓜排骨湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "鮮奶",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

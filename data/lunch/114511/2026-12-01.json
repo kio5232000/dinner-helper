@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-01",
+  "retrieved_at": "2026-11-30T12:17:37+00:00",
+  "first_seen_at": "2026-11-30T12:17:37+00:00",
+  "last_changed_at": "2026-11-30T12:17:37+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "22c3dec6375d047cfe50dc2788ddbf417156000b5b811fc244f0935e0233a9c2",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-01",
+  "school_code": "114511",
+  "school_name": "市立玉井國中",
+  "dishes": [
+    {
+      "name": "小米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蠔油雞腿丁",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "蜜汁豆干",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "炒有機小白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "海芽豆腐味噌湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "百香果",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

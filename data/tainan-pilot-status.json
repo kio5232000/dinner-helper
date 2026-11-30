@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-30T06:50:23+00:00",
+  "checked_at": "2026-11-30T12:18:15+00:00",
   "pilot_only": true,
   "checked_dates": [
-    "2026-11-30"
+    "2026-12-01"
   ],
   "results": [
     {
@@ -1026,8 +1026,16 @@
         "name": "進學國小",
         "date": "2026-12-01",
         "school_code": "213623",
-        "status": "unavailable",
-        "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-01"
+        "status": "ok",
+        "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-01",
+        "dishes": [
+          "燕麥飯",
+          "紅麴排骨",
+          "金菇豆腐",
+          "有機蔬菜",
+          "台南虱目魚皮湯"
+        ],
+        "first_seen_at": "2026-11-30T12:16:32+00:00"
       },
       {
         "name": "佳興國小",
@@ -1081,28 +1089,40 @@
         "date": "2026-12-01",
         "school_code": "213615",
         "status": "unavailable",
-        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-01"
+        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-01",
+        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
       },
       {
         "name": "新興國小",
         "date": "2026-12-01",
         "school_code": "213608",
-        "status": "unavailable",
-        "source_url": "https://www.sses.tn.edu.tw/index.php?period=2026-12-01"
+        "status": "ok",
+        "source_url": "https://www.sses.tn.edu.tw/index.php?period=2026-12-01",
+        "dishes": [
+          "米飯",
+          "醬爆干丁",
+          "蒸蛋",
+          "菇炒有機葉菜",
+          "紫菜魚丸湯",
+          "香蕉"
+        ],
+        "first_seen_at": "2026-11-30T12:16:59+00:00"
       },
       {
         "name": "成功國小",
         "date": "2026-12-01",
         "school_code": "213620",
         "status": "unavailable",
-        "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-01"
+        "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-01",
+        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
       },
       {
         "name": "大港國小",
         "date": "2026-12-01",
         "school_code": "213637",
         "status": "unavailable",
-        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-01"
+        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-01",
+        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
       },
       {
         "name": "崑山國小",
@@ -1124,8 +1144,17 @@
         "name": "楠西國小",
         "date": "2026-12-01",
         "school_code": "114638",
-        "status": "unavailable",
-        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-01"
+        "status": "ok",
+        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-01",
+        "dishes": [
+          "小米飯",
+          "蠔油雞腿丁",
+          "蜜汁豆干",
+          "炒有機小白菜",
+          "海芽豆腐味噌湯",
+          "百香果"
+        ],
+        "first_seen_at": "2026-11-30T12:17:12+00:00"
       },
       {
         "name": "大灣國小",
@@ -1163,15 +1192,33 @@
         "name": "日新國小",
         "date": "2026-12-01",
         "school_code": "213612",
-        "status": "unavailable",
-        "source_url": "https://www.zhes.tn.edu.tw/index.php?period=2026-12-01"
+        "status": "ok",
+        "source_url": "https://www.zhes.tn.edu.tw/index.php?period=2026-12-01",
+        "dishes": [
+          "米飯",
+          "醬爆干丁",
+          "蒸蛋",
+          "菇炒有機葉菜",
+          "紫菜魚丸湯",
+          "香蕉"
+        ],
+        "first_seen_at": "2026-11-30T12:17:21+00:00"
       },
       {
         "name": "立人國小",
         "date": "2026-12-01",
         "school_code": "213616",
-        "status": "unavailable",
-        "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-01"
+        "status": "ok",
+        "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-01",
+        "dishes": [
+          "麥片飯",
+          "蒜泥肉片",
+          "紅蘿蔔炒蛋",
+          "有機蔬菜",
+          "冬瓜排骨湯",
+          "鮮奶"
+        ],
+        "first_seen_at": "2026-11-30T12:17:24+00:00"
       },
       {
         "name": "大內國中",
@@ -1209,8 +1256,17 @@
         "name": "玉井國中",
         "date": "2026-12-01",
         "school_code": "114511",
-        "status": "unavailable",
-        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-01"
+        "status": "ok",
+        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-01",
+        "dishes": [
+          "小米飯",
+          "蠔油雞腿丁",
+          "蜜汁豆干",
+          "炒有機小白菜",
+          "海芽豆腐味噌湯",
+          "百香果"
+        ],
+        "first_seen_at": "2026-11-30T12:17:37+00:00"
       },
       {
         "name": "大橋國中",
@@ -1237,7 +1293,8 @@
         "date": "2026-12-01",
         "school_code": "114662",
         "status": "unavailable",
-        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-01"
+        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-01",
+        "last_check_note": "ValueError: No matching school/date lunch heading on this page"
       },
       {
         "name": "關廟國中",
@@ -1260,7 +1317,8 @@
         "date": "2026-12-01",
         "school_code": "213618",
         "status": "unavailable",
-        "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-01"
+        "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-01",
+        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
       },
       {
         "name": "安慶國小",
@@ -1314,7 +1372,8 @@
         "date": "2026-12-01",
         "school_code": "114501",
         "status": "unavailable",
-        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-01"
+        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-01",
+        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
       }
     ]
   },
