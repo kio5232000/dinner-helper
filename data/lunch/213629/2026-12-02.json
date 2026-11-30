@@ -1,0 +1,51 @@
+{
+  "source": "school_website",
+  "source_url": "https://schoolweb.tn.edu.tw/~aces_www/index.php?period=2026-12-02",
+  "retrieved_at": "2026-11-30T23:42:46+00:00",
+  "first_seen_at": "2026-11-30T23:42:46+00:00",
+  "last_changed_at": "2026-11-30T23:42:46+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "2ecd96e6868f0cd065b8ef5b2346632d2eb60875819f9bbde06a30878e25958f",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-02",
+  "school_code": "213629",
+  "school_name": "市立安慶國小",
+  "dishes": [
+    {
+      "name": "虱目魚粥",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "白玉虱目魚皮料",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "肉絲爆豆干",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "馬拉糕",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "清炒高麗菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "白玉虱目魚粥",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "三和豆奶",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

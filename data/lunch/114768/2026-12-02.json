@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-02",
+  "retrieved_at": "2026-11-30T23:41:30+00:00",
+  "first_seen_at": "2026-11-30T23:41:30+00:00",
+  "last_changed_at": "2026-11-30T23:41:30+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "3e97bc4f52599b6273823fa1bf48db998b49d512960e7b9296bc7175ffd0635c",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-02",
+  "school_code": "114768",
+  "school_name": "市立新嘉國小",
+  "dishes": [
+    {
+      "name": "白油麵",
+      "category": "主食",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1668558897020886"
+    },
+    {
+      "name": "滷蛋",
+      "category": "主菜",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1746072985010716"
+    },
+    {
+      "name": "炒有機黑葉白菜",
+      "category": "蔬菜",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1660890555069756"
+    },
+    {
+      "name": "香菇肉羹湯料",
+      "category": "湯品",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1776731179037347"
+    },
+    {
+      "name": "養樂多鮮乳",
+      "category": "附餐",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1772415996014007"
+    }
+  ]
+}
