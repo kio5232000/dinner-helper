@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-11-30",
+  "retrieved_at": "2026-11-30T06:49:16+00:00",
+  "first_seen_at": "2026-11-30T06:49:16+00:00",
+  "last_changed_at": "2026-11-30T06:49:16+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "a4557970519c24c93c437bd2b79fb85faac78aee21114d2f94ce5c1a6e378109",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-11-30",
+  "school_code": "213620",
+  "school_name": "市立中西區成功國小",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蒜泥肉片",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "番茄馬鈴薯",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "秀菇花椰菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "剝皮辣椒雞湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
