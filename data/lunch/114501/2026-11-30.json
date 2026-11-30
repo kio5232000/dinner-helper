@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-11-30",
+  "retrieved_at": "2026-11-30T02:05:59+00:00",
+  "first_seen_at": "2026-11-30T02:05:59+00:00",
+  "last_changed_at": "2026-11-30T02:05:59+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "f3622a4d72a9c94cf014fefcd358c3550724913a4da2a001ff916f7a80e46696",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-11-30",
+  "school_code": "114501",
+  "school_name": "市立仁德國中",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香雞翅",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "豆菊大黃瓜",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "炒蚵白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "豬腳湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "橘子",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
