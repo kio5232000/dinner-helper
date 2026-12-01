@@ -1,13 +1,13 @@
 {
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-01T02:51:58+00:00",
+  "generated_at": "2026-12-01T05:22:27+00:00",
   "target_date": "2026-12-01",
   "pilot_schools": 30,
   "current_and_next": {
     "2026-12-01": {
       "school_count": 30,
-      "available": 28,
-      "unavailable": 2,
+      "available": 30,
+      "unavailable": 0,
       "available_codes": [
         "114758",
         "213601",
@@ -20,6 +20,7 @@
         "114785",
         "213615",
         "213608",
+        "213620",
         "213637",
         "114776",
         "114638",
@@ -33,6 +34,7 @@
         "114543",
         "114662",
         "114504",
+        "213618",
         "213629",
         "114659",
         "114660",
@@ -106,8 +108,8 @@
     {
       "date": "2026-12-01",
       "observed_schools": 30,
-      "schools_with_menu_observed": 28,
-      "observation_rate_percent": 93.3,
+      "schools_with_menu_observed": 30,
+      "observation_rate_percent": 100.0,
       "last_observed_change_count": 1,
       "note": "Observed coverage only; not school-wide publishing reliability or attendance"
     }
@@ -218,8 +220,8 @@
       "level": "國小",
       "code": "213620",
       "observed_school_days": 5,
-      "menu_observed_days": 4,
-      "observed_rate_percent": 80.0
+      "menu_observed_days": 5,
+      "observed_rate_percent": 100.0
     },
     {
       "name": "大港國小",
@@ -344,8 +346,8 @@
       "level": "國小",
       "code": "213618",
       "observed_school_days": 5,
-      "menu_observed_days": 4,
-      "observed_rate_percent": 80.0
+      "menu_observed_days": 5,
+      "observed_rate_percent": 100.0
     },
     {
       "name": "安慶國小",

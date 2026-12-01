@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T02:51:58+00:00",
+  "checked_at": "2026-12-01T05:22:27+00:00",
   "pilot_only": true,
   "checked_dates": [
     "2026-12-01"
@@ -181,9 +181,17 @@
       "name": "成功國小",
       "date": "2026-12-01",
       "school_code": "213620",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-01",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "蕎麥飯",
+        "玉米炒蛋",
+        "木耳大黃瓜",
+        "有機蔬菜",
+        "日式茶壺湯",
+        "優酪乳"
+      ],
+      "first_seen_at": "2026-12-01T05:21:06+00:00"
     },
     {
       "name": "大港國小",
@@ -400,9 +408,17 @@
       "name": "開元國小",
       "date": "2026-12-01",
       "school_code": "213618",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-01",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "蕎麥飯",
+        "玉米炒蛋",
+        "木耳大黃瓜",
+        "有機蔬菜",
+        "日式茶壺湯",
+        "優酪乳"
+      ],
+      "first_seen_at": "2026-12-01T05:22:07+00:00"
     },
     {
       "name": "安慶國小",
@@ -646,9 +662,17 @@
         "name": "成功國小",
         "date": "2026-12-01",
         "school_code": "213620",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-01",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "蕎麥飯",
+          "玉米炒蛋",
+          "木耳大黃瓜",
+          "有機蔬菜",
+          "日式茶壺湯",
+          "優酪乳"
+        ],
+        "first_seen_at": "2026-12-01T05:21:06+00:00"
       },
       {
         "name": "大港國小",
@@ -865,9 +889,17 @@
         "name": "開元國小",
         "date": "2026-12-01",
         "school_code": "213618",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-01",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "蕎麥飯",
+          "玉米炒蛋",
+          "木耳大黃瓜",
+          "有機蔬菜",
+          "日式茶壺湯",
+          "優酪乳"
+        ],
+        "first_seen_at": "2026-12-01T05:22:07+00:00"
       },
       {
         "name": "安慶國小",
