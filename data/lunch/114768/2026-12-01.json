@@ -1,11 +1,11 @@
 {
   "source": "school_website",
   "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-01",
-  "retrieved_at": "2026-11-29T23:29:35+00:00",
+  "retrieved_at": "2026-12-01T02:49:43+00:00",
   "first_seen_at": "2026-11-29T23:29:35+00:00",
-  "last_changed_at": "2026-11-29T23:29:35+00:00",
-  "revision_count": 0,
-  "menu_fingerprint": "a25f95cc590120bac3bbeeecf62786e4af25ac8828dc1b89f0843a2d35da61ca",
+  "last_changed_at": "2026-12-01T02:49:43+00:00",
+  "revision_count": 1,
+  "menu_fingerprint": "0244f44538faacb713ad72848a803618bfd71a609caee0c624673449ccc6019e",
   "menu_options": [],
   "menu_scope_note": "",
   "date": "2026-12-01",
@@ -13,9 +13,9 @@
   "school_name": "市立新嘉國小",
   "dishes": [
     {
-      "name": "糙米飯",
+      "name": "藜麥飯",
       "category": "主食",
-      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409190389102592"
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1666153933052014"
     },
     {
       "name": "彩椒雞丁",

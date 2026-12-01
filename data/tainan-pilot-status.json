@@ -1,9 +1,8 @@
 {
-  "checked_at": "2026-11-30T23:43:01+00:00",
+  "checked_at": "2026-12-01T02:51:58+00:00",
   "pilot_only": true,
   "checked_dates": [
-    "2026-12-01",
-    "2026-12-02"
+    "2026-12-01"
   ],
   "results": [
     {
@@ -44,7 +43,7 @@
       "status": "ok",
       "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-01",
       "dishes": [
-        "糙米飯",
+        "藜麥飯",
         "彩椒雞丁",
         "蔥燒油腐",
         "炒有機青松菜",
@@ -150,9 +149,17 @@
       "name": "新南國小",
       "date": "2026-12-01",
       "school_code": "213615",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-01",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "糙米飯",
+        "打拋肉",
+        "焗烤蔬菜",
+        "有機菜",
+        "茶壺湯",
+        "光泉鮮奶"
+      ],
+      "first_seen_at": "2026-12-01T02:50:14+00:00"
     },
     {
       "name": "新興國小",
@@ -182,9 +189,17 @@
       "name": "大港國小",
       "date": "2026-12-01",
       "school_code": "213637",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-01",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "五穀飯",
+        "黑胡椒豬柳",
+        "螞蟻上樹",
+        "韭香豆芽",
+        "菜脯雞湯",
+        "香蕉"
+      ],
+      "first_seen_at": "2026-12-01T02:50:24+00:00"
     },
     {
       "name": "崑山國小",
@@ -493,7 +508,7 @@
         "status": "ok",
         "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-01",
         "dishes": [
-          "糙米飯",
+          "藜麥飯",
           "彩椒雞丁",
           "蔥燒油腐",
           "炒有機青松菜",
@@ -599,9 +614,17 @@
         "name": "新南國小",
         "date": "2026-12-01",
         "school_code": "213615",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-01",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "糙米飯",
+          "打拋肉",
+          "焗烤蔬菜",
+          "有機菜",
+          "茶壺湯",
+          "光泉鮮奶"
+        ],
+        "first_seen_at": "2026-12-01T02:50:14+00:00"
       },
       {
         "name": "新興國小",
@@ -631,9 +654,17 @@
         "name": "大港國小",
         "date": "2026-12-01",
         "school_code": "213637",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-01",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "五穀飯",
+          "黑胡椒豬柳",
+          "螞蟻上樹",
+          "韭香豆芽",
+          "菜脯雞湯",
+          "香蕉"
+        ],
+        "first_seen_at": "2026-12-01T02:50:24+00:00"
       },
       {
         "name": "崑山國小",
@@ -1040,8 +1071,7 @@
         "date": "2026-12-02",
         "school_code": "213615",
         "status": "unavailable",
-        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-02"
       },
       {
         "name": "新興國小",
@@ -1063,16 +1093,14 @@
         "date": "2026-12-02",
         "school_code": "213620",
         "status": "unavailable",
-        "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-02"
       },
       {
         "name": "大港國小",
         "date": "2026-12-02",
         "school_code": "213637",
         "status": "unavailable",
-        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-02"
       },
       {
         "name": "崑山國小",
@@ -1094,8 +1122,7 @@
         "date": "2026-12-02",
         "school_code": "114638",
         "status": "unavailable",
-        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-02"
       },
       {
         "name": "大灣國小",
@@ -1195,8 +1222,7 @@
         "date": "2026-12-02",
         "school_code": "114511",
         "status": "unavailable",
-        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-02"
       },
       {
         "name": "大橋國中",
@@ -1223,24 +1249,21 @@
         "date": "2026-12-02",
         "school_code": "114662",
         "status": "unavailable",
-        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: No matching school/date lunch heading on this page"
+        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-02"
       },
       {
         "name": "關廟國中",
         "date": "2026-12-02",
         "school_code": "114504",
         "status": "unavailable",
-        "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-02"
       },
       {
         "name": "開元國小",
         "date": "2026-12-02",
         "school_code": "213618",
         "status": "unavailable",
-        "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-02"
       },
       {
         "name": "安慶國小",
@@ -1295,8 +1318,7 @@
         "date": "2026-12-02",
         "school_code": "114501",
         "status": "unavailable",
-        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-02"
       }
     ]
   },
