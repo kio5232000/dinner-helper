@@ -1,11 +1,11 @@
 {
   "source": "school_website",
   "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-02",
-  "retrieved_at": "2026-11-30T23:41:28+00:00",
+  "retrieved_at": "2026-12-02T03:00:02+00:00",
   "first_seen_at": "2026-11-30T23:41:28+00:00",
-  "last_changed_at": "2026-11-30T23:41:28+00:00",
-  "revision_count": 0,
-  "menu_fingerprint": "a31a888a760482a1cf67429db6c1bae8f59d559f8d3a245080571d453e710f0f",
+  "last_changed_at": "2026-12-02T03:00:02+00:00",
+  "revision_count": 1,
+  "menu_fingerprint": "75ddbb069c56ed048517566980a56330521078ae372ad369f1b08be9b3079b59",
   "menu_options": [],
   "menu_scope_note": "",
   "date": "2026-12-02",
@@ -18,9 +18,9 @@
       "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409635540165503"
     },
     {
-      "name": "香酥魚",
+      "name": "香酥土魠魚",
       "category": "主菜",
-      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1571807973261705"
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1617076731331094"
     },
     {
       "name": "奶皇包",

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T00:20:17+00:00",
+  "checked_at": "2026-12-02T03:01:48+00:00",
   "pilot_only": true,
   "checked_dates": [
     "2026-12-02"
@@ -27,7 +27,7 @@
       "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-02",
       "dishes": [
         "細白麵",
-        "香酥魚",
+        "香酥土魠魚",
         "奶皇包",
         "炒小黃瓜",
         "土魠魚羹湯",
@@ -141,9 +141,16 @@
       "name": "新南國小",
       "date": "2026-12-02",
       "school_code": "213615",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-02",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "麵食",
+        "豆菜麵",
+        "杏胞菇油豆腐",
+        "堅果包",
+        "白菜魚餃湯"
+      ],
+      "first_seen_at": "2026-12-02T03:00:31+00:00"
     },
     {
       "name": "新興國小",
@@ -180,9 +187,16 @@
       "name": "大港國小",
       "date": "2026-12-02",
       "school_code": "213637",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-02",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "燕麥飯",
+        "咖哩豬燴飯",
+        "綠園雙菇",
+        "海帶味噌湯",
+        "養樂多鮮乳"
+      ],
+      "first_seen_at": "2026-12-02T03:00:40+00:00"
     },
     {
       "name": "崑山國小",
@@ -471,7 +485,7 @@
         "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-02",
         "dishes": [
           "細白麵",
-          "香酥魚",
+          "香酥土魠魚",
           "奶皇包",
           "炒小黃瓜",
           "土魠魚羹湯",
@@ -585,9 +599,16 @@
         "name": "新南國小",
         "date": "2026-12-02",
         "school_code": "213615",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "麵食",
+          "豆菜麵",
+          "杏胞菇油豆腐",
+          "堅果包",
+          "白菜魚餃湯"
+        ],
+        "first_seen_at": "2026-12-02T03:00:31+00:00"
       },
       {
         "name": "新興國小",
@@ -624,9 +645,16 @@
         "name": "大港國小",
         "date": "2026-12-02",
         "school_code": "213637",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-02",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "燕麥飯",
+          "咖哩豬燴飯",
+          "綠園雙菇",
+          "海帶味噌湯",
+          "養樂多鮮乳"
+        ],
+        "first_seen_at": "2026-12-02T03:00:40+00:00"
       },
       {
         "name": "崑山國小",
