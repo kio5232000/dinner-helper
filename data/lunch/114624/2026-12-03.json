@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-03",
+  "retrieved_at": "2026-12-02T13:20:49+00:00",
+  "first_seen_at": "2026-12-02T13:20:49+00:00",
+  "last_changed_at": "2026-12-02T13:20:49+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "0d75d995baf433144944bc4bb3ad72aeca9b3a0ff52fb57168c54530d8660e35",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-03",
+  "school_code": "114624",
+  "school_name": "市立大灣國小",
+  "dishes": [
+    {
+      "name": "五穀飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蝦仁蒸蛋",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "螞蟻上樹",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香大白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "當歸素膳湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "義美鮮奶",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
