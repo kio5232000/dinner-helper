@@ -1,11 +1,11 @@
 {
   "source": "school_website",
   "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-03",
-  "retrieved_at": "2026-12-02T13:19:52+00:00",
+  "retrieved_at": "2026-12-03T07:46:50+00:00",
   "first_seen_at": "2026-12-02T13:19:52+00:00",
-  "last_changed_at": "2026-12-02T13:19:52+00:00",
-  "revision_count": 0,
-  "menu_fingerprint": "a68ef1979186a3740049a11bff9c7d29cefaac3295f5ffe27fc35f90239429bc",
+  "last_changed_at": "2026-12-03T07:46:50+00:00",
+  "revision_count": 1,
+  "menu_fingerprint": "2b0fc6057ceacacb80a8039d157ccd5d3ebc07122085db923001a004fe6f69a5",
   "menu_options": [],
   "menu_scope_note": "",
   "date": "2026-12-03",
@@ -13,9 +13,9 @@
   "school_name": "市立新嘉國小",
   "dishes": [
     {
-      "name": "紫米飯",
+      "name": "糙米飯",
       "category": "主食",
-      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1418867391211737"
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1409190389102592"
     },
     {
       "name": "薑汁燒肉",

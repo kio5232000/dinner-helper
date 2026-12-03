@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-03T05:33:59+00:00",
+  "generated_at": "2026-12-03T07:49:03+00:00",
   "target_date": "2026-12-03",
   "pilot_schools": 30,
   "current_and_next": {
@@ -87,7 +87,7 @@
       "observed_schools": 30,
       "schools_with_menu_observed": 29,
       "observation_rate_percent": 96.7,
-      "last_observed_change_count": 2,
+      "last_observed_change_count": 3,
       "note": "Observed coverage only; not school-wide publishing reliability or attendance"
     }
   ],
