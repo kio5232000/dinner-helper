@@ -1,11 +1,11 @@
 {
   "source": "school_website",
   "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-03",
-  "retrieved_at": "2026-12-03T00:40:02+00:00",
+  "retrieved_at": "2026-12-03T03:15:36+00:00",
   "first_seen_at": "2026-12-03T00:40:02+00:00",
-  "last_changed_at": "2026-12-03T00:40:02+00:00",
-  "revision_count": 0,
-  "menu_fingerprint": "2a8a0badb71d6770dae45cc41542e165957445b378e4b7e37d1c34089fd4978a",
+  "last_changed_at": "2026-12-03T03:15:36+00:00",
+  "revision_count": 1,
+  "menu_fingerprint": "b5f3e16d8b4970b07ae4d0b48abb5cdbd8da4295bbf95c9506a675c5dcefcfb2",
   "menu_options": [],
   "menu_scope_note": "",
   "date": "2026-12-03",
@@ -38,9 +38,9 @@
       "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1414633662431781"
     },
     {
-      "name": "優酪乳",
+      "name": "簡單點優酪乳",
       "category": "附餐",
-      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1442987059235985"
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1794180215061597"
     }
   ]
 }
