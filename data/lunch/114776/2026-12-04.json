@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.kses.tn.edu.tw/index.php?period=2026-12-04",
+  "retrieved_at": "2026-12-03T13:27:41+00:00",
+  "first_seen_at": "2026-12-03T13:27:41+00:00",
+  "last_changed_at": "2026-12-03T13:27:41+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "57e45a52432315645ef78ad96959d57975054cb128b17e02a2e317673e93923f",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-04",
+  "school_code": "114776",
+  "school_name": "市立崑山國小",
+  "dishes": [
+    {
+      "name": "粥",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "海產粥配料",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "高麗菜炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "起司包子",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "豆皮拌菠菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "甜柿",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

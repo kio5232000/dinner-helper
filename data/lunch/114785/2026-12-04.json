@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-04",
+  "retrieved_at": "2026-12-03T13:27:17+00:00",
+  "first_seen_at": "2026-12-03T13:27:17+00:00",
+  "last_changed_at": "2026-12-03T13:27:17+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "0932d99cbd82820a7443ae5e71fdc26ad3099b1e349f4aa9dd9dcf23ac155a3f",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-04",
+  "school_code": "114785",
+  "school_name": "市立紅瓦厝國小",
+  "dishes": [
+    {
+      "name": "芝麻飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "茄汁雞丁",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "客家冬瓜小菊",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "雙花菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "海芽蛋花湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-04",
+  "retrieved_at": "2026-12-03T13:28:07+00:00",
+  "first_seen_at": "2026-12-03T13:28:07+00:00",
+  "last_changed_at": "2026-12-03T13:28:07+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "cbb4a3f12bec7d4a24eda44ba867098f5ebb5028456fd127d5564ad1a943d1ab",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-04",
+  "school_code": "114522",
+  "school_name": "市立大內國中",
+  "dishes": [
+    {
+      "name": "地瓜飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蔬炒豆腸",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "紅蘿蔔炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機小松菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "虱目魚柳湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
