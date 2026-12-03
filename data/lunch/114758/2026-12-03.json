@@ -1,11 +1,11 @@
 {
   "source": "school_website",
   "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-03",
-  "retrieved_at": "2026-12-02T13:19:46+00:00",
+  "retrieved_at": "2026-12-03T05:31:47+00:00",
   "first_seen_at": "2026-12-02T13:19:46+00:00",
-  "last_changed_at": "2026-12-02T13:19:46+00:00",
-  "revision_count": 0,
-  "menu_fingerprint": "cb886c3992f6d68fee9bf42112938add8924739c9b041d10e54063e454d766e4",
+  "last_changed_at": "2026-12-03T05:31:47+00:00",
+  "revision_count": 1,
+  "menu_fingerprint": "78c06dc8e79ab00d3d9ecc6c636065446ebcf1bed7c40698da19aed974438e6c",
   "menu_options": [],
   "menu_scope_note": "",
   "date": "2026-12-03",
@@ -23,9 +23,9 @@
       "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1681367975094467"
     },
     {
-      "name": "柴香冬瓜",
+      "name": "鮮蔬燴冬瓜",
       "category": "副菜",
-      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1630976546396482"
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796265038001728"
     },
     {
       "name": "蒜香菠菜",
