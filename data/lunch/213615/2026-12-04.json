@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-04",
+  "retrieved_at": "2026-12-04T00:26:47+00:00",
+  "first_seen_at": "2026-12-04T00:26:47+00:00",
+  "last_changed_at": "2026-12-04T00:26:47+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "0f8224c3698cf848bc308578e6badce16c9de48ed19495b09e136f3530926420",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-04",
+  "school_code": "213615",
+  "school_name": "市立新南國小",
+  "dishes": [
+    {
+      "name": "糙米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "砂鍋鴨",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "黃瓜肉羹",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "塔香海絨",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "蘿蔔貢丸湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-04",
+  "retrieved_at": "2026-12-04T00:28:07+00:00",
+  "first_seen_at": "2026-12-04T00:28:07+00:00",
+  "last_changed_at": "2026-12-04T00:28:07+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "7fca8c413cb29c4249f60a2db9c799996237a4258a7a1c79ce7dd7a84482bad9",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-04",
+  "school_code": "114501",
+  "school_name": "市立仁德國中",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "豆瓣魚丁",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "麻香豆干",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "清炒蚵白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "檸檬冬瓜茶",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
