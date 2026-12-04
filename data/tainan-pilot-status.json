@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T00:28:12+00:00",
+  "checked_at": "2026-12-04T02:56:20+00:00",
   "pilot_only": true,
   "checked_dates": [
     "2026-12-04"
@@ -193,9 +193,16 @@
       "name": "大港國小",
       "date": "2026-12-04",
       "school_code": "213637",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-04",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "米飯",
+        "麻油雞",
+        "豆干菇菇肉絲",
+        "蒜香青江菜",
+        "玉米蛋花湯"
+      ],
+      "first_seen_at": "2026-12-04T02:55:06+00:00"
     },
     {
       "name": "崑山國小",
@@ -649,9 +656,16 @@
         "name": "大港國小",
         "date": "2026-12-04",
         "school_code": "213637",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-04",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "米飯",
+          "麻油雞",
+          "豆干菇菇肉絲",
+          "蒜香青江菜",
+          "玉米蛋花湯"
+        ],
+        "first_seen_at": "2026-12-04T02:55:06+00:00"
       },
       {
         "name": "崑山國小",
