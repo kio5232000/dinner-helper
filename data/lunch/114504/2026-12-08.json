@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-08",
+  "retrieved_at": "2026-12-06T23:31:00+00:00",
+  "first_seen_at": "2026-12-06T23:31:00+00:00",
+  "last_changed_at": "2026-12-06T23:31:00+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "3023b83c49dbcf0337b834d88ccf3e9fb4babb1956c54270eb676a8b7fa019b2",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-08",
+  "school_code": "114504",
+  "school_name": "市立關廟國中",
+  "dishes": [
+    {
+      "name": "白飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "樹子蒸魚",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "炒海茸",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機高麗菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "紫菜蛋花湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "水果",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

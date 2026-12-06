@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-08",
+  "retrieved_at": "2026-12-06T23:29:50+00:00",
+  "first_seen_at": "2026-12-06T23:29:50+00:00",
+  "last_changed_at": "2026-12-06T23:29:50+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "da43032b2c2fb7becd8e908f987715aa482984f0ced15c402ecf88f9d2004d0b",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-08",
+  "school_code": "213518",
+  "school_name": "市立崇明國中",
+  "dishes": [
+    {
+      "name": "緩升糖高纖飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "高鈣咖哩雞腿",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "護眼乳酪彩蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "增高魚蝦菠菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "增肌味噌魚湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
