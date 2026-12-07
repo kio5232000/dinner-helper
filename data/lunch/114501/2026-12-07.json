@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-07",
+  "retrieved_at": "2026-12-07T02:02:19+00:00",
+  "first_seen_at": "2026-12-07T02:02:19+00:00",
+  "last_changed_at": "2026-12-07T02:02:19+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "45f7fe2c84835c64f72bf6a63a4426f0baed2d8157a4aec44779d896ec325ed7",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-07",
+  "school_code": "114501",
+  "school_name": "市立仁德國中",
+  "dishes": [
+    {
+      "name": "地瓜飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "可樂豬腳",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "油蔥豆薯絲",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "黑葉白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "南瓜湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "葡萄",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
