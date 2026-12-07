@@ -1,11 +1,11 @@
 {
   "source": "school_website",
   "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
-  "retrieved_at": "2026-12-06T11:58:13+00:00",
+  "retrieved_at": "2026-12-07T04:34:44+00:00",
   "first_seen_at": "2026-12-06T11:58:13+00:00",
-  "last_changed_at": "2026-12-06T11:58:13+00:00",
-  "revision_count": 0,
-  "menu_fingerprint": "be17536f28f131f8fefe523d447b99f9884778dee5b6f6c0ec7400bfec5119c8",
+  "last_changed_at": "2026-12-07T04:34:44+00:00",
+  "revision_count": 1,
+  "menu_fingerprint": "b7750e25bb5b1c99da9b0491770240603b1b6dbdb72718aedf37da9c53e598af",
   "menu_options": [],
   "menu_scope_note": "",
   "date": "2026-12-07",
@@ -33,9 +33,9 @@
       "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1739503649001546"
     },
     {
-      "name": "絲瓜麵線湯",
+      "name": "絲瓜湯",
       "category": "湯品",
-      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1414551287253965"
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1412647053109750"
     }
   ]
 }
