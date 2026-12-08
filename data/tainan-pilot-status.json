@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T17:04:28+00:00",
+  "checked_at": "2026-12-08T22:27:40+00:00",
   "pilot_only": true,
   "checked_dates": [
     "2026-12-09",
@@ -56,6 +56,7 @@
       "school_code": "114734",
       "status": "ok",
       "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-09",
+      "last_check_note": "ValueError: No matching school/date lunch heading on this page",
       "dishes": [
         "米飯",
         "筍仔粥",
@@ -482,6 +483,7 @@
         "school_code": "114734",
         "status": "ok",
         "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-09",
+        "last_check_note": "ValueError: No matching school/date lunch heading on this page",
         "dishes": [
           "米飯",
           "筍仔粥",
