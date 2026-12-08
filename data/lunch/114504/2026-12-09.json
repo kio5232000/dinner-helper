@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-09",
+  "retrieved_at": "2026-12-08T11:18:42+00:00",
+  "first_seen_at": "2026-12-08T11:18:42+00:00",
+  "last_changed_at": "2026-12-08T11:18:42+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "07c73fd9e7966c511f2bc51d07d70d079e4c6cb49396900221236bdedee32cad",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-09",
+  "school_code": "114504",
+  "school_name": "市立關廟國中",
+  "dishes": [
+    {
+      "name": "白飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "滷筍乾麵輪",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "洋蔥炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機青松菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "魚皮湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

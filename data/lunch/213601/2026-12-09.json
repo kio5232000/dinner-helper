@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-09",
+  "retrieved_at": "2026-12-08T11:16:53+00:00",
+  "first_seen_at": "2026-12-08T11:16:53+00:00",
+  "last_changed_at": "2026-12-08T11:16:53+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "ff6f086732478be286eb6d938dd5d608ccf793893af21767092bc77e4e8bb36b",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-09",
+  "school_code": "213601",
+  "school_name": "市立東區勝利國小",
+  "dishes": [
+    {
+      "name": "沙拉麵包",
+      "category": "主食",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1584516574318181"
+    },
+    {
+      "name": "雞茸玉米粥",
+      "category": "主菜",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1550650447249093"
+    },
+    {
+      "name": "絞肉豇豆",
+      "category": "副菜",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1796598445079216"
+    },
+    {
+      "name": "什錦沙拉",
+      "category": "蔬菜",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1555467777221443"
+    },
+    {
+      "name": "橘子",
+      "category": "附餐",
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1478756116350169"
+    }
+  ]
+}
