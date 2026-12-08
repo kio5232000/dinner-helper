@@ -1,11 +1,11 @@
 {
   "source": "school_website",
   "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-08",
-  "retrieved_at": "2026-12-06T23:29:36+00:00",
+  "retrieved_at": "2026-12-08T00:30:49+00:00",
   "first_seen_at": "2026-12-06T23:29:36+00:00",
-  "last_changed_at": "2026-12-06T23:29:36+00:00",
-  "revision_count": 0,
-  "menu_fingerprint": "c1b8e6dffd3cfedc3e04fe1225781baef4bcfd2c2fa4dbc38321817e973877dc",
+  "last_changed_at": "2026-12-08T00:30:49+00:00",
+  "revision_count": 1,
+  "menu_fingerprint": "2372e1eea1672537dd4f8b0df8702c5af0fb10384465e3fe0642741b16947d41",
   "menu_options": [],
   "menu_scope_note": "",
   "date": "2026-12-08",
@@ -28,9 +28,9 @@
       "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1414131518200005"
     },
     {
-      "name": "高麗菜豆皮",
+      "name": "炒大陸A菜",
       "category": "蔬菜",
-      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1459486183300259"
+      "photo_url": "https://fatraceschool.k12ea.gov.tw/dish/pic/1586220866302321"
     },
     {
       "name": "豆薯蛋花湯",

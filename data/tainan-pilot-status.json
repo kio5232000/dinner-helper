@@ -1,890 +1,474 @@
 {
-  "checked_at": "2026-12-07T06:52:12+00:00",
+  "checked_at": "2026-12-08T00:32:36+00:00",
   "pilot_only": true,
   "checked_dates": [
-    "2026-12-07"
+    "2026-12-08"
   ],
   "results": [
     {
       "name": "柳營國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114758",
       "status": "ok",
-      "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
+      "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-08",
       "dishes": [
-        "小米飯",
-        "咖哩豬肉",
-        "魯時蔬",
-        "有機小芥菜",
-        "絲瓜湯"
+        "白飯",
+        "香菇栗子豆干",
+        "番茄炒蛋",
+        "有機青油菜",
+        "冬瓜魚皮湯",
+        "福樂自然零優酪乳"
       ],
-      "first_seen_at": "2026-12-06T11:58:13+00:00"
+      "first_seen_at": "2026-12-06T23:29:29+00:00"
     },
     {
       "name": "勝利國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213601",
       "status": "ok",
-      "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
+      "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-08",
       "dishes": [
-        "小米飯",
-        "梅乾扣肉",
-        "扁魚白菜",
+        "糙米飯",
+        "梅子雞",
+        "紅蘿蔔炒蛋",
         "有機蔬菜",
-        "馬鈴薯雞湯"
+        "味噌豆腐湯"
       ],
-      "first_seen_at": "2026-12-06T23:27:16+00:00"
+      "first_seen_at": "2026-12-06T23:29:32+00:00"
     },
     {
       "name": "新嘉國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114768",
       "status": "ok",
-      "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
+      "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-08",
       "dishes": [
-        "紫米飯",
-        "蔥油雞",
-        "茄汁年糕",
-        "炒有機小白菜",
-        "鮮菇肉絲湯"
+        "燕麥飯",
+        "海結燒肉",
+        "香菇蒸蛋",
+        "蒜香油菜",
+        "蘿蔔排骨湯",
+        "橘子"
       ],
-      "first_seen_at": "2026-12-06T11:58:18+00:00"
+      "first_seen_at": "2026-12-06T23:29:33+00:00"
     },
     {
       "name": "新生國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114734",
       "status": "ok",
-      "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
+      "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-08",
       "dishes": [
-        "紅藜飯",
-        "山藥滷肉",
-        "大黃瓜炒菇",
+        "糙米飯",
+        "海結燒雞",
+        "玉米炒蛋",
         "炒大陸A菜",
-        "紫菜魚丸湯",
-        "時令水果"
+        "豆薯蛋花湯",
+        "乳飲品"
       ],
-      "first_seen_at": "2026-12-06T11:58:20+00:00"
+      "first_seen_at": "2026-12-06T23:29:36+00:00"
     },
     {
       "name": "崇明國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213640",
       "status": "ok",
-      "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
+      "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-08",
       "dishes": [
-        "胚芽飯",
-        "高昇排骨",
-        "毛豆豆乾",
-        "高麗菜炒紅蘿蔔",
-        "小白菜魚丸湯",
-        "甜柿"
+        "緩升糖高纖飯",
+        "高鈣咖哩雞腿",
+        "護眼乳酪彩蛋",
+        "增高魚蝦菠菜",
+        "增肌味噌魚湯"
       ],
-      "first_seen_at": "2026-12-06T11:58:23+00:00"
+      "first_seen_at": "2026-12-06T23:29:38+00:00"
     },
     {
       "name": "進學國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213623",
       "status": "ok",
-      "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "炒麵",
-        "烤雞腿",
-        "茶葉蛋",
-        "冬瓜檸檬愛玉甜湯",
-        "香蕉"
+        "糙米飯",
+        "打拋豬",
+        "紅蘿蔔炒蛋",
+        "有機蔬菜",
+        "味噌蔬菜豆腐湯"
       ],
-      "first_seen_at": "2026-12-06T11:58:25+00:00"
+      "first_seen_at": "2026-12-06T23:29:40+00:00"
     },
     {
       "name": "佳興國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114669",
       "status": "ok",
-      "source_url": "https://www.jsps.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.jsps.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "燕麥飯",
-        "南瓜肉燥",
-        "紅蘿蔔炒蛋",
-        "有機奶油白菜",
-        "菱角排骨湯",
-        "橘子"
+        "白米飯",
+        "香酥孜然鯛魚",
+        "醬燒豆乾米血",
+        "有機油菜",
+        "高麗菜金針菇湯",
+        "翠菓子綜合堅果"
       ],
-      "first_seen_at": "2026-12-06T11:58:33+00:00"
+      "first_seen_at": "2026-12-06T23:29:47+00:00"
     },
     {
       "name": "崇明國中",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213518",
       "status": "ok",
-      "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "胚芽飯",
-        "高昇排骨",
-        "毛豆豆乾",
-        "高麗菜炒紅蘿蔔",
-        "小白菜魚丸湯",
-        "甜柿"
+        "緩升糖高纖飯",
+        "高鈣咖哩雞腿",
+        "護眼乳酪彩蛋",
+        "增高魚蝦菠菜",
+        "增肌味噌魚湯"
       ],
-      "first_seen_at": "2026-12-06T11:58:35+00:00"
+      "first_seen_at": "2026-12-06T23:29:50+00:00"
     },
     {
       "name": "紅瓦厝國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114785",
       "status": "ok",
-      "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "小米飯",
-        "紅燒肉角",
-        "香炒三絲",
-        "有機小松菜",
-        "山藥枸杞雞湯"
+        "白飯",
+        "咖哩雞丁",
+        "筍絲炒蛋",
+        "三色高麗菜",
+        "大瓜魚丸湯",
+        "全脂保久乳"
       ],
-      "first_seen_at": "2026-12-06T11:58:40+00:00"
+      "first_seen_at": "2026-12-06T23:29:54+00:00"
     },
     {
       "name": "新南國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213615",
-      "status": "unavailable",
-      "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-07",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "status": "ok",
+      "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-08",
+      "dishes": [
+        "糯米飯",
+        "麻油雞飯配料",
+        "三色豆乾丁",
+        "有機青江",
+        "菱角排骨湯",
+        "洋香瓜"
+      ],
+      "first_seen_at": "2026-12-08T00:31:12+00:00"
     },
     {
       "name": "新興國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213608",
       "status": "ok",
-      "source_url": "https://www.sses.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.sses.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
         "米飯",
-        "香干毛豆",
-        "黑胡椒蔬菜",
-        "有機葉菜",
-        "麻油湯"
+        "滷花生豬腳",
+        "雞絲小瓜",
+        "韭香芽菜",
+        "白菜魚湯",
+        "水果"
       ],
-      "first_seen_at": "2026-12-06T11:58:48+00:00"
+      "first_seen_at": "2026-12-06T23:30:07+00:00"
     },
     {
       "name": "成功國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213620",
       "status": "ok",
-      "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "米飯",
-        "薑汁燒肉",
-        "肉末粉絲煲",
-        "薑絲油菜",
-        "香菇雞湯"
+        "蕎麥飯",
+        "蘑菇豆包",
+        "咖哩洋芋",
+        "有機蔬菜",
+        "扁蒲魚丸湯",
+        "蘋果"
       ],
-      "first_seen_at": "2026-12-06T11:58:52+00:00"
+      "first_seen_at": "2026-12-06T23:30:10+00:00"
     },
     {
       "name": "大港國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213637",
-      "status": "ok",
-      "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-07",
-      "dishes": [
-        "小米飯",
-        "栗子燒肉",
-        "韓式泡菜起司年糕",
-        "燙有機荷葉白菜",
-        "珍珠冬瓜茶"
-      ],
-      "first_seen_at": "2026-12-07T02:01:12+00:00"
-    },
-    {
-      "name": "崑山國小",
-      "date": "2026-12-07",
-      "school_code": "114776",
-      "status": "ok",
-      "source_url": "https://www.kses.tn.edu.tw/index.php?period=2026-12-07",
-      "dishes": [
-        "麥片米飯",
-        "馬鈴薯燉肉",
-        "高麗菜炒豆干",
-        "青江菜",
-        "山藥雞湯",
-        "黑豆漿"
-      ],
-      "first_seen_at": "2026-12-06T11:58:58+00:00"
-    },
-    {
-      "name": "楠西國小",
-      "date": "2026-12-07",
-      "school_code": "114638",
       "status": "unavailable",
-      "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-08",
       "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
     {
+      "name": "崑山國小",
+      "date": "2026-12-08",
+      "school_code": "114776",
+      "status": "ok",
+      "source_url": "https://www.kses.tn.edu.tw/index.php?period=2026-12-08",
+      "dishes": [
+        "小米米飯",
+        "三杯雞丁",
+        "紅蘿蔔炒蛋",
+        "有機蔬菜2",
+        "紫菜蛋花湯",
+        "葡萄"
+      ],
+      "first_seen_at": "2026-12-06T23:30:15+00:00"
+    },
+    {
+      "name": "楠西國小",
+      "date": "2026-12-08",
+      "school_code": "114638",
+      "status": "ok",
+      "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-08",
+      "dishes": [
+        "黑米飯",
+        "醬燒雞丁(2)",
+        "赤珊瑚炒蛋",
+        "有機奶油白菜",
+        "冬瓜排骨湯",
+        "香蕉"
+      ],
+      "first_seen_at": "2026-12-08T00:31:29+00:00"
+    },
+    {
       "name": "大灣國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114624",
       "status": "ok",
-      "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "燕麥飯",
-        "肉骨茶軟小排",
-        "蟹黃豆腐",
-        "鴻喜花椰",
-        "養髮消腫湯",
-        "一番鮮保久乳"
+        "地瓜飯",
+        "薑母鴨",
+        "雙色燒賣",
+        "有機荷葉白菜",
+        "高纖蔬菜湯",
+        "甜柿"
       ],
-      "first_seen_at": "2026-12-06T11:59:05+00:00"
+      "first_seen_at": "2026-12-06T23:30:22+00:00"
     },
     {
       "name": "山上國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114635",
       "status": "ok",
-      "source_url": "https://www.sases.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.sases.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "米飯",
-        "青醬雞丁",
-        "馬鈴薯炒培根",
-        "香炒綠花菜",
-        "當歸湯",
-        "百香果"
+        "紫米飯",
+        "薑汁燒肉",
+        "麻婆豆腐",
+        "薑絲有機黑葉白菜",
+        "南瓜蔬菜湯",
+        "統一保久乳"
       ],
-      "first_seen_at": "2026-12-06T11:59:08+00:00"
+      "first_seen_at": "2026-12-06T23:30:24+00:00"
     },
     {
       "name": "日新國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213612",
       "status": "ok",
-      "source_url": "https://www.zhes.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.zhes.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
         "米飯",
-        "香干毛豆",
-        "黑胡椒蔬菜",
-        "有機葉菜",
-        "麻油湯"
+        "滷花生豬腳",
+        "雞絲小瓜",
+        "韭香芽菜",
+        "白菜魚湯",
+        "水果"
       ],
-      "first_seen_at": "2026-12-06T11:59:12+00:00"
+      "first_seen_at": "2026-12-06T23:30:27+00:00"
     },
     {
       "name": "立人國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213616",
       "status": "unavailable",
-      "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-08",
       "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
     {
       "name": "大內國中",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114522",
       "status": "ok",
-      "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "小米飯",
-        "回鍋肉",
-        "蒜香海帶根",
-        "蒜香花椰菜",
-        "枸杞蘿蔔雞湯",
-        "蘋果"
+        "紫米飯",
+        "茄汁洋蔥嫩雞",
+        "毛豆玉米筍",
+        "有機小芥菜",
+        "什錦火鍋湯",
+        "小番茄"
       ],
-      "first_seen_at": "2026-12-06T11:59:25+00:00"
+      "first_seen_at": "2026-12-06T23:30:38+00:00"
     },
     {
       "name": "新化國中",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114509",
       "status": "ok",
-      "source_url": "https://www.shjhs.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.shjhs.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "米飯",
-        "青醬雞丁",
-        "馬鈴薯炒培根",
-        "香炒綠花菜",
-        "當歸湯",
-        "百香果"
+        "紫米飯",
+        "薑汁燒肉",
+        "麻婆豆腐",
+        "薑絲有機黑葉白菜",
+        "南瓜蔬菜湯",
+        "統一保久乳"
       ],
-      "first_seen_at": "2026-12-06T11:59:29+00:00"
+      "first_seen_at": "2026-12-06T23:30:42+00:00"
     },
     {
       "name": "玉井國中",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114511",
       "status": "ok",
-      "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "五穀飯",
-        "沙茶豆乾豬柳",
-        "菇菇炒年糕",
-        "有機青江菜1",
-        "脆筍湯"
+        "黑米飯",
+        "醬燒雞丁(2)",
+        "赤珊瑚炒蛋",
+        "有機奶油白菜",
+        "冬瓜排骨湯",
+        "香蕉"
       ],
-      "first_seen_at": "2026-12-06T23:28:48+00:00"
+      "first_seen_at": "2026-12-08T00:31:56+00:00"
     },
     {
       "name": "大橋國中",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114543",
       "status": "ok",
-      "source_url": "https://www.dcjh.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.dcjh.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "白米飯",
-        "洋蔥雞丁",
-        "香菇蒸蛋",
-        "白米飯(素)",
-        "時蔬杏鮑菇豆腸(素)",
-        "油豆腐粉絲白菜滷(素)",
-        "青花菜(素)",
-        "高麗菜蛋花湯(素)",
-        "高麗菜",
-        "紫菜蛋花湯"
+        "豆菜麵",
+        "豆豉蒸魚片",
+        "彩椒鮮蔬豆包",
+        "豆菜麵(素)",
+        "瓜仔素肉燥(素)",
+        "紅蘿蔔煎蛋(素)",
+        "高麗菜(素)",
+        "南瓜濃湯(素)",
+        "黑葉白菜",
+        "南瓜濃湯"
       ],
-      "first_seen_at": "2026-12-06T11:59:38+00:00"
+      "first_seen_at": "2026-12-06T23:30:51+00:00"
     },
     {
       "name": "大山國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114662",
-      "status": "unavailable",
-      "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-07",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "status": "ok",
+      "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-08",
+      "dishes": [
+        "糙米飯",
+        "鐵板豬柳",
+        "高麗菜炒香腸",
+        "蒜香菜豆",
+        "香菇栗子雞湯"
+      ],
+      "first_seen_at": "2026-12-08T00:32:08+00:00"
     },
     {
       "name": "關廟國中",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114504",
       "status": "ok",
-      "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
         "白飯",
-        "蒜泥白肉",
-        "黑胡椒毛豆",
-        "炒青江菜",
-        "菱角蘿蔔湯"
+        "樹子蒸魚",
+        "炒海茸",
+        "有機高麗菜",
+        "紫菜蛋花湯",
+        "水果"
       ],
-      "first_seen_at": "2026-12-06T11:59:47+00:00"
+      "first_seen_at": "2026-12-06T23:31:00+00:00"
     },
     {
       "name": "開元國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213618",
       "status": "ok",
-      "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "米飯",
-        "薑汁燒肉",
-        "肉末粉絲煲",
-        "薑絲油菜",
-        "香菇雞湯"
+        "蕎麥飯",
+        "蘑菇豆包",
+        "咖哩洋芋",
+        "有機蔬菜",
+        "扁蒲魚丸湯",
+        "蘋果"
       ],
-      "first_seen_at": "2026-12-06T11:59:51+00:00"
+      "first_seen_at": "2026-12-06T23:31:04+00:00"
     },
     {
       "name": "安慶國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "213629",
       "status": "ok",
-      "source_url": "https://schoolweb.tn.edu.tw/~aces_www/index.php?period=2026-12-07",
+      "source_url": "https://schoolweb.tn.edu.tw/~aces_www/index.php?period=2026-12-08",
       "dishes": [
-        "米飯",
-        "泡菜肉片",
-        "香菇燒賣",
-        "菠菜炒蛋",
-        "薑絲冬瓜湯"
+        "糙米飯",
+        "蒜頭紅燒雞",
+        "花瓜雞茸",
+        "蒜炒翠白菜",
+        "關東煮",
+        "截切紅西瓜"
       ],
-      "first_seen_at": "2026-12-06T11:59:54+00:00"
+      "first_seen_at": "2026-12-06T23:31:08+00:00"
     },
     {
       "name": "麻豆國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114659",
       "status": "ok",
-      "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "新化雙色金薯飯",
-        "府城青柑嫩雞丁",
-        "高鈣起司燉白菜",
-        "晶亮枸杞地瓜葉",
-        "西瓜綿國姓魚湯",
-        "巨峰葡萄"
+        "糙米飯",
+        "鐵板豬柳",
+        "高麗菜炒香腸",
+        "蒜香菜豆",
+        "香菇栗子雞湯"
       ],
-      "first_seen_at": "2026-12-06T11:59:57+00:00"
+      "first_seen_at": "2026-12-06T23:31:11+00:00"
     },
     {
       "name": "培文國小",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114660",
       "status": "ok",
-      "source_url": "https://www.pwes.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.pwes.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "米飯",
-        "蒜頭雞(蒸)",
-        "麻婆菜頭",
-        "蒜香有機蔬菜",
-        "鮮蔬湯"
+        "小米飯",
+        "紅燒滷肉",
+        "洋蔥炒蛋",
+        "清炒萵苣",
+        "薑母鴨",
+        "優格"
       ],
-      "first_seen_at": "2026-12-06T12:00:01+00:00"
+      "first_seen_at": "2026-12-06T23:31:15+00:00"
     },
     {
       "name": "仁德國中",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "school_code": "114501",
       "status": "ok",
-      "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-07",
+      "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-08",
       "dishes": [
-        "地瓜飯",
-        "可樂豬腳",
-        "油蔥豆薯絲",
-        "黑葉白菜",
-        "南瓜湯",
-        "葡萄"
+        "米飯",
+        "沙茶魚",
+        "蘿蔔炒蛋",
+        "蒜炒白花菜",
+        "薑絲冬瓜湯",
+        "鮮乳"
       ],
-      "first_seen_at": "2026-12-07T02:02:19+00:00"
+      "first_seen_at": "2026-12-08T00:32:32+00:00"
     }
   ],
   "by_date": {
-    "2026-12-07": [
-      {
-        "name": "柳營國小",
-        "date": "2026-12-07",
-        "school_code": "114758",
-        "status": "ok",
-        "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
-        "dishes": [
-          "小米飯",
-          "咖哩豬肉",
-          "魯時蔬",
-          "有機小芥菜",
-          "絲瓜湯"
-        ],
-        "first_seen_at": "2026-12-06T11:58:13+00:00"
-      },
-      {
-        "name": "勝利國小",
-        "date": "2026-12-07",
-        "school_code": "213601",
-        "status": "ok",
-        "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
-        "dishes": [
-          "小米飯",
-          "梅乾扣肉",
-          "扁魚白菜",
-          "有機蔬菜",
-          "馬鈴薯雞湯"
-        ],
-        "first_seen_at": "2026-12-06T23:27:16+00:00"
-      },
-      {
-        "name": "新嘉國小",
-        "date": "2026-12-07",
-        "school_code": "114768",
-        "status": "ok",
-        "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
-        "dishes": [
-          "紫米飯",
-          "蔥油雞",
-          "茄汁年糕",
-          "炒有機小白菜",
-          "鮮菇肉絲湯"
-        ],
-        "first_seen_at": "2026-12-06T11:58:18+00:00"
-      },
-      {
-        "name": "新生國小",
-        "date": "2026-12-07",
-        "school_code": "114734",
-        "status": "ok",
-        "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
-        "dishes": [
-          "紅藜飯",
-          "山藥滷肉",
-          "大黃瓜炒菇",
-          "炒大陸A菜",
-          "紫菜魚丸湯",
-          "時令水果"
-        ],
-        "first_seen_at": "2026-12-06T11:58:20+00:00"
-      },
-      {
-        "name": "崇明國小",
-        "date": "2026-12-07",
-        "school_code": "213640",
-        "status": "ok",
-        "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-07",
-        "dishes": [
-          "胚芽飯",
-          "高昇排骨",
-          "毛豆豆乾",
-          "高麗菜炒紅蘿蔔",
-          "小白菜魚丸湯",
-          "甜柿"
-        ],
-        "first_seen_at": "2026-12-06T11:58:23+00:00"
-      },
-      {
-        "name": "進學國小",
-        "date": "2026-12-07",
-        "school_code": "213623",
-        "status": "ok",
-        "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "炒麵",
-          "烤雞腿",
-          "茶葉蛋",
-          "冬瓜檸檬愛玉甜湯",
-          "香蕉"
-        ],
-        "first_seen_at": "2026-12-06T11:58:25+00:00"
-      },
-      {
-        "name": "佳興國小",
-        "date": "2026-12-07",
-        "school_code": "114669",
-        "status": "ok",
-        "source_url": "https://www.jsps.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "燕麥飯",
-          "南瓜肉燥",
-          "紅蘿蔔炒蛋",
-          "有機奶油白菜",
-          "菱角排骨湯",
-          "橘子"
-        ],
-        "first_seen_at": "2026-12-06T11:58:33+00:00"
-      },
-      {
-        "name": "崇明國中",
-        "date": "2026-12-07",
-        "school_code": "213518",
-        "status": "ok",
-        "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "胚芽飯",
-          "高昇排骨",
-          "毛豆豆乾",
-          "高麗菜炒紅蘿蔔",
-          "小白菜魚丸湯",
-          "甜柿"
-        ],
-        "first_seen_at": "2026-12-06T11:58:35+00:00"
-      },
-      {
-        "name": "紅瓦厝國小",
-        "date": "2026-12-07",
-        "school_code": "114785",
-        "status": "ok",
-        "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "小米飯",
-          "紅燒肉角",
-          "香炒三絲",
-          "有機小松菜",
-          "山藥枸杞雞湯"
-        ],
-        "first_seen_at": "2026-12-06T11:58:40+00:00"
-      },
-      {
-        "name": "新南國小",
-        "date": "2026-12-07",
-        "school_code": "213615",
-        "status": "unavailable",
-        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-07",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
-      },
-      {
-        "name": "新興國小",
-        "date": "2026-12-07",
-        "school_code": "213608",
-        "status": "ok",
-        "source_url": "https://www.sses.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "米飯",
-          "香干毛豆",
-          "黑胡椒蔬菜",
-          "有機葉菜",
-          "麻油湯"
-        ],
-        "first_seen_at": "2026-12-06T11:58:48+00:00"
-      },
-      {
-        "name": "成功國小",
-        "date": "2026-12-07",
-        "school_code": "213620",
-        "status": "ok",
-        "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "米飯",
-          "薑汁燒肉",
-          "肉末粉絲煲",
-          "薑絲油菜",
-          "香菇雞湯"
-        ],
-        "first_seen_at": "2026-12-06T11:58:52+00:00"
-      },
-      {
-        "name": "大港國小",
-        "date": "2026-12-07",
-        "school_code": "213637",
-        "status": "ok",
-        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "小米飯",
-          "栗子燒肉",
-          "韓式泡菜起司年糕",
-          "燙有機荷葉白菜",
-          "珍珠冬瓜茶"
-        ],
-        "first_seen_at": "2026-12-07T02:01:12+00:00"
-      },
-      {
-        "name": "崑山國小",
-        "date": "2026-12-07",
-        "school_code": "114776",
-        "status": "ok",
-        "source_url": "https://www.kses.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "麥片米飯",
-          "馬鈴薯燉肉",
-          "高麗菜炒豆干",
-          "青江菜",
-          "山藥雞湯",
-          "黑豆漿"
-        ],
-        "first_seen_at": "2026-12-06T11:58:58+00:00"
-      },
-      {
-        "name": "楠西國小",
-        "date": "2026-12-07",
-        "school_code": "114638",
-        "status": "unavailable",
-        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-07",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
-      },
-      {
-        "name": "大灣國小",
-        "date": "2026-12-07",
-        "school_code": "114624",
-        "status": "ok",
-        "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "燕麥飯",
-          "肉骨茶軟小排",
-          "蟹黃豆腐",
-          "鴻喜花椰",
-          "養髮消腫湯",
-          "一番鮮保久乳"
-        ],
-        "first_seen_at": "2026-12-06T11:59:05+00:00"
-      },
-      {
-        "name": "山上國小",
-        "date": "2026-12-07",
-        "school_code": "114635",
-        "status": "ok",
-        "source_url": "https://www.sases.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "米飯",
-          "青醬雞丁",
-          "馬鈴薯炒培根",
-          "香炒綠花菜",
-          "當歸湯",
-          "百香果"
-        ],
-        "first_seen_at": "2026-12-06T11:59:08+00:00"
-      },
-      {
-        "name": "日新國小",
-        "date": "2026-12-07",
-        "school_code": "213612",
-        "status": "ok",
-        "source_url": "https://www.zhes.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "米飯",
-          "香干毛豆",
-          "黑胡椒蔬菜",
-          "有機葉菜",
-          "麻油湯"
-        ],
-        "first_seen_at": "2026-12-06T11:59:12+00:00"
-      },
-      {
-        "name": "立人國小",
-        "date": "2026-12-07",
-        "school_code": "213616",
-        "status": "unavailable",
-        "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-07",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
-      },
-      {
-        "name": "大內國中",
-        "date": "2026-12-07",
-        "school_code": "114522",
-        "status": "ok",
-        "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "小米飯",
-          "回鍋肉",
-          "蒜香海帶根",
-          "蒜香花椰菜",
-          "枸杞蘿蔔雞湯",
-          "蘋果"
-        ],
-        "first_seen_at": "2026-12-06T11:59:25+00:00"
-      },
-      {
-        "name": "新化國中",
-        "date": "2026-12-07",
-        "school_code": "114509",
-        "status": "ok",
-        "source_url": "https://www.shjhs.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "米飯",
-          "青醬雞丁",
-          "馬鈴薯炒培根",
-          "香炒綠花菜",
-          "當歸湯",
-          "百香果"
-        ],
-        "first_seen_at": "2026-12-06T11:59:29+00:00"
-      },
-      {
-        "name": "玉井國中",
-        "date": "2026-12-07",
-        "school_code": "114511",
-        "status": "ok",
-        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "五穀飯",
-          "沙茶豆乾豬柳",
-          "菇菇炒年糕",
-          "有機青江菜1",
-          "脆筍湯"
-        ],
-        "first_seen_at": "2026-12-06T23:28:48+00:00"
-      },
-      {
-        "name": "大橋國中",
-        "date": "2026-12-07",
-        "school_code": "114543",
-        "status": "ok",
-        "source_url": "https://www.dcjh.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "白米飯",
-          "洋蔥雞丁",
-          "香菇蒸蛋",
-          "白米飯(素)",
-          "時蔬杏鮑菇豆腸(素)",
-          "油豆腐粉絲白菜滷(素)",
-          "青花菜(素)",
-          "高麗菜蛋花湯(素)",
-          "高麗菜",
-          "紫菜蛋花湯"
-        ],
-        "first_seen_at": "2026-12-06T11:59:38+00:00"
-      },
-      {
-        "name": "大山國小",
-        "date": "2026-12-07",
-        "school_code": "114662",
-        "status": "unavailable",
-        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-07",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
-      },
-      {
-        "name": "關廟國中",
-        "date": "2026-12-07",
-        "school_code": "114504",
-        "status": "ok",
-        "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "白飯",
-          "蒜泥白肉",
-          "黑胡椒毛豆",
-          "炒青江菜",
-          "菱角蘿蔔湯"
-        ],
-        "first_seen_at": "2026-12-06T11:59:47+00:00"
-      },
-      {
-        "name": "開元國小",
-        "date": "2026-12-07",
-        "school_code": "213618",
-        "status": "ok",
-        "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "米飯",
-          "薑汁燒肉",
-          "肉末粉絲煲",
-          "薑絲油菜",
-          "香菇雞湯"
-        ],
-        "first_seen_at": "2026-12-06T11:59:51+00:00"
-      },
-      {
-        "name": "安慶國小",
-        "date": "2026-12-07",
-        "school_code": "213629",
-        "status": "ok",
-        "source_url": "https://schoolweb.tn.edu.tw/~aces_www/index.php?period=2026-12-07",
-        "dishes": [
-          "米飯",
-          "泡菜肉片",
-          "香菇燒賣",
-          "菠菜炒蛋",
-          "薑絲冬瓜湯"
-        ],
-        "first_seen_at": "2026-12-06T11:59:54+00:00"
-      },
-      {
-        "name": "麻豆國小",
-        "date": "2026-12-07",
-        "school_code": "114659",
-        "status": "ok",
-        "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "新化雙色金薯飯",
-          "府城青柑嫩雞丁",
-          "高鈣起司燉白菜",
-          "晶亮枸杞地瓜葉",
-          "西瓜綿國姓魚湯",
-          "巨峰葡萄"
-        ],
-        "first_seen_at": "2026-12-06T11:59:57+00:00"
-      },
-      {
-        "name": "培文國小",
-        "date": "2026-12-07",
-        "school_code": "114660",
-        "status": "ok",
-        "source_url": "https://www.pwes.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "米飯",
-          "蒜頭雞(蒸)",
-          "麻婆菜頭",
-          "蒜香有機蔬菜",
-          "鮮蔬湯"
-        ],
-        "first_seen_at": "2026-12-06T12:00:01+00:00"
-      },
-      {
-        "name": "仁德國中",
-        "date": "2026-12-07",
-        "school_code": "114501",
-        "status": "ok",
-        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-07",
-        "dishes": [
-          "地瓜飯",
-          "可樂豬腳",
-          "油蔥豆薯絲",
-          "黑葉白菜",
-          "南瓜湯",
-          "葡萄"
-        ],
-        "first_seen_at": "2026-12-07T02:02:19+00:00"
-      }
-    ],
     "2026-12-08": [
       {
         "name": "柳營國小",
@@ -896,7 +480,7 @@
           "白飯",
           "香菇栗子豆干",
           "番茄炒蛋",
-          "有機荷葉白",
+          "有機青油菜",
           "冬瓜魚皮湯",
           "福樂自然零優酪乳"
         ],
@@ -943,7 +527,7 @@
           "糙米飯",
           "海結燒雞",
           "玉米炒蛋",
-          "高麗菜豆皮",
+          "炒大陸A菜",
           "豆薯蛋花湯",
           "乳飲品"
         ],
@@ -1030,8 +614,17 @@
         "name": "新南國小",
         "date": "2026-12-08",
         "school_code": "213615",
-        "status": "unavailable",
-        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-08"
+        "status": "ok",
+        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-08",
+        "dishes": [
+          "糯米飯",
+          "麻油雞飯配料",
+          "三色豆乾丁",
+          "有機青江",
+          "菱角排骨湯",
+          "洋香瓜"
+        ],
+        "first_seen_at": "2026-12-08T00:31:12+00:00"
       },
       {
         "name": "新興國小",
@@ -1070,7 +663,8 @@
         "date": "2026-12-08",
         "school_code": "213637",
         "status": "unavailable",
-        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-08"
+        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-08",
+        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
       },
       {
         "name": "崑山國小",
@@ -1092,8 +686,17 @@
         "name": "楠西國小",
         "date": "2026-12-08",
         "school_code": "114638",
-        "status": "unavailable",
-        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-08"
+        "status": "ok",
+        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-08",
+        "dishes": [
+          "黑米飯",
+          "醬燒雞丁(2)",
+          "赤珊瑚炒蛋",
+          "有機奶油白菜",
+          "冬瓜排骨湯",
+          "香蕉"
+        ],
+        "first_seen_at": "2026-12-08T00:31:29+00:00"
       },
       {
         "name": "大灣國小",
@@ -1148,7 +751,8 @@
         "date": "2026-12-08",
         "school_code": "213616",
         "status": "unavailable",
-        "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-08"
+        "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-08",
+        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
       },
       {
         "name": "大內國中",
@@ -1186,8 +790,17 @@
         "name": "玉井國中",
         "date": "2026-12-08",
         "school_code": "114511",
-        "status": "unavailable",
-        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-08"
+        "status": "ok",
+        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-08",
+        "dishes": [
+          "黑米飯",
+          "醬燒雞丁(2)",
+          "赤珊瑚炒蛋",
+          "有機奶油白菜",
+          "冬瓜排骨湯",
+          "香蕉"
+        ],
+        "first_seen_at": "2026-12-08T00:31:56+00:00"
       },
       {
         "name": "大橋國中",
@@ -1213,8 +826,16 @@
         "name": "大山國小",
         "date": "2026-12-08",
         "school_code": "114662",
-        "status": "unavailable",
-        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-08"
+        "status": "ok",
+        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-08",
+        "dishes": [
+          "糙米飯",
+          "鐵板豬柳",
+          "高麗菜炒香腸",
+          "蒜香菜豆",
+          "香菇栗子雞湯"
+        ],
+        "first_seen_at": "2026-12-08T00:32:08+00:00"
       },
       {
         "name": "關廟國中",
@@ -1299,8 +920,229 @@
         "name": "仁德國中",
         "date": "2026-12-08",
         "school_code": "114501",
+        "status": "ok",
+        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-08",
+        "dishes": [
+          "米飯",
+          "沙茶魚",
+          "蘿蔔炒蛋",
+          "蒜炒白花菜",
+          "薑絲冬瓜湯",
+          "鮮乳"
+        ],
+        "first_seen_at": "2026-12-08T00:32:32+00:00"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "name": "柳營國小",
+        "date": "2026-12-09",
+        "school_code": "114758",
         "status": "unavailable",
-        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-08"
+        "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-09"
+      },
+      {
+        "name": "勝利國小",
+        "date": "2026-12-09",
+        "school_code": "213601",
+        "status": "unavailable",
+        "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-09"
+      },
+      {
+        "name": "新嘉國小",
+        "date": "2026-12-09",
+        "school_code": "114768",
+        "status": "unavailable",
+        "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-09"
+      },
+      {
+        "name": "新生國小",
+        "date": "2026-12-09",
+        "school_code": "114734",
+        "status": "unavailable",
+        "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-09"
+      },
+      {
+        "name": "崇明國小",
+        "date": "2026-12-09",
+        "school_code": "213640",
+        "status": "unavailable",
+        "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-09"
+      },
+      {
+        "name": "進學國小",
+        "date": "2026-12-09",
+        "school_code": "213623",
+        "status": "unavailable",
+        "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "佳興國小",
+        "date": "2026-12-09",
+        "school_code": "114669",
+        "status": "unavailable",
+        "source_url": "https://www.jsps.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "崇明國中",
+        "date": "2026-12-09",
+        "school_code": "213518",
+        "status": "unavailable",
+        "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "紅瓦厝國小",
+        "date": "2026-12-09",
+        "school_code": "114785",
+        "status": "unavailable",
+        "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "新南國小",
+        "date": "2026-12-09",
+        "school_code": "213615",
+        "status": "unavailable",
+        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "新興國小",
+        "date": "2026-12-09",
+        "school_code": "213608",
+        "status": "unavailable",
+        "source_url": "https://www.sses.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "成功國小",
+        "date": "2026-12-09",
+        "school_code": "213620",
+        "status": "unavailable",
+        "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "大港國小",
+        "date": "2026-12-09",
+        "school_code": "213637",
+        "status": "unavailable",
+        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "崑山國小",
+        "date": "2026-12-09",
+        "school_code": "114776",
+        "status": "unavailable",
+        "source_url": "https://www.kses.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "楠西國小",
+        "date": "2026-12-09",
+        "school_code": "114638",
+        "status": "unavailable",
+        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "大灣國小",
+        "date": "2026-12-09",
+        "school_code": "114624",
+        "status": "unavailable",
+        "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "山上國小",
+        "date": "2026-12-09",
+        "school_code": "114635",
+        "status": "unavailable",
+        "source_url": "https://www.sases.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "日新國小",
+        "date": "2026-12-09",
+        "school_code": "213612",
+        "status": "unavailable",
+        "source_url": "https://www.zhes.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "立人國小",
+        "date": "2026-12-09",
+        "school_code": "213616",
+        "status": "unavailable",
+        "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "大內國中",
+        "date": "2026-12-09",
+        "school_code": "114522",
+        "status": "unavailable",
+        "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "新化國中",
+        "date": "2026-12-09",
+        "school_code": "114509",
+        "status": "unavailable",
+        "source_url": "https://www.shjhs.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "玉井國中",
+        "date": "2026-12-09",
+        "school_code": "114511",
+        "status": "unavailable",
+        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "大橋國中",
+        "date": "2026-12-09",
+        "school_code": "114543",
+        "status": "unavailable",
+        "source_url": "https://www.dcjh.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "大山國小",
+        "date": "2026-12-09",
+        "school_code": "114662",
+        "status": "unavailable",
+        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "關廟國中",
+        "date": "2026-12-09",
+        "school_code": "114504",
+        "status": "unavailable",
+        "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "開元國小",
+        "date": "2026-12-09",
+        "school_code": "213618",
+        "status": "unavailable",
+        "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "安慶國小",
+        "date": "2026-12-09",
+        "school_code": "213629",
+        "status": "unavailable",
+        "source_url": "https://schoolweb.tn.edu.tw/~aces_www/index.php?period=2026-12-09"
+      },
+      {
+        "name": "麻豆國小",
+        "date": "2026-12-09",
+        "school_code": "114659",
+        "status": "unavailable",
+        "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "培文國小",
+        "date": "2026-12-09",
+        "school_code": "114660",
+        "status": "unavailable",
+        "source_url": "https://www.pwes.tn.edu.tw/index.php?period=2026-12-09"
+      },
+      {
+        "name": "仁德國中",
+        "date": "2026-12-09",
+        "school_code": "114501",
+        "status": "unavailable",
+        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-09"
       }
     ]
   },

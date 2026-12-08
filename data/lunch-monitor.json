@@ -1,338 +1,8 @@
 {
   "timezone": "Asia/Taipei",
-  "checked_at": "2026-12-07T06:52:12+00:00",
+  "checked_at": "2026-12-08T00:32:36+00:00",
   "note": "first_seen_at is earliest OUR SYSTEM observed; not the school's publication time",
   "observations": {
-    "114758:2026-11-16": {
-      "school_code": "114758",
-      "school_name": "市立柳營國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:14+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:04:40+00:00",
-      "first_seen_at": "2026-11-15T11:50:14+00:00",
-      "last_changed_at": "2026-11-15T11:50:14+00:00",
-      "last_status": "ok"
-    },
-    "213601:2026-11-16": {
-      "school_code": "213601",
-      "school_name": "市立東區勝利國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:20+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:04:43+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-15T23:26:25+00:00",
-      "last_changed_at": "2026-11-15T23:26:25+00:00"
-    },
-    "114768:2026-11-16": {
-      "school_code": "114768",
-      "school_name": "市立新嘉國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:22+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:04:46+00:00",
-      "first_seen_at": "2026-11-15T11:50:22+00:00",
-      "last_changed_at": "2026-11-15T11:50:22+00:00",
-      "last_status": "ok"
-    },
-    "114734:2026-11-16": {
-      "school_code": "114734",
-      "school_name": "市立新生國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:26+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:04:49+00:00",
-      "first_seen_at": "2026-11-15T11:50:26+00:00",
-      "last_changed_at": "2026-11-15T11:50:26+00:00",
-      "last_status": "ok"
-    },
-    "213640:2026-11-16": {
-      "school_code": "213640",
-      "school_name": "市立崇明國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:28+00:00",
-      "change_count": 1,
-      "last_checked_at": "2026-11-16T07:04:52+00:00",
-      "first_seen_at": "2026-11-15T11:50:28+00:00",
-      "last_changed_at": "2026-11-16T02:06:17+00:00",
-      "last_status": "ok"
-    },
-    "213623:2026-11-16": {
-      "school_code": "213623",
-      "school_name": "市立進學國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:31+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:04:55+00:00",
-      "first_seen_at": "2026-11-15T11:50:31+00:00",
-      "last_changed_at": "2026-11-15T11:50:31+00:00",
-      "last_status": "ok"
-    },
-    "114669:2026-11-16": {
-      "school_code": "114669",
-      "school_name": "市立佳興國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:38+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:05:00+00:00",
-      "first_seen_at": "2026-11-15T11:50:38+00:00",
-      "last_changed_at": "2026-11-15T11:50:38+00:00",
-      "last_status": "ok"
-    },
-    "213518:2026-11-16": {
-      "school_code": "213518",
-      "school_name": "市立崇明國中",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:41+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:05:03+00:00",
-      "first_seen_at": "2026-11-15T11:50:41+00:00",
-      "last_changed_at": "2026-11-15T11:50:41+00:00",
-      "last_status": "ok"
-    },
-    "114785:2026-11-16": {
-      "school_code": "114785",
-      "school_name": "市立紅瓦厝國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:46+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:05:43+00:00",
-      "first_seen_at": "2026-11-15T11:50:46+00:00",
-      "last_changed_at": "2026-11-15T11:50:46+00:00",
-      "last_status": "ok"
-    },
-    "213615:2026-11-16": {
-      "school_code": "213615",
-      "school_name": "市立新南國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:53+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:05:48+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-16T02:06:36+00:00",
-      "last_changed_at": "2026-11-16T02:06:36+00:00"
-    },
-    "213608:2026-11-16": {
-      "school_code": "213608",
-      "school_name": "市立南區新興國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:50:57+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:05:52+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-16T02:06:40+00:00",
-      "last_changed_at": "2026-11-16T02:06:40+00:00"
-    },
-    "213620:2026-11-16": {
-      "school_code": "213620",
-      "school_name": "市立中西區成功國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:00+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:21+00:00",
-      "first_seen_at": "2026-11-15T11:51:00+00:00",
-      "last_changed_at": "2026-11-15T11:51:00+00:00",
-      "last_status": "ok"
-    },
-    "213637:2026-11-16": {
-      "school_code": "213637",
-      "school_name": "市立大港國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:05+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:23+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-16T02:06:46+00:00",
-      "last_changed_at": "2026-11-16T02:06:46+00:00"
-    },
-    "114776:2026-11-16": {
-      "school_code": "114776",
-      "school_name": "市立崑山國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:09+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:27+00:00",
-      "first_seen_at": "2026-11-15T11:51:09+00:00",
-      "last_changed_at": "2026-11-15T11:51:09+00:00",
-      "last_status": "ok"
-    },
-    "114638:2026-11-16": {
-      "school_code": "114638",
-      "school_name": "市立楠西國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:13+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:32+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-15T23:27:18+00:00",
-      "last_changed_at": "2026-11-15T23:27:18+00:00"
-    },
-    "114624:2026-11-16": {
-      "school_code": "114624",
-      "school_name": "市立大灣國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:16+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:35+00:00",
-      "first_seen_at": "2026-11-15T11:51:16+00:00",
-      "last_changed_at": "2026-11-15T11:51:16+00:00",
-      "last_status": "ok"
-    },
-    "114635:2026-11-16": {
-      "school_code": "114635",
-      "school_name": "市立山上國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:20+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:39+00:00",
-      "first_seen_at": "2026-11-15T11:51:20+00:00",
-      "last_changed_at": "2026-11-15T11:51:20+00:00",
-      "last_status": "ok"
-    },
-    "213612:2026-11-16": {
-      "school_code": "213612",
-      "school_name": "市立日新國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:23+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:44+00:00",
-      "first_seen_at": "2026-11-15T11:51:23+00:00",
-      "last_changed_at": "2026-11-15T11:51:23+00:00",
-      "last_status": "ok"
-    },
-    "213616:2026-11-16": {
-      "school_code": "213616",
-      "school_name": "市立立人國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:26+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:47+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-16T02:07:09+00:00",
-      "last_changed_at": "2026-11-16T02:07:09+00:00"
-    },
-    "114522:2026-11-16": {
-      "school_code": "114522",
-      "school_name": "市立大內國中",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:31+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:54+00:00",
-      "first_seen_at": "2026-11-15T11:51:31+00:00",
-      "last_changed_at": "2026-11-15T11:51:31+00:00",
-      "last_status": "ok"
-    },
-    "114509:2026-11-16": {
-      "school_code": "114509",
-      "school_name": "市立新化國中",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:35+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:06:58+00:00",
-      "first_seen_at": "2026-11-15T11:51:35+00:00",
-      "last_changed_at": "2026-11-15T11:51:35+00:00",
-      "last_status": "ok"
-    },
-    "114511:2026-11-16": {
-      "school_code": "114511",
-      "school_name": "市立玉井國中",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:39+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:07:03+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-15T23:27:47+00:00",
-      "last_changed_at": "2026-11-15T23:27:47+00:00"
-    },
-    "114543:2026-11-16": {
-      "school_code": "114543",
-      "school_name": "市立大橋國中",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:42+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:07:07+00:00",
-      "first_seen_at": "2026-11-15T11:51:42+00:00",
-      "last_changed_at": "2026-11-15T11:51:42+00:00",
-      "last_status": "ok"
-    },
-    "114662:2026-11-16": {
-      "school_code": "114662",
-      "school_name": "市立大山國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:46+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:07:11+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-15T23:27:54+00:00",
-      "last_changed_at": "2026-11-15T23:27:54+00:00"
-    },
-    "114504:2026-11-16": {
-      "school_code": "114504",
-      "school_name": "市立關廟國中",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:49+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:07:43+00:00",
-      "first_seen_at": "2026-11-15T11:51:49+00:00",
-      "last_changed_at": "2026-11-15T11:51:49+00:00",
-      "last_status": "ok"
-    },
-    "213618:2026-11-16": {
-      "school_code": "213618",
-      "school_name": "市立開元國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:54+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:07:48+00:00",
-      "first_seen_at": "2026-11-15T11:51:54+00:00",
-      "last_changed_at": "2026-11-15T11:51:54+00:00",
-      "last_status": "ok"
-    },
-    "213629:2026-11-16": {
-      "school_code": "213629",
-      "school_name": "市立安慶國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:51:57+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:08:12+00:00",
-      "first_seen_at": "2026-11-15T11:51:57+00:00",
-      "last_changed_at": "2026-11-15T11:51:57+00:00",
-      "last_status": "ok"
-    },
-    "114659:2026-11-16": {
-      "school_code": "114659",
-      "school_name": "市立麻豆國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:52:00+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:08:16+00:00",
-      "first_seen_at": "2026-11-15T11:52:00+00:00",
-      "last_changed_at": "2026-11-15T11:52:00+00:00",
-      "last_status": "ok"
-    },
-    "114660:2026-11-16": {
-      "school_code": "114660",
-      "school_name": "市立培文國小",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:52:04+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:08:21+00:00",
-      "first_seen_at": "2026-11-15T11:52:04+00:00",
-      "last_changed_at": "2026-11-15T11:52:04+00:00",
-      "last_status": "ok"
-    },
-    "114501:2026-11-16": {
-      "school_code": "114501",
-      "school_name": "市立仁德國中",
-      "date": "2026-11-16",
-      "first_checked_at": "2026-11-15T11:52:10+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-11-16T07:08:27+00:00",
-      "last_status": "ok",
-      "first_seen_at": "2026-11-16T02:07:55+00:00",
-      "last_changed_at": "2026-11-16T02:07:55+00:00"
-    },
     "114758:2026-11-17": {
       "school_code": "114758",
       "school_name": "市立柳營國小",
@@ -5889,10 +5559,10 @@
       "school_name": "市立柳營國小",
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:29+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:29+00:00",
+      "change_count": 1,
+      "last_checked_at": "2026-12-08T00:30:42+00:00",
       "first_seen_at": "2026-12-06T23:29:29+00:00",
-      "last_changed_at": "2026-12-06T23:29:29+00:00",
+      "last_changed_at": "2026-12-08T00:30:42+00:00",
       "last_status": "ok"
     },
     "213601:2026-12-08": {
@@ -5901,7 +5571,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:32+00:00",
+      "last_checked_at": "2026-12-08T00:30:45+00:00",
       "first_seen_at": "2026-12-06T23:29:32+00:00",
       "last_changed_at": "2026-12-06T23:29:32+00:00",
       "last_status": "ok"
@@ -5912,7 +5582,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:33+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:33+00:00",
+      "last_checked_at": "2026-12-08T00:30:47+00:00",
       "first_seen_at": "2026-12-06T23:29:33+00:00",
       "last_changed_at": "2026-12-06T23:29:33+00:00",
       "last_status": "ok"
@@ -5922,10 +5592,10 @@
       "school_name": "市立新生國小",
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:36+00:00",
-      "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:36+00:00",
+      "change_count": 1,
+      "last_checked_at": "2026-12-08T00:30:49+00:00",
       "first_seen_at": "2026-12-06T23:29:36+00:00",
-      "last_changed_at": "2026-12-06T23:29:36+00:00",
+      "last_changed_at": "2026-12-08T00:30:49+00:00",
       "last_status": "ok"
     },
     "213640:2026-12-08": {
@@ -5934,7 +5604,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:38+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:38+00:00",
+      "last_checked_at": "2026-12-08T00:30:52+00:00",
       "first_seen_at": "2026-12-06T23:29:38+00:00",
       "last_changed_at": "2026-12-06T23:29:38+00:00",
       "last_status": "ok"
@@ -5945,7 +5615,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:40+00:00",
+      "last_checked_at": "2026-12-08T00:30:54+00:00",
       "first_seen_at": "2026-12-06T23:29:40+00:00",
       "last_changed_at": "2026-12-06T23:29:40+00:00",
       "last_status": "ok"
@@ -5956,7 +5626,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:47+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:47+00:00",
+      "last_checked_at": "2026-12-08T00:30:58+00:00",
       "first_seen_at": "2026-12-06T23:29:47+00:00",
       "last_changed_at": "2026-12-06T23:29:47+00:00",
       "last_status": "ok"
@@ -5967,7 +5637,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:50+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:50+00:00",
+      "last_checked_at": "2026-12-08T00:31:02+00:00",
       "first_seen_at": "2026-12-06T23:29:50+00:00",
       "last_changed_at": "2026-12-06T23:29:50+00:00",
       "last_status": "ok"
@@ -5978,7 +5648,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:29:54+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:29:54+00:00",
+      "last_checked_at": "2026-12-08T00:31:07+00:00",
       "first_seen_at": "2026-12-06T23:29:54+00:00",
       "last_changed_at": "2026-12-06T23:29:54+00:00",
       "last_status": "ok"
@@ -5989,9 +5659,10 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:03+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:03+00:00",
-      "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_checked_at": "2026-12-08T00:31:12+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-08T00:31:12+00:00",
+      "last_changed_at": "2026-12-08T00:31:12+00:00"
     },
     "213608:2026-12-08": {
       "school_code": "213608",
@@ -5999,7 +5670,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:07+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:07+00:00",
+      "last_checked_at": "2026-12-08T00:31:16+00:00",
       "first_seen_at": "2026-12-06T23:30:07+00:00",
       "last_changed_at": "2026-12-06T23:30:07+00:00",
       "last_status": "ok"
@@ -6010,7 +5681,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:10+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:10+00:00",
+      "last_checked_at": "2026-12-08T00:31:19+00:00",
       "first_seen_at": "2026-12-06T23:30:10+00:00",
       "last_changed_at": "2026-12-06T23:30:10+00:00",
       "last_status": "ok"
@@ -6021,7 +5692,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:12+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:12+00:00",
+      "last_checked_at": "2026-12-08T00:31:21+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6031,7 +5702,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:15+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:15+00:00",
+      "last_checked_at": "2026-12-08T00:31:24+00:00",
       "first_seen_at": "2026-12-06T23:30:15+00:00",
       "last_changed_at": "2026-12-06T23:30:15+00:00",
       "last_status": "ok"
@@ -6042,9 +5713,10 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:19+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:19+00:00",
-      "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_checked_at": "2026-12-08T00:31:29+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-08T00:31:29+00:00",
+      "last_changed_at": "2026-12-08T00:31:29+00:00"
     },
     "114624:2026-12-08": {
       "school_code": "114624",
@@ -6052,7 +5724,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:22+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:22+00:00",
+      "last_checked_at": "2026-12-08T00:31:32+00:00",
       "first_seen_at": "2026-12-06T23:30:22+00:00",
       "last_changed_at": "2026-12-06T23:30:22+00:00",
       "last_status": "ok"
@@ -6063,7 +5735,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:24+00:00",
+      "last_checked_at": "2026-12-08T00:31:37+00:00",
       "first_seen_at": "2026-12-06T23:30:24+00:00",
       "last_changed_at": "2026-12-06T23:30:24+00:00",
       "last_status": "ok"
@@ -6074,7 +5746,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:27+00:00",
+      "last_checked_at": "2026-12-08T00:31:41+00:00",
       "first_seen_at": "2026-12-06T23:30:27+00:00",
       "last_changed_at": "2026-12-06T23:30:27+00:00",
       "last_status": "ok"
@@ -6085,7 +5757,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:30+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:30+00:00",
+      "last_checked_at": "2026-12-08T00:31:44+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6095,7 +5767,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:38+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:38+00:00",
+      "last_checked_at": "2026-12-08T00:31:49+00:00",
       "first_seen_at": "2026-12-06T23:30:38+00:00",
       "last_changed_at": "2026-12-06T23:30:38+00:00",
       "last_status": "ok"
@@ -6106,7 +5778,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:42+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:42+00:00",
+      "last_checked_at": "2026-12-08T00:31:52+00:00",
       "first_seen_at": "2026-12-06T23:30:42+00:00",
       "last_changed_at": "2026-12-06T23:30:42+00:00",
       "last_status": "ok"
@@ -6117,9 +5789,10 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:47+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:47+00:00",
-      "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_checked_at": "2026-12-08T00:31:56+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-08T00:31:56+00:00",
+      "last_changed_at": "2026-12-08T00:31:56+00:00"
     },
     "114543:2026-12-08": {
       "school_code": "114543",
@@ -6127,7 +5800,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:51+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:51+00:00",
+      "last_checked_at": "2026-12-08T00:32:02+00:00",
       "first_seen_at": "2026-12-06T23:30:51+00:00",
       "last_changed_at": "2026-12-06T23:30:51+00:00",
       "last_status": "ok"
@@ -6138,9 +5811,10 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:30:57+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:30:57+00:00",
-      "last_status": "unavailable",
-      "last_error": "ValueError: No matching school/date lunch heading on this page"
+      "last_checked_at": "2026-12-08T00:32:08+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-08T00:32:08+00:00",
+      "last_changed_at": "2026-12-08T00:32:08+00:00"
     },
     "114504:2026-12-08": {
       "school_code": "114504",
@@ -6148,7 +5822,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:31:00+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:31:00+00:00",
+      "last_checked_at": "2026-12-08T00:32:11+00:00",
       "first_seen_at": "2026-12-06T23:31:00+00:00",
       "last_changed_at": "2026-12-06T23:31:00+00:00",
       "last_status": "ok"
@@ -6159,7 +5833,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:31:04+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:31:04+00:00",
+      "last_checked_at": "2026-12-08T00:32:15+00:00",
       "first_seen_at": "2026-12-06T23:31:04+00:00",
       "last_changed_at": "2026-12-06T23:31:04+00:00",
       "last_status": "ok"
@@ -6170,7 +5844,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:31:08+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:31:08+00:00",
+      "last_checked_at": "2026-12-08T00:32:18+00:00",
       "first_seen_at": "2026-12-06T23:31:08+00:00",
       "last_changed_at": "2026-12-06T23:31:08+00:00",
       "last_status": "ok"
@@ -6181,7 +5855,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:31:11+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:31:11+00:00",
+      "last_checked_at": "2026-12-08T00:32:21+00:00",
       "first_seen_at": "2026-12-06T23:31:11+00:00",
       "last_changed_at": "2026-12-06T23:31:11+00:00",
       "last_status": "ok"
@@ -6192,7 +5866,7 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:31:15+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:31:15+00:00",
+      "last_checked_at": "2026-12-08T00:32:25+00:00",
       "first_seen_at": "2026-12-06T23:31:15+00:00",
       "last_changed_at": "2026-12-06T23:31:15+00:00",
       "last_status": "ok"
@@ -6203,9 +5877,10 @@
       "date": "2026-12-08",
       "first_checked_at": "2026-12-06T23:31:18+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-06T23:31:18+00:00",
-      "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_checked_at": "2026-12-08T00:32:32+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-08T00:32:32+00:00",
+      "last_changed_at": "2026-12-08T00:32:32+00:00"
     }
   }
 }
