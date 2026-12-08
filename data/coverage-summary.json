@@ -1,13 +1,13 @@
 {
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-08T00:32:37+00:00",
+  "generated_at": "2026-12-08T07:55:11+00:00",
   "target_date": "2026-12-08",
   "pilot_schools": 30,
   "current_and_next": {
     "2026-12-08": {
       "school_count": 30,
-      "available": 28,
-      "unavailable": 2,
+      "available": 30,
+      "unavailable": 0,
       "available_codes": [
         "114758",
         "213601",
@@ -21,11 +21,13 @@
         "213615",
         "213608",
         "213620",
+        "213637",
         "114776",
         "114638",
         "114624",
         "114635",
         "213612",
+        "213616",
         "114522",
         "114509",
         "114511",
@@ -84,8 +86,8 @@
     {
       "date": "2026-12-08",
       "observed_schools": 30,
-      "schools_with_menu_observed": 28,
-      "observation_rate_percent": 93.3,
+      "schools_with_menu_observed": 30,
+      "observation_rate_percent": 100.0,
       "last_observed_change_count": 2,
       "note": "Observed coverage only; not school-wide publishing reliability or attendance"
     }
@@ -205,8 +207,8 @@
       "level": "國小",
       "code": "213637",
       "observed_school_days": 5,
-      "menu_observed_days": 4,
-      "observed_rate_percent": 80.0
+      "menu_observed_days": 5,
+      "observed_rate_percent": 100.0
     },
     {
       "name": "崑山國小",
@@ -259,8 +261,8 @@
       "level": "國小",
       "code": "213616",
       "observed_school_days": 5,
-      "menu_observed_days": 3,
-      "observed_rate_percent": 60.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     },
     {
       "name": "大內國中",
