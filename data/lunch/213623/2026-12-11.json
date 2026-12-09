@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-11",
+  "retrieved_at": "2026-12-09T16:54:46+00:00",
+  "first_seen_at": "2026-12-09T16:54:46+00:00",
+  "last_changed_at": "2026-12-09T16:54:46+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "36cf911f3ef6dd28fe5e492f9178d4ae4fa74f4bde6f78c604bcc624d0ba0c1b",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-11",
+  "school_code": "213623",
+  "school_name": "市立進學國小",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蠔油雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "炸物",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機蔬菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "胡瓜魚丸湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "橘子",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
