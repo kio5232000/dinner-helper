@@ -1,9 +1,8 @@
 {
-  "checked_at": "2026-12-09T19:19:42+00:00",
+  "checked_at": "2026-12-10T01:32:02+00:00",
   "pilot_only": true,
   "checked_dates": [
-    "2026-12-10",
-    "2026-12-11"
+    "2026-12-10"
   ],
   "results": [
     {
@@ -150,9 +149,17 @@
       "name": "新南國小",
       "date": "2026-12-10",
       "school_code": "213615",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-10",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "糙米飯",
+        "沙茶炒魚丁",
+        "小黃瓜小卷",
+        "塔香豆包",
+        "蕃茄豆芽湯",
+        "葡萄"
+      ],
+      "first_seen_at": "2026-12-10T01:30:39+00:00"
     },
     {
       "name": "新興國小",
@@ -190,9 +197,17 @@
       "name": "大港國小",
       "date": "2026-12-10",
       "school_code": "213637",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-10",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "紅藜飯",
+        "蔥爆小卷",
+        "玉米洋蔥炒蛋",
+        "炒有機奶油白菜",
+        "蘿蔔珍菇湯",
+        "小番茄"
+      ],
+      "first_seen_at": "2026-12-10T01:30:48+00:00"
     },
     {
       "name": "崑山國小",
@@ -277,9 +292,16 @@
       "name": "立人國小",
       "date": "2026-12-10",
       "school_code": "213616",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-10",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "燕麥飯",
+        "魚香肉末",
+        "豆薯炒肉絲",
+        "有機蔬菜",
+        "黃瓜湯"
+      ],
+      "first_seen_at": "2026-12-10T01:31:08+00:00"
     },
     {
       "name": "大內國中",
@@ -443,9 +465,16 @@
       "name": "仁德國中",
       "date": "2026-12-10",
       "school_code": "114501",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-10",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "米飯",
+        "豆干肉絲",
+        "咖哩玉米",
+        "白菜滷",
+        "綠豆湯"
+      ],
+      "first_seen_at": "2026-12-10T01:31:58+00:00"
     }
   ],
   "by_date": {
@@ -594,9 +623,17 @@
         "name": "新南國小",
         "date": "2026-12-10",
         "school_code": "213615",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-10",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "糙米飯",
+          "沙茶炒魚丁",
+          "小黃瓜小卷",
+          "塔香豆包",
+          "蕃茄豆芽湯",
+          "葡萄"
+        ],
+        "first_seen_at": "2026-12-10T01:30:39+00:00"
       },
       {
         "name": "新興國小",
@@ -634,9 +671,17 @@
         "name": "大港國小",
         "date": "2026-12-10",
         "school_code": "213637",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-10",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "紅藜飯",
+          "蔥爆小卷",
+          "玉米洋蔥炒蛋",
+          "炒有機奶油白菜",
+          "蘿蔔珍菇湯",
+          "小番茄"
+        ],
+        "first_seen_at": "2026-12-10T01:30:48+00:00"
       },
       {
         "name": "崑山國小",
@@ -721,9 +766,16 @@
         "name": "立人國小",
         "date": "2026-12-10",
         "school_code": "213616",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-10",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "燕麥飯",
+          "魚香肉末",
+          "豆薯炒肉絲",
+          "有機蔬菜",
+          "黃瓜湯"
+        ],
+        "first_seen_at": "2026-12-10T01:31:08+00:00"
       },
       {
         "name": "大內國中",
@@ -887,9 +939,16 @@
         "name": "仁德國中",
         "date": "2026-12-10",
         "school_code": "114501",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-10",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "米飯",
+          "豆干肉絲",
+          "咖哩玉米",
+          "白菜滷",
+          "綠豆湯"
+        ],
+        "first_seen_at": "2026-12-10T01:31:58+00:00"
       }
     ],
     "2026-12-11": [
@@ -1038,8 +1097,7 @@
         "date": "2026-12-11",
         "school_code": "213615",
         "status": "unavailable",
-        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-11",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-11"
       },
       {
         "name": "新興國小",
@@ -1076,8 +1134,7 @@
         "date": "2026-12-11",
         "school_code": "213637",
         "status": "unavailable",
-        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-11",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-11"
       },
       {
         "name": "崑山國小",
@@ -1100,8 +1157,7 @@
         "date": "2026-12-11",
         "school_code": "114638",
         "status": "unavailable",
-        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-11",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-11"
       },
       {
         "name": "大灣國小",
@@ -1154,8 +1210,7 @@
         "date": "2026-12-11",
         "school_code": "213616",
         "status": "unavailable",
-        "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-11",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-11"
       },
       {
         "name": "大內國中",
@@ -1193,8 +1248,7 @@
         "date": "2026-12-11",
         "school_code": "114511",
         "status": "unavailable",
-        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-11",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-11"
       },
       {
         "name": "大橋國中",
@@ -1221,8 +1275,7 @@
         "date": "2026-12-11",
         "school_code": "114662",
         "status": "unavailable",
-        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-11",
-        "last_check_note": "ValueError: No matching school/date lunch heading on this page"
+        "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-11"
       },
       {
         "name": "關廟國中",
@@ -1308,8 +1361,7 @@
         "date": "2026-12-11",
         "school_code": "114501",
         "status": "unavailable",
-        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-11",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-11"
       }
     ]
   },

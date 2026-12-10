@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-10",
+  "retrieved_at": "2026-12-10T01:31:08+00:00",
+  "first_seen_at": "2026-12-10T01:31:08+00:00",
+  "last_changed_at": "2026-12-10T01:31:08+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "dccbb1db5cc62b6fce2e564701e0c3d75ffeaa96769985bc42d32d454b54263b",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-10",
+  "school_code": "213616",
+  "school_name": "市立立人國小",
+  "dishes": [
+    {
+      "name": "燕麥飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "魚香肉末",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "豆薯炒肉絲",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機蔬菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "黃瓜湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
