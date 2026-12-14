@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T19:31:04+00:00",
+  "checked_at": "2026-12-14T23:13:22+00:00",
   "pilot_only": true,
   "checked_dates": [
     "2026-12-15",
@@ -26,9 +26,17 @@
       "name": "勝利國小",
       "date": "2026-12-15",
       "school_code": "213601",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-15",
-      "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "dishes": [
+        "糙米飯",
+        "黑椒雞柳",
+        "黃瓜魚丸",
+        "高麗菜",
+        "蘿蔔排骨湯",
+        "鮮奶"
+      ],
+      "first_seen_at": "2026-12-14T23:10:09+00:00"
     },
     {
       "name": "新嘉國小",
@@ -466,9 +474,17 @@
         "name": "勝利國小",
         "date": "2026-12-15",
         "school_code": "213601",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-15",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "糙米飯",
+          "黑椒雞柳",
+          "黃瓜魚丸",
+          "高麗菜",
+          "蘿蔔排骨湯",
+          "鮮奶"
+        ],
+        "first_seen_at": "2026-12-14T23:10:09+00:00"
       },
       {
         "name": "新嘉國小",
@@ -904,9 +920,16 @@
         "name": "勝利國小",
         "date": "2026-12-16",
         "school_code": "213601",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-16",
-        "last_check_note": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+        "dishes": [
+          "麵線",
+          "麵線糊料",
+          "滷油豆腐",
+          "薑香地瓜葉",
+          "醬燒肉包"
+        ],
+        "first_seen_at": "2026-12-14T23:11:52+00:00"
       },
       {
         "name": "新嘉國小",
