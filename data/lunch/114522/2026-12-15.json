@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-15",
+  "retrieved_at": "2026-12-14T10:16:23+00:00",
+  "first_seen_at": "2026-12-14T10:16:23+00:00",
+  "last_changed_at": "2026-12-14T10:16:23+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "801dc98f909a58661e2bf1da5f1dc4d3a6ca698f18b72b1b6f4da4479ea87b6d",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-15",
+  "school_code": "114522",
+  "school_name": "市立大內國中",
+  "dishes": [
+    {
+      "name": "紫米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "梅子雞(全雞)",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "炒三色",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機圓葉萵苣",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "山藥排骨湯(1)",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "養樂多優酪乳",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

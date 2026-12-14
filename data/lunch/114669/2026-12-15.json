@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.jsps.tn.edu.tw/index.php?period=2026-12-15",
+  "retrieved_at": "2026-12-14T10:15:17+00:00",
+  "first_seen_at": "2026-12-14T10:15:17+00:00",
+  "last_changed_at": "2026-12-14T10:15:17+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "ee86a05d35f0f545df06cac432984e2b458ab1dff75f13ec3dfb9eac1f919129",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-15",
+  "school_code": "114669",
+  "school_name": "市立佳興國小",
+  "dishes": [
+    {
+      "name": "白米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "豆酥鱸魚",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "蕃茄炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機黑葉白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "大黃瓜鮮菇湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "統一生機黑芝麻餅",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
