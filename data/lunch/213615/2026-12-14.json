@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-14",
+  "retrieved_at": "2026-12-14T02:29:28+00:00",
+  "first_seen_at": "2026-12-14T02:29:28+00:00",
+  "last_changed_at": "2026-12-14T02:29:28+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "a829cc317b143f675249c00da2e781cd87c5ebf8b747bb36d56f9abfcb6623c8",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-14",
+  "school_code": "213615",
+  "school_name": "市立新南國小",
+  "dishes": [
+    {
+      "name": "五穀飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "粉蒸肉",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "韭菜豆乾",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "雙色花菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "黃瓜魚丸湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "優酪乳",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

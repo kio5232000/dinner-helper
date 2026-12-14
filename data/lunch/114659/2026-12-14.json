@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-12-14",
+  "retrieved_at": "2026-12-14T02:30:58+00:00",
+  "first_seen_at": "2026-12-14T02:30:58+00:00",
+  "last_changed_at": "2026-12-14T02:30:58+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "7348732b1d5a513861ac6d892ba3f0c636f6f5050cf4221be59a467320b30494",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-14",
+  "school_code": "114659",
+  "school_name": "市立麻豆國小",
+  "dishes": [
+    {
+      "name": "燕麥飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "麻油雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "乾鍋花椰菜",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "薑絲蚵白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "味噌豆腐湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "橘子",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

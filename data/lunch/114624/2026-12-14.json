@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-14",
+  "retrieved_at": "2026-12-14T02:29:57+00:00",
+  "first_seen_at": "2026-12-14T02:29:57+00:00",
+  "last_changed_at": "2026-12-14T02:29:57+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "40271e978ba39ea07d991c62bf038d9156c4cde2a17b9f4a5fc5b375c5387303",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-14",
+  "school_code": "114624",
+  "school_name": "市立大灣國小",
+  "dishes": [
+    {
+      "name": "五穀飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "香草雞腿排",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "高麗什錦",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機奶白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "紫菜湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "義美保久乳",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

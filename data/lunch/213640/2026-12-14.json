@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-14",
+  "retrieved_at": "2026-12-14T02:29:02+00:00",
+  "first_seen_at": "2026-12-14T02:29:02+00:00",
+  "last_changed_at": "2026-12-14T02:29:02+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "047ab81acfaee4626d340d18c3932f5bd4513d505130ea9214164d55c92f1974",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-14",
+  "school_code": "213640",
+  "school_name": "市立崇明國小",
+  "dishes": [
+    {
+      "name": "胚芽飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "烤肉醬燒洋蔥肉片",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "小黃瓜炒黑輪",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香油菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "大白菜豆皮湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "小番茄",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
