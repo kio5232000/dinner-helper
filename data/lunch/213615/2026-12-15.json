@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-15",
+  "retrieved_at": "2026-12-15T08:40:01+00:00",
+  "first_seen_at": "2026-12-15T08:40:01+00:00",
+  "last_changed_at": "2026-12-15T08:40:01+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "5c1c2eb5741bb5a0db35f237b027bbb0464b85e7d7aa4c7f4c4ca92ccb7e6d9e",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-15",
+  "school_code": "213615",
+  "school_name": "市立新南國小",
+  "dishes": [
+    {
+      "name": "糙米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蒙古烤肉",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "肉燥大陸妹",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "酸菜麵腸",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "綠豆地瓜湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-15",
+  "retrieved_at": "2026-12-15T08:41:38+00:00",
+  "first_seen_at": "2026-12-15T08:41:38+00:00",
+  "last_changed_at": "2026-12-15T08:41:38+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "e901d1174c9c0b9c61aef63dd9ed4383910a1e7db540a708d41801b894947905",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-15",
+  "school_code": "114501",
+  "school_name": "市立仁德國中",
+  "dishes": [
+    {
+      "name": "紫米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "三杯雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "醋溜海帶根",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "筍絲湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "優酪乳",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
