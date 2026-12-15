@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Taipei",
-  "checked_at": "2026-12-15T16:22:36+00:00",
+  "checked_at": "2026-12-15T19:55:15+00:00",
   "note": "first_seen_at is earliest OUR SYSTEM observed; not the school's publication time",
   "observations": {
     "114758:2026-11-25": {
@@ -5856,11 +5856,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:11+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:15:22+00:00",
+      "last_checked_at": "2026-12-15T19:51:43+00:00",
       "first_seen_at": "2026-12-14T19:29:11+00:00",
       "last_changed_at": "2026-12-14T19:29:11+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213601:2026-12-16": {
       "school_code": "213601",
@@ -5868,11 +5867,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:14+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:15:32+00:00",
-      "last_status": "unavailable",
+      "last_checked_at": "2026-12-15T19:51:46+00:00",
+      "last_status": "ok",
       "first_seen_at": "2026-12-14T23:11:52+00:00",
-      "last_changed_at": "2026-12-14T23:11:52+00:00",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_changed_at": "2026-12-14T23:11:52+00:00"
     },
     "114768:2026-12-16": {
       "school_code": "114768",
@@ -5880,9 +5878,9 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:15+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:15:42+00:00",
+      "last_checked_at": "2026-12-15T19:51:48+00:00",
       "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
     "114734:2026-12-16": {
       "school_code": "114734",
@@ -5890,11 +5888,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:18+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:15:52+00:00",
+      "last_checked_at": "2026-12-15T19:51:51+00:00",
       "first_seen_at": "2026-12-14T19:29:18+00:00",
       "last_changed_at": "2026-12-14T19:29:18+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213640:2026-12-16": {
       "school_code": "213640",
@@ -5902,11 +5899,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:19+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:16:02+00:00",
+      "last_checked_at": "2026-12-15T19:51:53+00:00",
       "first_seen_at": "2026-12-14T19:29:19+00:00",
       "last_changed_at": "2026-12-14T19:29:19+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213623:2026-12-16": {
       "school_code": "213623",
@@ -5914,11 +5910,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:20+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:16:13+00:00",
+      "last_checked_at": "2026-12-15T19:51:55+00:00",
       "first_seen_at": "2026-12-14T19:29:20+00:00",
       "last_changed_at": "2026-12-14T19:29:20+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114669:2026-12-16": {
       "school_code": "114669",
@@ -5926,11 +5921,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:25+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:16:23+00:00",
+      "last_checked_at": "2026-12-15T19:52:00+00:00",
       "first_seen_at": "2026-12-14T19:29:25+00:00",
       "last_changed_at": "2026-12-14T19:29:25+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213518:2026-12-16": {
       "school_code": "213518",
@@ -5938,11 +5932,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:16:33+00:00",
+      "last_checked_at": "2026-12-15T19:52:03+00:00",
       "first_seen_at": "2026-12-14T19:29:27+00:00",
       "last_changed_at": "2026-12-14T19:29:27+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114785:2026-12-16": {
       "school_code": "114785",
@@ -5950,11 +5943,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:16:43+00:00",
+      "last_checked_at": "2026-12-15T19:52:08+00:00",
       "first_seen_at": "2026-12-14T19:29:32+00:00",
       "last_changed_at": "2026-12-14T19:29:32+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213615:2026-12-16": {
       "school_code": "213615",
@@ -5962,9 +5954,9 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:36+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:16:53+00:00",
+      "last_checked_at": "2026-12-15T19:52:13+00:00",
       "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
     "213608:2026-12-16": {
       "school_code": "213608",
@@ -5972,11 +5964,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:17:03+00:00",
+      "last_checked_at": "2026-12-15T19:52:17+00:00",
       "first_seen_at": "2026-12-14T19:29:40+00:00",
       "last_changed_at": "2026-12-14T19:29:40+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213620:2026-12-16": {
       "school_code": "213620",
@@ -5984,11 +5975,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:43+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:17:14+00:00",
+      "last_checked_at": "2026-12-15T19:52:20+00:00",
       "first_seen_at": "2026-12-14T19:29:43+00:00",
       "last_changed_at": "2026-12-14T19:29:43+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213637:2026-12-16": {
       "school_code": "213637",
@@ -5996,9 +5986,9 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:45+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:17:24+00:00",
+      "last_checked_at": "2026-12-15T19:52:23+00:00",
       "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
     "114776:2026-12-16": {
       "school_code": "114776",
@@ -6006,9 +5996,9 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:49+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:17:34+00:00",
+      "last_checked_at": "2026-12-15T19:52:27+00:00",
       "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
     "114638:2026-12-16": {
       "school_code": "114638",
@@ -6016,9 +6006,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:53+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:17:44+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_checked_at": "2026-12-15T19:52:31+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-15T19:52:31+00:00",
+      "last_changed_at": "2026-12-15T19:52:31+00:00"
     },
     "114624:2026-12-16": {
       "school_code": "114624",
@@ -6026,11 +6017,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:55+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:17:54+00:00",
+      "last_checked_at": "2026-12-15T19:52:34+00:00",
       "first_seen_at": "2026-12-14T19:29:55+00:00",
       "last_changed_at": "2026-12-14T19:29:55+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114635:2026-12-16": {
       "school_code": "114635",
@@ -6038,11 +6028,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:29:58+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:18:04+00:00",
+      "last_checked_at": "2026-12-15T19:52:38+00:00",
       "first_seen_at": "2026-12-14T19:29:58+00:00",
       "last_changed_at": "2026-12-14T19:29:58+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213612:2026-12-16": {
       "school_code": "213612",
@@ -6050,11 +6039,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:01+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:18:15+00:00",
+      "last_checked_at": "2026-12-15T19:52:43+00:00",
       "first_seen_at": "2026-12-14T19:30:01+00:00",
       "last_changed_at": "2026-12-14T19:30:01+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213616:2026-12-16": {
       "school_code": "213616",
@@ -6062,9 +6050,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:05+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:18:25+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_checked_at": "2026-12-15T19:52:46+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-15T19:52:46+00:00",
+      "last_changed_at": "2026-12-15T19:52:46+00:00"
     },
     "114522:2026-12-16": {
       "school_code": "114522",
@@ -6072,11 +6061,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:13+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:18:35+00:00",
+      "last_checked_at": "2026-12-15T19:52:51+00:00",
       "first_seen_at": "2026-12-14T19:30:13+00:00",
       "last_changed_at": "2026-12-14T19:30:13+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114509:2026-12-16": {
       "school_code": "114509",
@@ -6084,11 +6072,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:16+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:18:45+00:00",
+      "last_checked_at": "2026-12-15T19:52:56+00:00",
       "first_seen_at": "2026-12-14T19:30:16+00:00",
       "last_changed_at": "2026-12-14T19:30:16+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114511:2026-12-16": {
       "school_code": "114511",
@@ -6096,9 +6083,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:20+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:18:55+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_checked_at": "2026-12-15T19:53:00+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-15T19:53:00+00:00",
+      "last_changed_at": "2026-12-15T19:53:00+00:00"
     },
     "114543:2026-12-16": {
       "school_code": "114543",
@@ -6106,11 +6094,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:23+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:19:05+00:00",
+      "last_checked_at": "2026-12-15T19:53:04+00:00",
       "first_seen_at": "2026-12-14T19:30:23+00:00",
       "last_changed_at": "2026-12-14T19:30:23+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114662:2026-12-16": {
       "school_code": "114662",
@@ -6118,9 +6105,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:29+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:19:16+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_checked_at": "2026-12-15T19:53:10+00:00",
+      "last_status": "ok",
+      "first_seen_at": "2026-12-15T19:53:10+00:00",
+      "last_changed_at": "2026-12-15T19:53:10+00:00"
     },
     "114504:2026-12-16": {
       "school_code": "114504",
@@ -6128,11 +6116,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:31+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:19:26+00:00",
+      "last_checked_at": "2026-12-15T19:53:13+00:00",
       "first_seen_at": "2026-12-14T19:30:31+00:00",
       "last_changed_at": "2026-12-14T19:30:31+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213618:2026-12-16": {
       "school_code": "213618",
@@ -6140,11 +6127,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:35+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:19:36+00:00",
+      "last_checked_at": "2026-12-15T19:53:17+00:00",
       "first_seen_at": "2026-12-14T19:30:35+00:00",
       "last_changed_at": "2026-12-14T19:30:35+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "213629:2026-12-16": {
       "school_code": "213629",
@@ -6152,11 +6138,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:41+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:19:46+00:00",
+      "last_checked_at": "2026-12-15T19:53:20+00:00",
       "first_seen_at": "2026-12-14T19:30:41+00:00",
       "last_changed_at": "2026-12-14T19:30:41+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114659:2026-12-16": {
       "school_code": "114659",
@@ -6164,11 +6149,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:47+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:19:56+00:00",
+      "last_checked_at": "2026-12-15T19:53:25+00:00",
       "first_seen_at": "2026-12-14T19:30:47+00:00",
       "last_changed_at": "2026-12-14T19:30:47+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114660:2026-12-16": {
       "school_code": "114660",
@@ -6176,11 +6160,10 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:53+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:06+00:00",
+      "last_checked_at": "2026-12-15T19:53:29+00:00",
       "first_seen_at": "2026-12-14T19:30:53+00:00",
       "last_changed_at": "2026-12-14T19:30:53+00:00",
-      "last_status": "unavailable",
-      "last_error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "last_status": "ok"
     },
     "114501:2026-12-16": {
       "school_code": "114501",
@@ -6188,7 +6171,7 @@
       "date": "2026-12-16",
       "first_checked_at": "2026-12-14T19:30:57+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:17+00:00",
+      "last_checked_at": "2026-12-15T19:53:33+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6198,7 +6181,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:22+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:22+00:00",
+      "last_checked_at": "2026-12-15T19:53:38+00:00",
       "first_seen_at": "2026-12-15T16:20:22+00:00",
       "last_changed_at": "2026-12-15T16:20:22+00:00",
       "last_status": "ok"
@@ -6209,7 +6192,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:26+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:26+00:00",
+      "last_checked_at": "2026-12-15T19:53:40+00:00",
       "first_seen_at": "2026-12-15T16:20:26+00:00",
       "last_changed_at": "2026-12-15T16:20:26+00:00",
       "last_status": "ok"
@@ -6220,7 +6203,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:30+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:30+00:00",
+      "last_checked_at": "2026-12-15T19:53:41+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6230,7 +6213,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:33+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:33+00:00",
+      "last_checked_at": "2026-12-15T19:53:43+00:00",
       "first_seen_at": "2026-12-15T16:20:33+00:00",
       "last_changed_at": "2026-12-15T16:20:33+00:00",
       "last_status": "ok"
@@ -6241,7 +6224,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:38+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:38+00:00",
+      "last_checked_at": "2026-12-15T19:53:45+00:00",
       "first_seen_at": "2026-12-15T16:20:38+00:00",
       "last_changed_at": "2026-12-15T16:20:38+00:00",
       "last_status": "ok"
@@ -6252,7 +6235,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:41+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:41+00:00",
+      "last_checked_at": "2026-12-15T19:53:46+00:00",
       "first_seen_at": "2026-12-15T16:20:41+00:00",
       "last_changed_at": "2026-12-15T16:20:41+00:00",
       "last_status": "ok"
@@ -6263,7 +6246,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:49+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:49+00:00",
+      "last_checked_at": "2026-12-15T19:53:50+00:00",
       "first_seen_at": "2026-12-15T16:20:49+00:00",
       "last_changed_at": "2026-12-15T16:20:49+00:00",
       "last_status": "ok"
@@ -6274,7 +6257,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:52+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:52+00:00",
+      "last_checked_at": "2026-12-15T19:53:52+00:00",
       "first_seen_at": "2026-12-15T16:20:52+00:00",
       "last_changed_at": "2026-12-15T16:20:52+00:00",
       "last_status": "ok"
@@ -6285,7 +6268,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:58+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:20:58+00:00",
+      "last_checked_at": "2026-12-15T19:53:57+00:00",
       "first_seen_at": "2026-12-15T16:20:58+00:00",
       "last_changed_at": "2026-12-15T16:20:58+00:00",
       "last_status": "ok"
@@ -6296,7 +6279,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:04+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:04+00:00",
+      "last_checked_at": "2026-12-15T19:54:01+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6306,7 +6289,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:08+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:08+00:00",
+      "last_checked_at": "2026-12-15T19:54:04+00:00",
       "first_seen_at": "2026-12-15T16:21:08+00:00",
       "last_changed_at": "2026-12-15T16:21:08+00:00",
       "last_status": "ok"
@@ -6317,7 +6300,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:12+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:12+00:00",
+      "last_checked_at": "2026-12-15T19:54:07+00:00",
       "first_seen_at": "2026-12-15T16:21:12+00:00",
       "last_changed_at": "2026-12-15T16:21:12+00:00",
       "last_status": "ok"
@@ -6328,7 +6311,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:15+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:15+00:00",
+      "last_checked_at": "2026-12-15T19:54:09+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6338,7 +6321,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:19+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:19+00:00",
+      "last_checked_at": "2026-12-15T19:54:12+00:00",
       "first_seen_at": "2026-12-15T16:21:19+00:00",
       "last_changed_at": "2026-12-15T16:21:19+00:00",
       "last_status": "ok"
@@ -6349,7 +6332,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:23+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:23+00:00",
+      "last_checked_at": "2026-12-15T19:54:16+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6359,7 +6342,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:27+00:00",
+      "last_checked_at": "2026-12-15T19:54:18+00:00",
       "first_seen_at": "2026-12-15T16:21:27+00:00",
       "last_changed_at": "2026-12-15T16:21:27+00:00",
       "last_status": "ok"
@@ -6370,7 +6353,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:32+00:00",
+      "last_checked_at": "2026-12-15T19:54:22+00:00",
       "first_seen_at": "2026-12-15T16:21:32+00:00",
       "last_changed_at": "2026-12-15T16:21:32+00:00",
       "last_status": "ok"
@@ -6381,7 +6364,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:35+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:35+00:00",
+      "last_checked_at": "2026-12-15T19:54:26+00:00",
       "first_seen_at": "2026-12-15T16:21:35+00:00",
       "last_changed_at": "2026-12-15T16:21:35+00:00",
       "last_status": "ok"
@@ -6392,7 +6375,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:40+00:00",
+      "last_checked_at": "2026-12-15T19:54:28+00:00",
       "first_seen_at": "2026-12-15T16:21:40+00:00",
       "last_changed_at": "2026-12-15T16:21:40+00:00",
       "last_status": "ok"
@@ -6403,7 +6386,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:47+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:47+00:00",
+      "last_checked_at": "2026-12-15T19:54:33+00:00",
       "first_seen_at": "2026-12-15T16:21:47+00:00",
       "last_changed_at": "2026-12-15T16:21:47+00:00",
       "last_status": "ok"
@@ -6414,7 +6397,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:52+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:52+00:00",
+      "last_checked_at": "2026-12-15T19:54:37+00:00",
       "first_seen_at": "2026-12-15T16:21:52+00:00",
       "last_changed_at": "2026-12-15T16:21:52+00:00",
       "last_status": "ok"
@@ -6425,7 +6408,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:57+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:21:57+00:00",
+      "last_checked_at": "2026-12-15T19:54:41+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6435,7 +6418,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:01+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:22:01+00:00",
+      "last_checked_at": "2026-12-15T19:54:44+00:00",
       "first_seen_at": "2026-12-15T16:22:01+00:00",
       "last_changed_at": "2026-12-15T16:22:01+00:00",
       "last_status": "ok"
@@ -6446,7 +6429,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:08+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:22:08+00:00",
+      "last_checked_at": "2026-12-15T19:54:50+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: No matching school/date lunch heading on this page"
     },
@@ -6456,7 +6439,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:11+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:22:11+00:00",
+      "last_checked_at": "2026-12-15T19:54:52+00:00",
       "first_seen_at": "2026-12-15T16:22:11+00:00",
       "last_changed_at": "2026-12-15T16:22:11+00:00",
       "last_status": "ok"
@@ -6467,7 +6450,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:16+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:22:16+00:00",
+      "last_checked_at": "2026-12-15T19:54:56+00:00",
       "first_seen_at": "2026-12-15T16:22:16+00:00",
       "last_changed_at": "2026-12-15T16:22:16+00:00",
       "last_status": "ok"
@@ -6478,7 +6461,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:20+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:22:20+00:00",
+      "last_checked_at": "2026-12-15T19:54:59+00:00",
       "first_seen_at": "2026-12-15T16:22:20+00:00",
       "last_changed_at": "2026-12-15T16:22:20+00:00",
       "last_status": "ok"
@@ -6489,7 +6472,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:22:24+00:00",
+      "last_checked_at": "2026-12-15T19:55:04+00:00",
       "first_seen_at": "2026-12-15T16:22:24+00:00",
       "last_changed_at": "2026-12-15T16:22:24+00:00",
       "last_status": "ok"
@@ -6500,7 +6483,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:29+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:22:29+00:00",
+      "last_checked_at": "2026-12-15T19:55:08+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6510,7 +6493,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-15T16:22:32+00:00",
+      "last_checked_at": "2026-12-15T19:55:11+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     }
