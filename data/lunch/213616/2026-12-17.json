@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-17",
+  "retrieved_at": "2026-12-15T16:21:40+00:00",
+  "first_seen_at": "2026-12-15T16:21:40+00:00",
+  "last_changed_at": "2026-12-15T16:21:40+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "d5fb162185ca653c498bea8086c96a2c50c47a5244bbd4fa20ba0d44fd84a890",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-17",
+  "school_code": "213616",
+  "school_name": "市立立人國小",
+  "dishes": [
+    {
+      "name": "蕎麥飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蒜頭雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "香菇燴豆干",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機蔬菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "榨菜肉絲湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

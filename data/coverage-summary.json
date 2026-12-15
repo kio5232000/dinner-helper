@@ -1,47 +1,9 @@
 {
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-15T08:41:43+00:00",
-  "target_date": "2026-12-15",
+  "generated_at": "2026-12-15T16:22:36+00:00",
+  "target_date": "2026-12-16",
   "pilot_schools": 30,
   "current_and_next": {
-    "2026-12-15": {
-      "school_count": 30,
-      "available": 30,
-      "unavailable": 0,
-      "available_codes": [
-        "114758",
-        "213601",
-        "114768",
-        "114734",
-        "213640",
-        "213623",
-        "114669",
-        "213518",
-        "114785",
-        "213615",
-        "213608",
-        "213620",
-        "213637",
-        "114776",
-        "114638",
-        "114624",
-        "114635",
-        "213612",
-        "213616",
-        "114522",
-        "114509",
-        "114511",
-        "114543",
-        "114662",
-        "114504",
-        "213618",
-        "213629",
-        "114659",
-        "114660",
-        "114501"
-      ],
-      "checked_for_date": true
-    },
     "2026-12-16": {
       "school_count": 30,
       "available": 21,
@@ -69,18 +31,40 @@
         "114659",
         "114660"
       ],
-      "checked_for_date": false
+      "checked_for_date": true
+    },
+    "2026-12-17": {
+      "school_count": 30,
+      "available": 22,
+      "unavailable": 8,
+      "available_codes": [
+        "114758",
+        "213601",
+        "114734",
+        "213640",
+        "213623",
+        "114669",
+        "213518",
+        "114785",
+        "213608",
+        "213620",
+        "114776",
+        "114624",
+        "114635",
+        "213612",
+        "213616",
+        "114522",
+        "114509",
+        "114543",
+        "114504",
+        "213618",
+        "213629",
+        "114659"
+      ],
+      "checked_for_date": true
     }
   },
   "recent_school_days": [
-    {
-      "date": "2026-12-09",
-      "observed_schools": 30,
-      "schools_with_menu_observed": 28,
-      "observation_rate_percent": 93.3,
-      "last_observed_change_count": 0,
-      "note": "Observed coverage only; not school-wide publishing reliability or attendance"
-    },
     {
       "date": "2026-12-10",
       "observed_schools": 30,
@@ -112,6 +96,14 @@
       "observation_rate_percent": 100.0,
       "last_observed_change_count": 0,
       "note": "Observed coverage only; not school-wide publishing reliability or attendance"
+    },
+    {
+      "date": "2026-12-16",
+      "observed_schools": 30,
+      "schools_with_menu_observed": 21,
+      "observation_rate_percent": 70.0,
+      "last_observed_change_count": 0,
+      "note": "Observed coverage only; not school-wide publishing reliability or attendance"
     }
   ],
   "by_school": [
@@ -139,8 +131,8 @@
       "level": "國小",
       "code": "114768",
       "observed_school_days": 5,
-      "menu_observed_days": 5,
-      "observed_rate_percent": 100.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     },
     {
       "name": "新生國小",
@@ -202,8 +194,8 @@
       "level": "國小",
       "code": "213615",
       "observed_school_days": 5,
-      "menu_observed_days": 5,
-      "observed_rate_percent": 100.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     },
     {
       "name": "新興國小",
@@ -229,8 +221,8 @@
       "level": "國小",
       "code": "213637",
       "observed_school_days": 5,
-      "menu_observed_days": 5,
-      "observed_rate_percent": 100.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     },
     {
       "name": "崑山國小",
@@ -247,8 +239,8 @@
       "level": "國小",
       "code": "114638",
       "observed_school_days": 5,
-      "menu_observed_days": 5,
-      "observed_rate_percent": 100.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     },
     {
       "name": "大灣國小",
@@ -283,8 +275,8 @@
       "level": "國小",
       "code": "213616",
       "observed_school_days": 5,
-      "menu_observed_days": 5,
-      "observed_rate_percent": 100.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     },
     {
       "name": "大內國中",
@@ -292,8 +284,8 @@
       "level": "國中",
       "code": "114522",
       "observed_school_days": 5,
-      "menu_observed_days": 4,
-      "observed_rate_percent": 80.0
+      "menu_observed_days": 5,
+      "observed_rate_percent": 100.0
     },
     {
       "name": "新化國中",
@@ -310,8 +302,8 @@
       "level": "國中",
       "code": "114511",
       "observed_school_days": 5,
-      "menu_observed_days": 5,
-      "observed_rate_percent": 100.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     },
     {
       "name": "大橋國中",
@@ -328,8 +320,8 @@
       "level": "國小",
       "code": "114662",
       "observed_school_days": 5,
-      "menu_observed_days": 5,
-      "observed_rate_percent": 100.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     },
     {
       "name": "關廟國中",
@@ -382,8 +374,8 @@
       "level": "國中",
       "code": "114501",
       "observed_school_days": 5,
-      "menu_observed_days": 5,
-      "observed_rate_percent": 100.0
+      "menu_observed_days": 4,
+      "observed_rate_percent": 80.0
     }
   ],
   "limitations": "Rates only indicate menus our system observed for checked school-days; they do not prove publication times or meals served. School closures and late publication may lower the rate."

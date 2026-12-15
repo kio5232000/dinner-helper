@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-17",
+  "retrieved_at": "2026-12-15T16:20:58+00:00",
+  "first_seen_at": "2026-12-15T16:20:58+00:00",
+  "last_changed_at": "2026-12-15T16:20:58+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "e10ced7d737fd9c43ac07f0759c10adc9dfcdef3bce5f386f590d4c94c836095",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-17",
+  "school_code": "114785",
+  "school_name": "市立紅瓦厝國小",
+  "dishes": [
+    {
+      "name": "什錦炒麵",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蔥燒肉片豆干",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "蔥肉餡餅",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "白蘿蔔三絲",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "玉米蛋花湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

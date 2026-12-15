@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-17",
+  "retrieved_at": "2026-12-15T16:20:26+00:00",
+  "first_seen_at": "2026-12-15T16:20:26+00:00",
+  "last_changed_at": "2026-12-15T16:20:26+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "7db125100f9fa53bc700a26f901aafddac8d05c584b6ae35e8a19c64f293a12e",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-17",
+  "school_code": "213601",
+  "school_name": "市立東區勝利國小",
+  "dishes": [
+    {
+      "name": "糙米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "豆豉雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "番茄炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機蔬菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "九尾排骨湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "鮮奶",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
