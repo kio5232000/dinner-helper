@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.pwes.tn.edu.tw/index.php?period=2026-12-17",
+  "retrieved_at": "2026-12-16T16:16:23+00:00",
+  "first_seen_at": "2026-12-16T16:16:23+00:00",
+  "last_changed_at": "2026-12-16T16:16:23+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "d23c4b062f2d3d46278de07ce5e25716d2aa87b74ec113fdacff87e507a6b382",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-17",
+  "school_code": "114660",
+  "school_name": "市立培文國小",
+  "dishes": [
+    {
+      "name": "小米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "香脆雞塊",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "鴻喜菇豆薯",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香高麗菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "芥菜雞湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "履歷黃豆漿",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-18",
+  "retrieved_at": "2026-12-16T16:17:27+00:00",
+  "first_seen_at": "2026-12-16T16:17:27+00:00",
+  "last_changed_at": "2026-12-16T16:17:27+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "ac62348827c285221c1276c7ead0767561632bc1a40d6e3d6ac21011fe28fdf6",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-18",
+  "school_code": "213616",
+  "school_name": "市立立人國小",
+  "dishes": [
+    {
+      "name": "地瓜飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "香酥魚柳",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "蕃茄炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "白菜滷",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "山藥菇湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "橘子",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

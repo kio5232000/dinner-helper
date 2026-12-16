@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-18",
+  "retrieved_at": "2026-12-16T16:16:36+00:00",
+  "first_seen_at": "2026-12-16T16:16:36+00:00",
+  "last_changed_at": "2026-12-16T16:16:36+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "876adc16642265af8f3373d0ad9848804fcba5b3ba019de6c3e693b62c4be1e8",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-18",
+  "school_code": "213601",
+  "school_name": "市立東區勝利國小",
+  "dishes": [
+    {
+      "name": "糙米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "瓜子蒸魚",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "奶香洋芋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機蔬菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "白玉味噌湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "番茄",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
