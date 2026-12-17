@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-19",
+  "retrieved_at": "2026-12-17T17:14:46+00:00",
+  "first_seen_at": "2026-12-17T17:14:46+00:00",
+  "last_changed_at": "2026-12-17T17:14:46+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "4ce4b9a725e2ae30bebfdd8e033c460a3d48d32fe739dfbb39a8588ff25b9e6e",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-19",
+  "school_code": "114734",
+  "school_name": "市立新生國小",
+  "dishes": [
+    {
+      "name": "麵食",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "黑胡椒肉醬麵",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "炸雞米花",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "胡麻花椰菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "冬瓜檸檬茶",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
