@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T02:53:00+00:00",
+  "checked_at": "2026-12-17T06:41:42+00:00",
   "pilot_only": true,
   "checked_dates": [
     "2026-12-17"
@@ -11,6 +11,7 @@
       "school_code": "114758",
       "status": "ok",
       "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-17",
+      "last_check_note": "TimeoutError: The read operation timed out",
       "dishes": [
         "超纖穀飯",
         "梅筍扣肉",
@@ -27,6 +28,7 @@
       "school_code": "213601",
       "status": "ok",
       "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-17",
+      "last_check_note": "TimeoutError: The read operation timed out",
       "dishes": [
         "糙米飯",
         "豆豉雞",
@@ -43,6 +45,7 @@
       "school_code": "114768",
       "status": "ok",
       "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-17",
+      "last_check_note": "TimeoutError: The read operation timed out",
       "dishes": [
         "五穀飯",
         "油腐燒雞",
@@ -90,6 +93,7 @@
       "school_code": "213623",
       "status": "ok",
       "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-17",
+      "last_check_note": "TimeoutError: The read operation timed out",
       "dishes": [
         "米飯",
         "鮪魚洋蔥玉米炒蛋",
@@ -120,6 +124,7 @@
       "school_code": "213518",
       "status": "ok",
       "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-17",
+      "last_check_note": "TimeoutError: The read operation timed out",
       "dishes": [
         "糙米飯",
         "辦桌鱘味羹",
@@ -135,6 +140,7 @@
       "school_code": "114785",
       "status": "ok",
       "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-17",
+      "last_check_note": "TimeoutError: The read operation timed out",
       "dishes": [
         "什錦炒麵",
         "蔥燒肉片豆干",
@@ -486,6 +492,7 @@
         "school_code": "114758",
         "status": "ok",
         "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-17",
+        "last_check_note": "TimeoutError: The read operation timed out",
         "dishes": [
           "超纖穀飯",
           "梅筍扣肉",
@@ -502,6 +509,7 @@
         "school_code": "213601",
         "status": "ok",
         "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-17",
+        "last_check_note": "TimeoutError: The read operation timed out",
         "dishes": [
           "糙米飯",
           "豆豉雞",
@@ -518,6 +526,7 @@
         "school_code": "114768",
         "status": "ok",
         "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-17",
+        "last_check_note": "TimeoutError: The read operation timed out",
         "dishes": [
           "五穀飯",
           "油腐燒雞",
@@ -565,6 +574,7 @@
         "school_code": "213623",
         "status": "ok",
         "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-17",
+        "last_check_note": "TimeoutError: The read operation timed out",
         "dishes": [
           "米飯",
           "鮪魚洋蔥玉米炒蛋",
@@ -595,6 +605,7 @@
         "school_code": "213518",
         "status": "ok",
         "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-17",
+        "last_check_note": "TimeoutError: The read operation timed out",
         "dishes": [
           "糙米飯",
           "辦桌鱘味羹",
@@ -610,6 +621,7 @@
         "school_code": "114785",
         "status": "ok",
         "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-17",
+        "last_check_note": "TimeoutError: The read operation timed out",
         "dishes": [
           "什錦炒麵",
           "蔥燒肉片豆干",
