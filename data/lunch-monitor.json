@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Taipei",
-  "checked_at": "2026-12-17T06:41:42+00:00",
+  "checked_at": "2026-12-17T09:59:22+00:00",
   "note": "first_seen_at is earliest OUR SYSTEM observed; not the school's publication time",
   "observations": {
     "114758:2026-11-26": {
@@ -5856,11 +5856,10 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:22+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:37:32+00:00",
+      "last_checked_at": "2026-12-17T09:57:09+00:00",
       "first_seen_at": "2026-12-15T16:20:22+00:00",
       "last_changed_at": "2026-12-15T16:20:22+00:00",
-      "last_status": "unavailable",
-      "last_error": "TimeoutError: The read operation timed out"
+      "last_status": "ok"
     },
     "213601:2026-12-17": {
       "school_code": "213601",
@@ -5868,11 +5867,10 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:26+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:37:52+00:00",
+      "last_checked_at": "2026-12-17T09:57:14+00:00",
       "first_seen_at": "2026-12-15T16:20:26+00:00",
       "last_changed_at": "2026-12-15T16:20:26+00:00",
-      "last_status": "unavailable",
-      "last_error": "TimeoutError: The read operation timed out"
+      "last_status": "ok"
     },
     "114768:2026-12-17": {
       "school_code": "114768",
@@ -5880,11 +5878,10 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:30+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:38:11+00:00",
-      "last_status": "unavailable",
+      "last_checked_at": "2026-12-17T09:57:16+00:00",
+      "last_status": "ok",
       "first_seen_at": "2026-12-17T02:50:46+00:00",
-      "last_changed_at": "2026-12-17T02:50:46+00:00",
-      "last_error": "TimeoutError: The read operation timed out"
+      "last_changed_at": "2026-12-17T02:50:46+00:00"
     },
     "114734:2026-12-17": {
       "school_code": "114734",
@@ -5892,7 +5889,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:33+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:38:31+00:00",
+      "last_checked_at": "2026-12-17T09:57:19+00:00",
       "first_seen_at": "2026-12-15T16:20:33+00:00",
       "last_changed_at": "2026-12-15T16:20:33+00:00",
       "last_status": "ok"
@@ -5903,7 +5900,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:38+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:38:34+00:00",
+      "last_checked_at": "2026-12-17T09:57:22+00:00",
       "first_seen_at": "2026-12-15T16:20:38+00:00",
       "last_changed_at": "2026-12-15T16:20:38+00:00",
       "last_status": "ok"
@@ -5914,11 +5911,10 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:41+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:38:48+00:00",
+      "last_checked_at": "2026-12-17T09:57:24+00:00",
       "first_seen_at": "2026-12-15T16:20:41+00:00",
       "last_changed_at": "2026-12-15T16:20:41+00:00",
-      "last_status": "unavailable",
-      "last_error": "TimeoutError: The read operation timed out"
+      "last_status": "ok"
     },
     "114669:2026-12-17": {
       "school_code": "114669",
@@ -5926,7 +5922,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:49+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:39:08+00:00",
+      "last_checked_at": "2026-12-17T09:57:39+00:00",
       "first_seen_at": "2026-12-15T16:20:49+00:00",
       "last_changed_at": "2026-12-15T16:20:49+00:00",
       "last_status": "ok"
@@ -5937,11 +5933,10 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:52+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:39:13+00:00",
+      "last_checked_at": "2026-12-17T09:57:42+00:00",
       "first_seen_at": "2026-12-15T16:20:52+00:00",
       "last_changed_at": "2026-12-15T16:20:52+00:00",
-      "last_status": "unavailable",
-      "last_error": "TimeoutError: The read operation timed out"
+      "last_status": "ok"
     },
     "114785:2026-12-17": {
       "school_code": "114785",
@@ -5949,11 +5944,10 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:20:58+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:39:32+00:00",
+      "last_checked_at": "2026-12-17T09:57:47+00:00",
       "first_seen_at": "2026-12-15T16:20:58+00:00",
       "last_changed_at": "2026-12-15T16:20:58+00:00",
-      "last_status": "unavailable",
-      "last_error": "TimeoutError: The read operation timed out"
+      "last_status": "ok"
     },
     "213615:2026-12-17": {
       "school_code": "213615",
@@ -5961,7 +5955,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:04+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:39:51+00:00",
+      "last_checked_at": "2026-12-17T09:57:54+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-17T02:51:18+00:00",
       "last_changed_at": "2026-12-17T02:51:18+00:00"
@@ -5972,7 +5966,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:08+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:05+00:00",
+      "last_checked_at": "2026-12-17T09:57:58+00:00",
       "first_seen_at": "2026-12-15T16:21:08+00:00",
       "last_changed_at": "2026-12-15T16:21:08+00:00",
       "last_status": "ok"
@@ -5983,7 +5977,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:12+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:08+00:00",
+      "last_checked_at": "2026-12-17T09:58:01+00:00",
       "first_seen_at": "2026-12-15T16:21:12+00:00",
       "last_changed_at": "2026-12-15T16:21:12+00:00",
       "last_status": "ok"
@@ -5994,7 +5988,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:15+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:11+00:00",
+      "last_checked_at": "2026-12-17T09:58:04+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-17T02:51:32+00:00",
       "last_changed_at": "2026-12-17T02:51:32+00:00"
@@ -6005,7 +5999,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:19+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:15+00:00",
+      "last_checked_at": "2026-12-17T09:58:07+00:00",
       "first_seen_at": "2026-12-15T16:21:19+00:00",
       "last_changed_at": "2026-12-15T16:21:19+00:00",
       "last_status": "ok"
@@ -6016,7 +6010,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:23+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:19+00:00",
+      "last_checked_at": "2026-12-17T09:58:12+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-16T16:15:31+00:00",
       "last_changed_at": "2026-12-16T16:15:31+00:00"
@@ -6027,7 +6021,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:23+00:00",
+      "last_checked_at": "2026-12-17T09:58:15+00:00",
       "first_seen_at": "2026-12-15T16:21:27+00:00",
       "last_changed_at": "2026-12-15T16:21:27+00:00",
       "last_status": "ok"
@@ -6038,7 +6032,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:26+00:00",
+      "last_checked_at": "2026-12-17T09:58:17+00:00",
       "first_seen_at": "2026-12-15T16:21:32+00:00",
       "last_changed_at": "2026-12-15T16:21:32+00:00",
       "last_status": "ok"
@@ -6049,7 +6043,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:35+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:31+00:00",
+      "last_checked_at": "2026-12-17T09:58:22+00:00",
       "first_seen_at": "2026-12-15T16:21:35+00:00",
       "last_changed_at": "2026-12-15T16:21:35+00:00",
       "last_status": "ok"
@@ -6060,7 +6054,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:35+00:00",
+      "last_checked_at": "2026-12-17T09:58:25+00:00",
       "first_seen_at": "2026-12-15T16:21:40+00:00",
       "last_changed_at": "2026-12-15T16:21:40+00:00",
       "last_status": "ok"
@@ -6071,7 +6065,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:47+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:41+00:00",
+      "last_checked_at": "2026-12-17T09:58:30+00:00",
       "first_seen_at": "2026-12-15T16:21:47+00:00",
       "last_changed_at": "2026-12-15T16:21:47+00:00",
       "last_status": "ok"
@@ -6082,7 +6076,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:52+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:46+00:00",
+      "last_checked_at": "2026-12-17T09:58:36+00:00",
       "first_seen_at": "2026-12-15T16:21:52+00:00",
       "last_changed_at": "2026-12-15T16:21:52+00:00",
       "last_status": "ok"
@@ -6093,7 +6087,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:21:57+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:51+00:00",
+      "last_checked_at": "2026-12-17T09:58:41+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-16T16:15:56+00:00",
       "last_changed_at": "2026-12-16T16:15:56+00:00"
@@ -6104,7 +6098,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:01+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:40:58+00:00",
+      "last_checked_at": "2026-12-17T09:58:47+00:00",
       "first_seen_at": "2026-12-15T16:22:01+00:00",
       "last_changed_at": "2026-12-15T16:22:01+00:00",
       "last_status": "ok"
@@ -6115,7 +6109,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:08+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:41:07+00:00",
+      "last_checked_at": "2026-12-17T09:58:53+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-16T16:16:07+00:00",
       "last_changed_at": "2026-12-16T16:16:07+00:00"
@@ -6126,7 +6120,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:11+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:41:11+00:00",
+      "last_checked_at": "2026-12-17T09:58:56+00:00",
       "first_seen_at": "2026-12-15T16:22:11+00:00",
       "last_changed_at": "2026-12-15T16:22:11+00:00",
       "last_status": "ok"
@@ -6137,7 +6131,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:16+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:41:18+00:00",
+      "last_checked_at": "2026-12-17T09:59:00+00:00",
       "first_seen_at": "2026-12-15T16:22:16+00:00",
       "last_changed_at": "2026-12-15T16:22:16+00:00",
       "last_status": "ok"
@@ -6148,7 +6142,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:20+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:41:22+00:00",
+      "last_checked_at": "2026-12-17T09:59:04+00:00",
       "first_seen_at": "2026-12-15T16:22:20+00:00",
       "last_changed_at": "2026-12-15T16:22:20+00:00",
       "last_status": "ok"
@@ -6159,7 +6153,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:41:28+00:00",
+      "last_checked_at": "2026-12-17T09:59:09+00:00",
       "first_seen_at": "2026-12-15T16:22:24+00:00",
       "last_changed_at": "2026-12-15T16:22:24+00:00",
       "last_status": "ok"
@@ -6170,7 +6164,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:29+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:41:32+00:00",
+      "last_checked_at": "2026-12-17T09:59:13+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-16T16:16:23+00:00",
       "last_changed_at": "2026-12-16T16:16:23+00:00"
@@ -6181,7 +6175,7 @@
       "date": "2026-12-17",
       "first_checked_at": "2026-12-15T16:22:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-17T06:41:37+00:00",
+      "last_checked_at": "2026-12-17T09:59:17+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-17T02:52:52+00:00",
       "last_changed_at": "2026-12-17T02:52:52+00:00"
