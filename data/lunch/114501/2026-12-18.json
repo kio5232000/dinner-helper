@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-18",
+  "retrieved_at": "2026-12-18T01:50:58+00:00",
+  "first_seen_at": "2026-12-18T01:50:58+00:00",
+  "last_changed_at": "2026-12-18T01:50:58+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "d7618b4dca5ba6628f18849be7362365d71270961d9d0bd9795626b0c38b3c64",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-18",
+  "school_code": "114501",
+  "school_name": "市立仁德國中",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "筍絲炒肉片",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "麻婆豆腐",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "沙茶味美",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "蛤蜊湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
