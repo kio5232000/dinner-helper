@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-21",
+  "retrieved_at": "2026-12-20T16:10:54+00:00",
+  "first_seen_at": "2026-12-20T16:10:54+00:00",
+  "last_changed_at": "2026-12-20T16:10:54+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "8ed5c9302008d55f78c8a45f5f50360d14afa5ec34c5025d42a878e6d15abce6",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-21",
+  "school_code": "114504",
+  "school_name": "市立關廟國中",
+  "dishes": [
+    {
+      "name": "白飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "三杯雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "胡麻花椰菜",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "炒油菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "味噌湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

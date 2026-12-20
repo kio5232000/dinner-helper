@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-21",
+  "retrieved_at": "2026-12-20T16:09:08+00:00",
+  "first_seen_at": "2026-12-20T16:09:08+00:00",
+  "last_changed_at": "2026-12-20T16:09:08+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "0c2dec83332d95ebf657efaa48d8352a75b13917565a37c33fa7346ace76eec0",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-21",
+  "school_code": "213623",
+  "school_name": "市立進學國小",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "胡麻燒肉片",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "小魚乾豆干",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "枸杞青菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "南瓜玉米濃湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

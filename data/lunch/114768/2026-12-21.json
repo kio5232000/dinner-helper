@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
+  "retrieved_at": "2026-12-20T16:09:00+00:00",
+  "first_seen_at": "2026-12-20T16:09:00+00:00",
+  "last_changed_at": "2026-12-20T16:09:00+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "17976625359961aaf3bbc7e464e2de59c4879e382c692a6d211d08d6d0e24fe3",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-21",
+  "school_code": "114768",
+  "school_name": "市立新嘉國小",
+  "dishes": [
+    {
+      "name": "小米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "貴妃燒雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "玉米肉末",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "枸杞菠菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "甘藍蛋花湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

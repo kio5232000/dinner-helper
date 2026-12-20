@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-22",
+  "retrieved_at": "2026-12-20T16:11:40+00:00",
+  "first_seen_at": "2026-12-20T16:11:40+00:00",
+  "last_changed_at": "2026-12-20T16:11:40+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "9e4e8cbfb799dc4e059550dea6deeb05ddcd16d3e86d303705767972509f11de",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-22",
+  "school_code": "213623",
+  "school_name": "市立進學國小",
+  "dishes": [
+    {
+      "name": "小米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "麻油雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "杏鮑菇炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機蔬菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "紅豆湯圓",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "芭樂",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
