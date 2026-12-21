@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T01:43:28+00:00",
+  "checked_at": "2026-12-21T06:21:48+00:00",
   "pilot_only": true,
   "checked_dates": [
     "2026-12-21"
@@ -11,7 +11,6 @@
       "school_code": "114758",
       "status": "ok",
       "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "有機三色藜麥飯",
         "麻油雞",
@@ -25,9 +24,16 @@
       "name": "勝利國小",
       "date": "2026-12-21",
       "school_code": "213601",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "dishes": [
+        "小米飯",
+        "肉骨茶",
+        "泡芙高麗",
+        "有機蔬菜",
+        "紫菜小魚湯"
+      ],
+      "first_seen_at": "2026-12-21T06:19:37+00:00"
     },
     {
       "name": "新嘉國小",
@@ -35,7 +41,6 @@
       "school_code": "114768",
       "status": "ok",
       "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "小米飯",
         "貴妃燒雞",
@@ -51,7 +56,6 @@
       "school_code": "114734",
       "status": "ok",
       "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "紫米飯",
         "鼓汁豬腳",
@@ -68,7 +72,6 @@
       "school_code": "213640",
       "status": "ok",
       "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "胚芽飯",
         "沙茶翠玉肉片",
@@ -85,7 +88,6 @@
       "school_code": "213623",
       "status": "ok",
       "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "胡麻燒肉片",
@@ -101,7 +103,6 @@
       "school_code": "114669",
       "status": "ok",
       "source_url": "https://www.jsps.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "小米飯",
         "紅燒滷肉",
@@ -118,7 +119,6 @@
       "school_code": "213518",
       "status": "ok",
       "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "胚芽飯",
         "沙茶翠玉肉片",
@@ -135,7 +135,6 @@
       "school_code": "114785",
       "status": "ok",
       "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "白飯",
         "紅燒肉角",
@@ -149,9 +148,16 @@
       "name": "新南國小",
       "date": "2026-12-21",
       "school_code": "213615",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "dishes": [
+        "糙米飯",
+        "京醬肉絲",
+        "小黃瓜香腸片",
+        "薑炒青江菜",
+        "玉米濃湯"
+      ],
+      "first_seen_at": "2026-12-21T06:20:07+00:00"
     },
     {
       "name": "新興國小",
@@ -159,7 +165,6 @@
       "school_code": "213608",
       "status": "ok",
       "source_url": "https://www.sses.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "蔥爆肉",
@@ -176,7 +181,6 @@
       "school_code": "213620",
       "status": "ok",
       "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "蔥油淋雞",
@@ -190,17 +194,32 @@
       "name": "大港國小",
       "date": "2026-12-21",
       "school_code": "213637",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "dishes": [
+        "胚芽飯",
+        "南瓜燉肉",
+        "塔香海茸",
+        "有機大白菜",
+        "味噌小魚湯"
+      ],
+      "first_seen_at": "2026-12-21T06:20:26+00:00"
     },
     {
       "name": "崑山國小",
       "date": "2026-12-21",
       "school_code": "114776",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.kses.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "dishes": [
+        "麥片米飯",
+        "味噌燒肉",
+        "白菜寬粉",
+        "青江菜",
+        "冬瓜鴨肉湯",
+        "優格"
+      ],
+      "first_seen_at": "2026-12-21T06:20:29+00:00"
     },
     {
       "name": "楠西國小",
@@ -208,7 +227,6 @@
       "school_code": "114638",
       "status": "ok",
       "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "海苔飯",
         "三杯魚丁",
@@ -225,7 +243,6 @@
       "school_code": "114624",
       "status": "ok",
       "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "地瓜飯",
         "清蒸鱸魚",
@@ -242,7 +259,6 @@
       "school_code": "114635",
       "status": "ok",
       "source_url": "https://www.sases.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "韓式春川辣炒雞",
@@ -258,7 +274,6 @@
       "school_code": "213612",
       "status": "ok",
       "source_url": "https://www.zhes.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "蔥爆肉",
@@ -273,17 +288,32 @@
       "name": "立人國小",
       "date": "2026-12-21",
       "school_code": "213616",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "dishes": [
+        "芝麻飯",
+        "醬燒排骨",
+        "黃瓜肉片",
+        "柴魚菠菜",
+        "青菜豆腐湯",
+        "鮮奶"
+      ],
+      "first_seen_at": "2026-12-21T06:20:48+00:00"
     },
     {
       "name": "大內國中",
       "date": "2026-12-21",
       "school_code": "114522",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "dishes": [
+        "小米飯",
+        "高昇排骨",
+        "客家小炒",
+        "蒜香菠菜",
+        "茼蒿魚丸湯"
+      ],
+      "first_seen_at": "2026-12-21T06:20:57+00:00"
     },
     {
       "name": "新化國中",
@@ -291,7 +321,6 @@
       "school_code": "114509",
       "status": "ok",
       "source_url": "https://www.shjhs.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "韓式春川辣炒雞",
@@ -307,7 +336,6 @@
       "school_code": "114511",
       "status": "ok",
       "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "海苔飯",
         "三杯魚丁",
@@ -324,7 +352,6 @@
       "school_code": "114543",
       "status": "ok",
       "source_url": "https://www.dcjh.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "白米飯",
         "咖哩雞丁",
@@ -345,7 +372,6 @@
       "school_code": "114662",
       "status": "ok",
       "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "玉米飯",
         "香滷雞排",
@@ -362,7 +388,6 @@
       "school_code": "114504",
       "status": "ok",
       "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "白飯",
         "三杯雞",
@@ -378,7 +403,6 @@
       "school_code": "213618",
       "status": "ok",
       "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "蔥油淋雞",
@@ -394,7 +418,6 @@
       "school_code": "213629",
       "status": "ok",
       "source_url": "https://schoolweb.tn.edu.tw/~aces_www/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "塔香咕咕肉",
@@ -410,7 +433,6 @@
       "school_code": "114659",
       "status": "ok",
       "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "玉米飯",
         "香滷雞排",
@@ -427,7 +449,6 @@
       "school_code": "114660",
       "status": "ok",
       "source_url": "https://www.pwes.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "dishes": [
         "米飯",
         "腐乳燒雞",
@@ -441,9 +462,17 @@
       "name": "仁德國中",
       "date": "2026-12-21",
       "school_code": "114501",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-21",
-      "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "dishes": [
+        "米飯",
+        "瓜仔肉燥",
+        "滷海帶結",
+        "腐乳大白菜",
+        "蛋花湯",
+        "橘子"
+      ],
+      "first_seen_at": "2026-12-21T06:21:43+00:00"
     }
   ],
   "by_date": {
@@ -454,7 +483,6 @@
         "school_code": "114758",
         "status": "ok",
         "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "有機三色藜麥飯",
           "麻油雞",
@@ -468,9 +496,16 @@
         "name": "勝利國小",
         "date": "2026-12-21",
         "school_code": "213601",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "dishes": [
+          "小米飯",
+          "肉骨茶",
+          "泡芙高麗",
+          "有機蔬菜",
+          "紫菜小魚湯"
+        ],
+        "first_seen_at": "2026-12-21T06:19:37+00:00"
       },
       {
         "name": "新嘉國小",
@@ -478,7 +513,6 @@
         "school_code": "114768",
         "status": "ok",
         "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "小米飯",
           "貴妃燒雞",
@@ -494,7 +528,6 @@
         "school_code": "114734",
         "status": "ok",
         "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "紫米飯",
           "鼓汁豬腳",
@@ -511,7 +544,6 @@
         "school_code": "213640",
         "status": "ok",
         "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "胚芽飯",
           "沙茶翠玉肉片",
@@ -528,7 +560,6 @@
         "school_code": "213623",
         "status": "ok",
         "source_url": "https://www.chps.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "胡麻燒肉片",
@@ -544,7 +575,6 @@
         "school_code": "114669",
         "status": "ok",
         "source_url": "https://www.jsps.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "小米飯",
           "紅燒滷肉",
@@ -561,7 +591,6 @@
         "school_code": "213518",
         "status": "ok",
         "source_url": "https://www.cmjh.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "胚芽飯",
           "沙茶翠玉肉片",
@@ -578,7 +607,6 @@
         "school_code": "114785",
         "status": "ok",
         "source_url": "https://www.hwces.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "白飯",
           "紅燒肉角",
@@ -592,9 +620,16 @@
         "name": "新南國小",
         "date": "2026-12-21",
         "school_code": "213615",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.hnps.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "dishes": [
+          "糙米飯",
+          "京醬肉絲",
+          "小黃瓜香腸片",
+          "薑炒青江菜",
+          "玉米濃湯"
+        ],
+        "first_seen_at": "2026-12-21T06:20:07+00:00"
       },
       {
         "name": "新興國小",
@@ -602,7 +637,6 @@
         "school_code": "213608",
         "status": "ok",
         "source_url": "https://www.sses.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "蔥爆肉",
@@ -619,7 +653,6 @@
         "school_code": "213620",
         "status": "ok",
         "source_url": "https://www.ckes.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "蔥油淋雞",
@@ -633,17 +666,32 @@
         "name": "大港國小",
         "date": "2026-12-21",
         "school_code": "213637",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "dishes": [
+          "胚芽飯",
+          "南瓜燉肉",
+          "塔香海茸",
+          "有機大白菜",
+          "味噌小魚湯"
+        ],
+        "first_seen_at": "2026-12-21T06:20:26+00:00"
       },
       {
         "name": "崑山國小",
         "date": "2026-12-21",
         "school_code": "114776",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.kses.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "dishes": [
+          "麥片米飯",
+          "味噌燒肉",
+          "白菜寬粉",
+          "青江菜",
+          "冬瓜鴨肉湯",
+          "優格"
+        ],
+        "first_seen_at": "2026-12-21T06:20:29+00:00"
       },
       {
         "name": "楠西國小",
@@ -651,7 +699,6 @@
         "school_code": "114638",
         "status": "ok",
         "source_url": "https://www.nsps.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "海苔飯",
           "三杯魚丁",
@@ -668,7 +715,6 @@
         "school_code": "114624",
         "status": "ok",
         "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "地瓜飯",
           "清蒸鱸魚",
@@ -685,7 +731,6 @@
         "school_code": "114635",
         "status": "ok",
         "source_url": "https://www.sases.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "韓式春川辣炒雞",
@@ -701,7 +746,6 @@
         "school_code": "213612",
         "status": "ok",
         "source_url": "https://www.zhes.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "蔥爆肉",
@@ -716,17 +760,32 @@
         "name": "立人國小",
         "date": "2026-12-21",
         "school_code": "213616",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.lines.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "dishes": [
+          "芝麻飯",
+          "醬燒排骨",
+          "黃瓜肉片",
+          "柴魚菠菜",
+          "青菜豆腐湯",
+          "鮮奶"
+        ],
+        "first_seen_at": "2026-12-21T06:20:48+00:00"
       },
       {
         "name": "大內國中",
         "date": "2026-12-21",
         "school_code": "114522",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "dishes": [
+          "小米飯",
+          "高昇排骨",
+          "客家小炒",
+          "蒜香菠菜",
+          "茼蒿魚丸湯"
+        ],
+        "first_seen_at": "2026-12-21T06:20:57+00:00"
       },
       {
         "name": "新化國中",
@@ -734,7 +793,6 @@
         "school_code": "114509",
         "status": "ok",
         "source_url": "https://www.shjhs.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "韓式春川辣炒雞",
@@ -750,7 +808,6 @@
         "school_code": "114511",
         "status": "ok",
         "source_url": "https://www.yjjh.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "海苔飯",
           "三杯魚丁",
@@ -767,7 +824,6 @@
         "school_code": "114543",
         "status": "ok",
         "source_url": "https://www.dcjh.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "白米飯",
           "咖哩雞丁",
@@ -788,7 +844,6 @@
         "school_code": "114662",
         "status": "ok",
         "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "玉米飯",
           "香滷雞排",
@@ -805,7 +860,6 @@
         "school_code": "114504",
         "status": "ok",
         "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "白飯",
           "三杯雞",
@@ -821,7 +875,6 @@
         "school_code": "213618",
         "status": "ok",
         "source_url": "https://www.kyes.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "蔥油淋雞",
@@ -837,7 +890,6 @@
         "school_code": "213629",
         "status": "ok",
         "source_url": "https://schoolweb.tn.edu.tw/~aces_www/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "塔香咕咕肉",
@@ -853,7 +905,6 @@
         "school_code": "114659",
         "status": "ok",
         "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "玉米飯",
           "香滷雞排",
@@ -870,7 +921,6 @@
         "school_code": "114660",
         "status": "ok",
         "source_url": "https://www.pwes.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
         "dishes": [
           "米飯",
           "腐乳燒雞",
@@ -884,9 +934,17 @@
         "name": "仁德國中",
         "date": "2026-12-21",
         "school_code": "114501",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-21",
-        "last_check_note": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "dishes": [
+          "米飯",
+          "瓜仔肉燥",
+          "滷海帶結",
+          "腐乳大白菜",
+          "蛋花湯",
+          "橘子"
+        ],
+        "first_seen_at": "2026-12-21T06:21:43+00:00"
       }
     ],
     "2026-12-22": [
