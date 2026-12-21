@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-22",
+  "retrieved_at": "2026-12-21T10:44:10+00:00",
+  "first_seen_at": "2026-12-21T10:44:10+00:00",
+  "last_changed_at": "2026-12-21T10:44:10+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "1a64c56ccca41ac9d4b4b782f8d2a5f3e6b8efe8bf1fb2dcd5415f86ebf1fc16",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-22",
+  "school_code": "114522",
+  "school_name": "市立大內國中",
+  "dishes": [
+    {
+      "name": "紫米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "白菜香菇雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "小黃瓜炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機小松菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "紅豆湯圓",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "香蕉",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
