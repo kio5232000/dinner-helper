@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://web.slps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-23",
+  "retrieved_at": "2026-12-21T20:15:59+00:00",
+  "first_seen_at": "2026-12-21T20:15:59+00:00",
+  "last_changed_at": "2026-12-21T20:15:59+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "60b06b69ece4a53e928fde5efc754809df514f6f3e4220b04242ecd96f2fb88b",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-23",
+  "school_code": "213601",
+  "school_name": "市立東區勝利國小",
+  "dishes": [
+    {
+      "name": "通心麵",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "義式白醬",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "鬆餅",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "青花菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "翡翠湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "香蕉",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

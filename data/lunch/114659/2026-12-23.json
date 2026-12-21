@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.mdes.tn.edu.tw/index.php?period=2026-12-23",
+  "retrieved_at": "2026-12-21T20:17:21+00:00",
+  "first_seen_at": "2026-12-21T20:17:21+00:00",
+  "last_changed_at": "2026-12-21T20:17:21+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "e1e2bc807c8c145b736eb8cc31ac5c902858fa8f9faeb7f8f4aebd92310340f2",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-23",
+  "school_code": "114659",
+  "school_name": "市立麻豆國小",
+  "dishes": [
+    {
+      "name": "白醬雞肉義大利麵",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "白醬雞肉義大利麵料",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "龍蝦沙拉甜筒",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香青花菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "紅豆芝麻包心粉圓",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "光泉保久乳",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

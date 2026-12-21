@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-23",
+  "retrieved_at": "2026-12-21T20:16:38+00:00",
+  "first_seen_at": "2026-12-21T20:16:38+00:00",
+  "last_changed_at": "2026-12-21T20:16:38+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "d10f395434de1cb369a7176e484e8ea959907d5cda1f4a859124a9101a5198f7",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-23",
+  "school_code": "114624",
+  "school_name": "市立大灣國小",
+  "dishes": [
+    {
+      "name": "義大利筆尖麵",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "烤雞腿",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "義大利肉醬",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "護眼美蔬",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "綠豆地瓜湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "杯子蛋糕",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
