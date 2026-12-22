@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Taipei",
-  "checked_at": "2026-12-22T07:03:40+00:00",
+  "checked_at": "2026-12-22T10:31:07+00:00",
   "note": "first_seen_at is earliest OUR SYSTEM observed; not the school's publication time",
   "observations": {
     "114758:2026-12-01": {
@@ -6191,10 +6191,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:15:57+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:15:57+00:00",
+      "last_checked_at": "2026-12-22T10:21:41+00:00",
       "first_seen_at": "2026-12-21T20:15:57+00:00",
       "last_changed_at": "2026-12-21T20:15:57+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213601:2026-12-23": {
       "school_code": "213601",
@@ -6202,10 +6203,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:15:59+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:15:59+00:00",
+      "last_checked_at": "2026-12-22T10:22:00+00:00",
       "first_seen_at": "2026-12-21T20:15:59+00:00",
       "last_changed_at": "2026-12-21T20:15:59+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114768:2026-12-23": {
       "school_code": "114768",
@@ -6213,10 +6215,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:00+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:00+00:00",
+      "last_checked_at": "2026-12-22T10:22:19+00:00",
       "first_seen_at": "2026-12-21T20:16:00+00:00",
       "last_changed_at": "2026-12-21T20:16:00+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114734:2026-12-23": {
       "school_code": "114734",
@@ -6224,10 +6227,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:02+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:02+00:00",
+      "last_checked_at": "2026-12-22T10:22:38+00:00",
       "first_seen_at": "2026-12-21T20:16:02+00:00",
       "last_changed_at": "2026-12-21T20:16:02+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213640:2026-12-23": {
       "school_code": "213640",
@@ -6235,10 +6239,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:04+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:04+00:00",
+      "last_checked_at": "2026-12-22T10:22:57+00:00",
       "first_seen_at": "2026-12-21T20:16:04+00:00",
       "last_changed_at": "2026-12-21T20:16:04+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213623:2026-12-23": {
       "school_code": "213623",
@@ -6246,10 +6251,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:05+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:05+00:00",
+      "last_checked_at": "2026-12-22T10:23:17+00:00",
       "first_seen_at": "2026-12-21T20:16:05+00:00",
       "last_changed_at": "2026-12-21T20:16:05+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114669:2026-12-23": {
       "school_code": "114669",
@@ -6257,10 +6263,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:09+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:09+00:00",
+      "last_checked_at": "2026-12-22T10:23:36+00:00",
       "first_seen_at": "2026-12-21T20:16:09+00:00",
       "last_changed_at": "2026-12-21T20:16:09+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213518:2026-12-23": {
       "school_code": "213518",
@@ -6268,10 +6275,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:13+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:13+00:00",
+      "last_checked_at": "2026-12-22T10:23:54+00:00",
       "first_seen_at": "2026-12-21T20:16:13+00:00",
       "last_changed_at": "2026-12-21T20:16:13+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114785:2026-12-23": {
       "school_code": "114785",
@@ -6279,10 +6287,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:17+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:17+00:00",
+      "last_checked_at": "2026-12-22T10:24:14+00:00",
       "first_seen_at": "2026-12-21T20:16:17+00:00",
       "last_changed_at": "2026-12-21T20:16:17+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213615:2026-12-23": {
       "school_code": "213615",
@@ -6290,9 +6299,9 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:21+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:21+00:00",
+      "last_checked_at": "2026-12-22T10:24:32+00:00",
       "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213608:2026-12-23": {
       "school_code": "213608",
@@ -6300,10 +6309,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:24+00:00",
+      "last_checked_at": "2026-12-22T10:24:51+00:00",
       "first_seen_at": "2026-12-21T20:16:24+00:00",
       "last_changed_at": "2026-12-21T20:16:24+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213620:2026-12-23": {
       "school_code": "213620",
@@ -6311,10 +6321,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:27+00:00",
+      "last_checked_at": "2026-12-22T10:25:10+00:00",
       "first_seen_at": "2026-12-21T20:16:27+00:00",
       "last_changed_at": "2026-12-21T20:16:27+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213637:2026-12-23": {
       "school_code": "213637",
@@ -6322,9 +6333,9 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:29+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:29+00:00",
+      "last_checked_at": "2026-12-22T10:25:29+00:00",
       "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114776:2026-12-23": {
       "school_code": "114776",
@@ -6332,10 +6343,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:32+00:00",
+      "last_checked_at": "2026-12-22T10:25:48+00:00",
       "first_seen_at": "2026-12-21T20:16:32+00:00",
       "last_changed_at": "2026-12-21T20:16:32+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114638:2026-12-23": {
       "school_code": "114638",
@@ -6343,9 +6355,9 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:35+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:35+00:00",
+      "last_checked_at": "2026-12-22T10:26:07+00:00",
       "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114624:2026-12-23": {
       "school_code": "114624",
@@ -6353,10 +6365,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:38+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:38+00:00",
+      "last_checked_at": "2026-12-22T10:26:26+00:00",
       "first_seen_at": "2026-12-21T20:16:38+00:00",
       "last_changed_at": "2026-12-21T20:16:38+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114635:2026-12-23": {
       "school_code": "114635",
@@ -6364,10 +6377,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:40+00:00",
+      "last_checked_at": "2026-12-22T10:26:45+00:00",
       "first_seen_at": "2026-12-21T20:16:40+00:00",
       "last_changed_at": "2026-12-21T20:16:40+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213612:2026-12-23": {
       "school_code": "213612",
@@ -6375,10 +6389,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:45+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:45+00:00",
+      "last_checked_at": "2026-12-22T10:27:03+00:00",
       "first_seen_at": "2026-12-21T20:16:45+00:00",
       "last_changed_at": "2026-12-21T20:16:45+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213616:2026-12-23": {
       "school_code": "213616",
@@ -6386,9 +6401,9 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:48+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:48+00:00",
+      "last_checked_at": "2026-12-22T10:27:22+00:00",
       "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114522:2026-12-23": {
       "school_code": "114522",
@@ -6396,10 +6411,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:52+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:52+00:00",
+      "last_checked_at": "2026-12-22T10:27:41+00:00",
       "first_seen_at": "2026-12-21T20:16:52+00:00",
       "last_changed_at": "2026-12-21T20:16:52+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114509:2026-12-23": {
       "school_code": "114509",
@@ -6407,10 +6423,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:56+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:16:56+00:00",
+      "last_checked_at": "2026-12-22T10:28:00+00:00",
       "first_seen_at": "2026-12-21T20:16:56+00:00",
       "last_changed_at": "2026-12-21T20:16:56+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114511:2026-12-23": {
       "school_code": "114511",
@@ -6418,9 +6435,9 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:00+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:00+00:00",
+      "last_checked_at": "2026-12-22T10:28:19+00:00",
       "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114543:2026-12-23": {
       "school_code": "114543",
@@ -6428,10 +6445,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:04+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:04+00:00",
+      "last_checked_at": "2026-12-22T10:28:38+00:00",
       "first_seen_at": "2026-12-21T20:17:04+00:00",
       "last_changed_at": "2026-12-21T20:17:04+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114662:2026-12-23": {
       "school_code": "114662",
@@ -6439,9 +6457,9 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:10+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:10+00:00",
+      "last_checked_at": "2026-12-22T10:28:56+00:00",
       "last_status": "unavailable",
-      "last_error": "ValueError: No matching school/date lunch heading on this page"
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114504:2026-12-23": {
       "school_code": "114504",
@@ -6449,10 +6467,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:11+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:11+00:00",
+      "last_checked_at": "2026-12-22T10:29:15+00:00",
       "first_seen_at": "2026-12-21T20:17:11+00:00",
       "last_changed_at": "2026-12-21T20:17:11+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213618:2026-12-23": {
       "school_code": "213618",
@@ -6460,10 +6479,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:15+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:15+00:00",
+      "last_checked_at": "2026-12-22T10:29:34+00:00",
       "first_seen_at": "2026-12-21T20:17:15+00:00",
       "last_changed_at": "2026-12-21T20:17:15+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "213629:2026-12-23": {
       "school_code": "213629",
@@ -6471,10 +6491,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:18+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:18+00:00",
+      "last_checked_at": "2026-12-22T10:29:53+00:00",
       "first_seen_at": "2026-12-21T20:17:18+00:00",
       "last_changed_at": "2026-12-21T20:17:18+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114659:2026-12-23": {
       "school_code": "114659",
@@ -6482,10 +6503,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:21+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:21+00:00",
+      "last_checked_at": "2026-12-22T10:30:11+00:00",
       "first_seen_at": "2026-12-21T20:17:21+00:00",
       "last_changed_at": "2026-12-21T20:17:21+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114660:2026-12-23": {
       "school_code": "114660",
@@ -6493,10 +6515,11 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:24+00:00",
+      "last_checked_at": "2026-12-22T10:30:29+00:00",
       "first_seen_at": "2026-12-21T20:17:24+00:00",
       "last_changed_at": "2026-12-21T20:17:24+00:00",
-      "last_status": "ok"
+      "last_status": "unavailable",
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     "114501:2026-12-23": {
       "school_code": "114501",
@@ -6504,9 +6527,9 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-21T20:17:27+00:00",
+      "last_checked_at": "2026-12-22T10:30:48+00:00",
       "last_status": "unavailable",
-      "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
+      "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     }
   }
 }
