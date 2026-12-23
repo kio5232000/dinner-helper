@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://dses.dses.tn.edu.tw/index.php?period=2026-12-24",
+  "retrieved_at": "2026-12-23T17:55:33+00:00",
+  "first_seen_at": "2026-12-23T17:55:33+00:00",
+  "last_changed_at": "2026-12-23T17:55:33+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "49aab2f7b7216c55d84b9bba879bf72de5098344c69508fd2342c65f2dac7a03",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-24",
+  "school_code": "114662",
+  "school_name": "市立大山國小",
+  "dishes": [
+    {
+      "name": "白飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "紅燒豆腐魚",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "絲瓜炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香菠菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "大黃瓜湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "蘋果",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
