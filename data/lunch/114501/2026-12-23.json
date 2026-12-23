@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-23",
+  "retrieved_at": "2026-12-23T02:58:43+00:00",
+  "first_seen_at": "2026-12-23T02:58:43+00:00",
+  "last_changed_at": "2026-12-23T02:58:43+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "57f2453066422990152aca5608e2940a591a029cec623dcbcda1da046651985d",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-23",
+  "school_code": "114501",
+  "school_name": "市立仁德國中",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香排骨",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "什錦玉米",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "堅果高麗菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "蘿蔔雞湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "百香果",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
