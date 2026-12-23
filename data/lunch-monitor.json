@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Taipei",
-  "checked_at": "2026-12-23T02:58:49+00:00",
+  "checked_at": "2026-12-23T06:35:02+00:00",
   "note": "first_seen_at is earliest OUR SYSTEM observed; not the school's publication time",
   "observations": {
     "114758:2026-12-02": {
@@ -5861,7 +5861,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:15:57+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:56:44+00:00",
+      "last_checked_at": "2026-12-23T06:33:02+00:00",
       "first_seen_at": "2026-12-21T20:15:57+00:00",
       "last_changed_at": "2026-12-21T20:15:57+00:00",
       "last_status": "ok"
@@ -5872,7 +5872,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:15:59+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:56:47+00:00",
+      "last_checked_at": "2026-12-23T06:33:05+00:00",
       "first_seen_at": "2026-12-21T20:15:59+00:00",
       "last_changed_at": "2026-12-21T20:15:59+00:00",
       "last_status": "ok"
@@ -5883,7 +5883,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:00+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:56:52+00:00",
+      "last_checked_at": "2026-12-23T06:33:08+00:00",
       "first_seen_at": "2026-12-21T20:16:00+00:00",
       "last_changed_at": "2026-12-21T20:16:00+00:00",
       "last_status": "ok"
@@ -5894,7 +5894,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:02+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:56:54+00:00",
+      "last_checked_at": "2026-12-23T06:33:11+00:00",
       "first_seen_at": "2026-12-21T20:16:02+00:00",
       "last_changed_at": "2026-12-21T20:16:02+00:00",
       "last_status": "ok"
@@ -5905,7 +5905,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:04+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:56:57+00:00",
+      "last_checked_at": "2026-12-23T06:33:13+00:00",
       "first_seen_at": "2026-12-21T20:16:04+00:00",
       "last_changed_at": "2026-12-21T20:16:04+00:00",
       "last_status": "ok"
@@ -5916,7 +5916,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:05+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:56:59+00:00",
+      "last_checked_at": "2026-12-23T06:33:15+00:00",
       "first_seen_at": "2026-12-21T20:16:05+00:00",
       "last_changed_at": "2026-12-21T20:16:05+00:00",
       "last_status": "ok"
@@ -5927,7 +5927,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:09+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:05+00:00",
+      "last_checked_at": "2026-12-23T06:33:23+00:00",
       "first_seen_at": "2026-12-21T20:16:09+00:00",
       "last_changed_at": "2026-12-21T20:16:09+00:00",
       "last_status": "ok"
@@ -5938,7 +5938,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:13+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:08+00:00",
+      "last_checked_at": "2026-12-23T06:33:26+00:00",
       "first_seen_at": "2026-12-21T20:16:13+00:00",
       "last_changed_at": "2026-12-21T20:16:13+00:00",
       "last_status": "ok"
@@ -5949,7 +5949,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:17+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:14+00:00",
+      "last_checked_at": "2026-12-23T06:33:32+00:00",
       "first_seen_at": "2026-12-21T20:16:17+00:00",
       "last_changed_at": "2026-12-21T20:16:17+00:00",
       "last_status": "ok"
@@ -5960,7 +5960,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:21+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:20+00:00",
+      "last_checked_at": "2026-12-23T06:33:37+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-22T12:55:04+00:00",
       "last_changed_at": "2026-12-22T12:55:04+00:00"
@@ -5971,7 +5971,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:24+00:00",
+      "last_checked_at": "2026-12-23T06:33:41+00:00",
       "first_seen_at": "2026-12-21T20:16:24+00:00",
       "last_changed_at": "2026-12-21T20:16:24+00:00",
       "last_status": "ok"
@@ -5982,7 +5982,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:28+00:00",
+      "last_checked_at": "2026-12-23T06:33:45+00:00",
       "first_seen_at": "2026-12-21T20:16:27+00:00",
       "last_changed_at": "2026-12-21T20:16:27+00:00",
       "last_status": "ok"
@@ -5993,7 +5993,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:29+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:31+00:00",
+      "last_checked_at": "2026-12-23T06:33:48+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6003,7 +6003,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:35+00:00",
+      "last_checked_at": "2026-12-23T06:33:51+00:00",
       "first_seen_at": "2026-12-21T20:16:32+00:00",
       "last_changed_at": "2026-12-21T20:16:32+00:00",
       "last_status": "ok"
@@ -6014,7 +6014,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:35+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:40+00:00",
+      "last_checked_at": "2026-12-23T06:33:56+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-22T17:59:00+00:00",
       "last_changed_at": "2026-12-22T17:59:00+00:00"
@@ -6025,7 +6025,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:38+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:43+00:00",
+      "last_checked_at": "2026-12-23T06:33:59+00:00",
       "first_seen_at": "2026-12-21T20:16:38+00:00",
       "last_changed_at": "2026-12-21T20:16:38+00:00",
       "last_status": "ok"
@@ -6036,7 +6036,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:46+00:00",
+      "last_checked_at": "2026-12-23T06:34:02+00:00",
       "first_seen_at": "2026-12-21T20:16:40+00:00",
       "last_changed_at": "2026-12-21T20:16:40+00:00",
       "last_status": "ok"
@@ -6047,7 +6047,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:45+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:50+00:00",
+      "last_checked_at": "2026-12-23T06:34:05+00:00",
       "first_seen_at": "2026-12-21T20:16:45+00:00",
       "last_changed_at": "2026-12-21T20:16:45+00:00",
       "last_status": "ok"
@@ -6058,7 +6058,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:48+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:54+00:00",
+      "last_checked_at": "2026-12-23T06:34:09+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-22T12:55:41+00:00",
       "last_changed_at": "2026-12-22T12:55:41+00:00"
@@ -6069,7 +6069,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:52+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:57:59+00:00",
+      "last_checked_at": "2026-12-23T06:34:14+00:00",
       "first_seen_at": "2026-12-21T20:16:52+00:00",
       "last_changed_at": "2026-12-21T20:16:52+00:00",
       "last_status": "ok"
@@ -6080,7 +6080,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:16:56+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:04+00:00",
+      "last_checked_at": "2026-12-23T06:34:17+00:00",
       "first_seen_at": "2026-12-21T20:16:56+00:00",
       "last_changed_at": "2026-12-21T20:16:56+00:00",
       "last_status": "ok"
@@ -6091,7 +6091,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:00+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:09+00:00",
+      "last_checked_at": "2026-12-23T06:34:23+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6101,7 +6101,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:04+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:13+00:00",
+      "last_checked_at": "2026-12-23T06:34:27+00:00",
       "first_seen_at": "2026-12-21T20:17:04+00:00",
       "last_changed_at": "2026-12-21T20:17:04+00:00",
       "last_status": "ok"
@@ -6112,7 +6112,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:10+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:20+00:00",
+      "last_checked_at": "2026-12-23T06:34:34+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-22T17:59:39+00:00",
       "last_changed_at": "2026-12-22T17:59:39+00:00"
@@ -6123,7 +6123,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:11+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:23+00:00",
+      "last_checked_at": "2026-12-23T06:34:37+00:00",
       "first_seen_at": "2026-12-21T20:17:11+00:00",
       "last_changed_at": "2026-12-21T20:17:11+00:00",
       "last_status": "ok"
@@ -6134,7 +6134,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:15+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:28+00:00",
+      "last_checked_at": "2026-12-23T06:34:42+00:00",
       "first_seen_at": "2026-12-21T20:17:15+00:00",
       "last_changed_at": "2026-12-21T20:17:15+00:00",
       "last_status": "ok"
@@ -6145,7 +6145,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:18+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:32+00:00",
+      "last_checked_at": "2026-12-23T06:34:45+00:00",
       "first_seen_at": "2026-12-21T20:17:18+00:00",
       "last_changed_at": "2026-12-21T20:17:18+00:00",
       "last_status": "ok"
@@ -6156,7 +6156,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:21+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:35+00:00",
+      "last_checked_at": "2026-12-23T06:34:49+00:00",
       "first_seen_at": "2026-12-21T20:17:21+00:00",
       "last_changed_at": "2026-12-21T20:17:21+00:00",
       "last_status": "ok"
@@ -6167,7 +6167,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:39+00:00",
+      "last_checked_at": "2026-12-23T06:34:53+00:00",
       "first_seen_at": "2026-12-21T20:17:24+00:00",
       "last_changed_at": "2026-12-21T20:17:24+00:00",
       "last_status": "ok"
@@ -6178,7 +6178,7 @@
       "date": "2026-12-23",
       "first_checked_at": "2026-12-21T20:17:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-23T02:58:43+00:00",
+      "last_checked_at": "2026-12-23T06:34:57+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-23T02:58:43+00:00",
       "last_changed_at": "2026-12-23T02:58:43+00:00"
