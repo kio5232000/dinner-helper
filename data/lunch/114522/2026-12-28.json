@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-28",
+  "retrieved_at": "2026-12-27T17:23:39+00:00",
+  "first_seen_at": "2026-12-27T17:23:39+00:00",
+  "last_changed_at": "2026-12-27T17:23:39+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "dfc3a98fa561718e6e7c0a6b18ae5221af86a7ff5a969acb9e49ac48f331ff11",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-28",
+  "school_code": "114522",
+  "school_name": "市立大內國中",
+  "dishes": [
+    {
+      "name": "小米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "南瓜燉肉",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "聰明鮪魚蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "油菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "蒜頭雞湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "肉鬆麵包",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-29",
+  "retrieved_at": "2026-12-27T17:25:16+00:00",
+  "first_seen_at": "2026-12-27T17:25:16+00:00",
+  "last_changed_at": "2026-12-27T17:25:16+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "d657583141616986cafd3bf407b9ac61e67d1464b2947f9f442c8accab6a7654",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-29",
+  "school_code": "114522",
+  "school_name": "市立大內國中",
+  "dishes": [
+    {
+      "name": "紫米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "蠔油雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "高麗菜肉片",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機福山萵苣",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "蘿蔔排骨湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "養樂多鮮奶",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
