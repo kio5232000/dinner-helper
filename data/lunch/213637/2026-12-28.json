@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.takes.tn.edu.tw/index.php?period=2026-12-28",
+  "retrieved_at": "2026-12-28T02:25:03+00:00",
+  "first_seen_at": "2026-12-28T02:25:03+00:00",
+  "last_changed_at": "2026-12-28T02:25:03+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "6f87631fd7fdb7809847433e12a8d6bd8fe9c9edd8588fc6fb1f3a54db666abf",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-28",
+  "school_code": "213637",
+  "school_name": "市立大港國小",
+  "dishes": [
+    {
+      "name": "小米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "日式豬肉丼",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "小黃瓜炒香腸",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "燙有機小松菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "絲瓜蛤蜊湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
