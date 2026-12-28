@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
+  "retrieved_at": "2026-12-28T07:24:34+00:00",
+  "first_seen_at": "2026-12-28T07:24:34+00:00",
+  "last_changed_at": "2026-12-28T07:24:34+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "642e44cdcbc5c357c448a1f3b8128d28b39f8fdc0f77b69d754154f00be2a000",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-28",
+  "school_code": "213640",
+  "school_name": "市立崇明國小",
+  "dishes": [
+    {
+      "name": "胚芽飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "馬鈴薯煨豬腱肉",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "牛排醬熱炒雞絲豆芽",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "雙色花椰",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "里港餛飩湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "葡萄",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

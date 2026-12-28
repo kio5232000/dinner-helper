@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
+  "retrieved_at": "2026-12-28T07:24:29+00:00",
+  "first_seen_at": "2026-12-28T07:24:29+00:00",
+  "last_changed_at": "2026-12-28T07:24:29+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "78e190d031f56a678ec0500f05daebc9fc6855f66721be0cad18795adb0fc634",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-28",
+  "school_code": "114768",
+  "school_name": "市立新嘉國小",
+  "dishes": [
+    {
+      "name": "藜麥飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "冬瓜燒肉",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "螞蟻上樹",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機黑葉白菜炒胡蘿蔔",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "黃瓜針菇湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

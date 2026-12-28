@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T02:26:08+00:00",
+  "checked_at": "2026-12-28T07:26:32+00:00",
   "pilot_only": true,
   "checked_dates": [
     "2026-12-28"
@@ -9,9 +9,16 @@
       "name": "柳營國小",
       "date": "2026-12-28",
       "school_code": "114758",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
-      "last_check_note": "HTTPError: HTTP Error 500: Internal Server Error"
+      "dishes": [
+        "十八穀飯",
+        "韓式泡菜炒肉片",
+        "炒四色",
+        "有機蘿蔓萵苣",
+        "山藥雞肉湯"
+      ],
+      "first_seen_at": "2026-12-28T07:24:23+00:00"
     },
     {
       "name": "勝利國小",
@@ -32,25 +39,48 @@
       "name": "新嘉國小",
       "date": "2026-12-28",
       "school_code": "114768",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
-      "last_check_note": "HTTPError: HTTP Error 500: Internal Server Error"
+      "dishes": [
+        "藜麥飯",
+        "冬瓜燒肉",
+        "螞蟻上樹",
+        "有機黑葉白菜炒胡蘿蔔",
+        "黃瓜針菇湯"
+      ],
+      "first_seen_at": "2026-12-28T07:24:29+00:00"
     },
     {
       "name": "新生國小",
       "date": "2026-12-28",
       "school_code": "114734",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
-      "last_check_note": "HTTPError: HTTP Error 500: Internal Server Error"
+      "dishes": [
+        "紫米飯",
+        "瓜子肉",
+        "豆皮滷白菜",
+        "培根花椰菜",
+        "蔥香魚丸湯",
+        "時令水果"
+      ],
+      "first_seen_at": "2026-12-28T07:24:32+00:00"
     },
     {
       "name": "崇明國小",
       "date": "2026-12-28",
       "school_code": "213640",
-      "status": "unavailable",
+      "status": "ok",
       "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
-      "last_check_note": "HTTPError: HTTP Error 500: Internal Server Error"
+      "dishes": [
+        "胚芽飯",
+        "馬鈴薯煨豬腱肉",
+        "牛排醬熱炒雞絲豆芽",
+        "雙色花椰",
+        "里港餛飩湯",
+        "葡萄"
+      ],
+      "first_seen_at": "2026-12-28T07:24:34+00:00"
     },
     {
       "name": "進學國小",
@@ -456,9 +486,16 @@
         "name": "柳營國小",
         "date": "2026-12-28",
         "school_code": "114758",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://new.lyes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
-        "last_check_note": "HTTPError: HTTP Error 500: Internal Server Error"
+        "dishes": [
+          "十八穀飯",
+          "韓式泡菜炒肉片",
+          "炒四色",
+          "有機蘿蔓萵苣",
+          "山藥雞肉湯"
+        ],
+        "first_seen_at": "2026-12-28T07:24:23+00:00"
       },
       {
         "name": "勝利國小",
@@ -479,25 +516,48 @@
         "name": "新嘉國小",
         "date": "2026-12-28",
         "school_code": "114768",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://www2.hces.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
-        "last_check_note": "HTTPError: HTTP Error 500: Internal Server Error"
+        "dishes": [
+          "藜麥飯",
+          "冬瓜燒肉",
+          "螞蟻上樹",
+          "有機黑葉白菜炒胡蘿蔔",
+          "黃瓜針菇湯"
+        ],
+        "first_seen_at": "2026-12-28T07:24:29+00:00"
       },
       {
         "name": "新生國小",
         "date": "2026-12-28",
         "school_code": "114734",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://web.sisps.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
-        "last_check_note": "HTTPError: HTTP Error 500: Internal Server Error"
+        "dishes": [
+          "紫米飯",
+          "瓜子肉",
+          "豆皮滷白菜",
+          "培根花椰菜",
+          "蔥香魚丸湯",
+          "時令水果"
+        ],
+        "first_seen_at": "2026-12-28T07:24:32+00:00"
       },
       {
         "name": "崇明國小",
         "date": "2026-12-28",
         "school_code": "213640",
-        "status": "unavailable",
+        "status": "ok",
         "source_url": "https://old.cmes.tn.edu.tw/modules/tad_lunch3/index.php?period=2026-12-28",
-        "last_check_note": "HTTPError: HTTP Error 500: Internal Server Error"
+        "dishes": [
+          "胚芽飯",
+          "馬鈴薯煨豬腱肉",
+          "牛排醬熱炒雞絲豆芽",
+          "雙色花椰",
+          "里港餛飩湯",
+          "葡萄"
+        ],
+        "first_seen_at": "2026-12-28T07:24:34+00:00"
       },
       {
         "name": "進學國小",
