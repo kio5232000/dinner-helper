@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.shjhs.tn.edu.tw/index.php?period=2026-12-30",
+  "retrieved_at": "2026-12-28T21:31:58+00:00",
+  "first_seen_at": "2026-12-28T21:31:58+00:00",
+  "last_changed_at": "2026-12-28T21:31:58+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "224b889aec02eb62738ad4a818d029f9eb566992ae4b59b671e373ec6f3d7d3a",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-30",
+  "school_code": "114509",
+  "school_name": "市立新化國中",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "酥炸虱目魚柳",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "翡翠羹",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "蒜香綠花菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "綠豆湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "橘子",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}
