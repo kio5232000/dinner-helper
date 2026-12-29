@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dnjh.tn.edu.tw/index.php?period=2026-12-31",
+  "retrieved_at": "2026-12-29T18:52:16+00:00",
+  "first_seen_at": "2026-12-29T18:52:16+00:00",
+  "last_changed_at": "2026-12-29T18:52:16+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "d0643ae73dee2a4cdc8c4aca20dd09ca6fa05cd87b30364bc2825abb2032d20c",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-31",
+  "school_code": "114522",
+  "school_name": "市立大內國中",
+  "dishes": [
+    {
+      "name": "麥片飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "咖哩飯",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "香酥雞",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "燙花椰菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "什錦火鍋湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}

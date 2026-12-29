@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.dwps.tn.edu.tw/index.php?period=2026-12-31",
+  "retrieved_at": "2026-12-29T18:52:03+00:00",
+  "first_seen_at": "2026-12-29T18:52:03+00:00",
+  "last_changed_at": "2026-12-29T18:52:03+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "e9e88ba187d26626fe2493f89a5914471c1f04c7fe96008093f8d23216125bec",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-31",
+  "school_code": "114624",
+  "school_name": "市立大灣國小",
+  "dishes": [
+    {
+      "name": "糙米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "三杯雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "紅娘炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "有機黑葉白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "蘿蔔豚肉湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "萬丹保久乳",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

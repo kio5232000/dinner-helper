@@ -1,0 +1,46 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.gmjh.tn.edu.tw/index.php?period=2026-12-31",
+  "retrieved_at": "2026-12-29T18:52:33+00:00",
+  "first_seen_at": "2026-12-29T18:52:33+00:00",
+  "last_changed_at": "2026-12-29T18:52:33+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "3b5ae047d769fa43ecfd699f3ee4188cd6cd515e60f66bded1b02f043dfaedc8",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-31",
+  "school_code": "114504",
+  "school_name": "市立關廟國中",
+  "dishes": [
+    {
+      "name": "白飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "黑胡椒豬柳",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "胡瓜炒木耳",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "炒青江菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "魚丸湯",
+      "category": "湯品",
+      "photo_url": null
+    },
+    {
+      "name": "牛乳",
+      "category": "附餐",
+      "photo_url": null
+    }
+  ]
+}

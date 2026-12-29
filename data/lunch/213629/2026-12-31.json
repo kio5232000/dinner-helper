@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://schoolweb.tn.edu.tw/~aces_www/index.php?period=2026-12-31",
+  "retrieved_at": "2026-12-29T18:52:40+00:00",
+  "first_seen_at": "2026-12-29T18:52:40+00:00",
+  "last_changed_at": "2026-12-29T18:52:40+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "88f6c21f7f910c0fe956043057dcc3ff5f4331401ec11bb7047ba4df995b15a6",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-31",
+  "school_code": "213629",
+  "school_name": "市立安慶國小",
+  "dishes": [
+    {
+      "name": "米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "油蔥雞肉絲",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "韓式炒年糕",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "薑絲青油菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "蔬菜薑母鴨湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
