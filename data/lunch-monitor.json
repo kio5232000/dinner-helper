@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Taipei",
-  "checked_at": "2026-12-30T10:52:52+00:00",
+  "checked_at": "2026-12-30T13:04:52+00:00",
   "note": "first_seen_at is earliest OUR SYSTEM observed; not the school's publication time",
   "observations": {
     "114758:2026-12-09": {
@@ -6482,7 +6482,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:21+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:01+00:00",
+      "last_checked_at": "2026-12-30T13:02:58+00:00",
       "first_seen_at": "2026-12-29T18:51:21+00:00",
       "last_changed_at": "2026-12-29T18:51:21+00:00",
       "last_status": "ok"
@@ -6493,7 +6493,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:23+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:04+00:00",
+      "last_checked_at": "2026-12-30T13:03:01+00:00",
       "first_seen_at": "2026-12-29T18:51:23+00:00",
       "last_changed_at": "2026-12-29T18:51:23+00:00",
       "last_status": "ok"
@@ -6504,7 +6504,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:25+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:07+00:00",
+      "last_checked_at": "2026-12-30T13:03:03+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6514,7 +6514,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:27+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:09+00:00",
+      "last_checked_at": "2026-12-30T13:03:06+00:00",
       "first_seen_at": "2026-12-29T18:51:27+00:00",
       "last_changed_at": "2026-12-29T18:51:27+00:00",
       "last_status": "ok"
@@ -6525,7 +6525,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:28+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:13+00:00",
+      "last_checked_at": "2026-12-30T13:03:08+00:00",
       "first_seen_at": "2026-12-29T18:51:28+00:00",
       "last_changed_at": "2026-12-29T18:51:28+00:00",
       "last_status": "ok"
@@ -6536,7 +6536,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:30+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:16+00:00",
+      "last_checked_at": "2026-12-30T13:03:10+00:00",
       "first_seen_at": "2026-12-29T18:51:30+00:00",
       "last_changed_at": "2026-12-29T18:51:30+00:00",
       "last_status": "ok"
@@ -6547,7 +6547,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:34+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:20+00:00",
+      "last_checked_at": "2026-12-30T13:03:15+00:00",
       "first_seen_at": "2026-12-29T18:51:34+00:00",
       "last_changed_at": "2026-12-29T18:51:34+00:00",
       "last_status": "ok"
@@ -6558,7 +6558,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:37+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:24+00:00",
+      "last_checked_at": "2026-12-30T13:03:18+00:00",
       "first_seen_at": "2026-12-29T18:51:37+00:00",
       "last_changed_at": "2026-12-29T18:51:37+00:00",
       "last_status": "ok"
@@ -6569,7 +6569,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:41+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:29+00:00",
+      "last_checked_at": "2026-12-30T13:03:24+00:00",
       "first_seen_at": "2026-12-29T18:51:41+00:00",
       "last_changed_at": "2026-12-29T18:51:41+00:00",
       "last_status": "ok"
@@ -6580,7 +6580,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:46+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:34+00:00",
+      "last_checked_at": "2026-12-30T13:03:29+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6590,7 +6590,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:49+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:38+00:00",
+      "last_checked_at": "2026-12-30T13:03:33+00:00",
       "first_seen_at": "2026-12-29T18:51:49+00:00",
       "last_changed_at": "2026-12-29T18:51:49+00:00",
       "last_status": "ok"
@@ -6601,7 +6601,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:52+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:42+00:00",
+      "last_checked_at": "2026-12-30T13:03:37+00:00",
       "first_seen_at": "2026-12-29T18:51:52+00:00",
       "last_changed_at": "2026-12-29T18:51:52+00:00",
       "last_status": "ok"
@@ -6612,7 +6612,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:54+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:44+00:00",
+      "last_checked_at": "2026-12-30T13:03:39+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6622,7 +6622,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:51:57+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:48+00:00",
+      "last_checked_at": "2026-12-30T13:03:43+00:00",
       "first_seen_at": "2026-12-29T18:51:57+00:00",
       "last_changed_at": "2026-12-29T18:51:57+00:00",
       "last_status": "ok"
@@ -6633,7 +6633,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:01+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:52+00:00",
+      "last_checked_at": "2026-12-30T13:03:47+00:00",
       "first_seen_at": "2026-12-29T18:52:01+00:00",
       "last_changed_at": "2026-12-29T18:52:01+00:00",
       "last_status": "ok"
@@ -6644,7 +6644,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:03+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:55+00:00",
+      "last_checked_at": "2026-12-30T13:03:50+00:00",
       "first_seen_at": "2026-12-29T18:52:03+00:00",
       "last_changed_at": "2026-12-29T18:52:03+00:00",
       "last_status": "ok"
@@ -6655,7 +6655,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:05+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:51:58+00:00",
+      "last_checked_at": "2026-12-30T13:03:53+00:00",
       "first_seen_at": "2026-12-29T18:52:05+00:00",
       "last_changed_at": "2026-12-29T18:52:05+00:00",
       "last_status": "ok"
@@ -6666,7 +6666,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:08+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:00+00:00",
+      "last_checked_at": "2026-12-30T13:03:56+00:00",
       "first_seen_at": "2026-12-29T18:52:08+00:00",
       "last_changed_at": "2026-12-29T18:52:08+00:00",
       "last_status": "ok"
@@ -6677,7 +6677,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:11+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:04+00:00",
+      "last_checked_at": "2026-12-30T13:04:00+00:00",
       "first_seen_at": "2026-12-29T18:52:11+00:00",
       "last_changed_at": "2026-12-29T18:52:11+00:00",
       "last_status": "ok"
@@ -6688,7 +6688,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:16+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:08+00:00",
+      "last_checked_at": "2026-12-30T13:04:06+00:00",
       "first_seen_at": "2026-12-29T18:52:16+00:00",
       "last_changed_at": "2026-12-29T18:52:16+00:00",
       "last_status": "ok"
@@ -6699,7 +6699,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:18+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:12+00:00",
+      "last_checked_at": "2026-12-30T13:04:09+00:00",
       "first_seen_at": "2026-12-29T18:52:18+00:00",
       "last_changed_at": "2026-12-29T18:52:18+00:00",
       "last_status": "ok"
@@ -6710,7 +6710,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:22+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:16+00:00",
+      "last_checked_at": "2026-12-30T13:04:13+00:00",
       "first_seen_at": "2026-12-29T18:52:22+00:00",
       "last_changed_at": "2026-12-29T18:52:22+00:00",
       "last_status": "ok"
@@ -6721,7 +6721,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:25+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:20+00:00",
+      "last_checked_at": "2026-12-30T13:04:17+00:00",
       "first_seen_at": "2026-12-29T18:52:25+00:00",
       "last_changed_at": "2026-12-29T18:52:25+00:00",
       "last_status": "ok"
@@ -6732,7 +6732,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:31+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:26+00:00",
+      "last_checked_at": "2026-12-30T13:04:23+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: No matching school/date lunch heading on this page"
     },
@@ -6742,7 +6742,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:33+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:29+00:00",
+      "last_checked_at": "2026-12-30T13:04:26+00:00",
       "first_seen_at": "2026-12-29T18:52:33+00:00",
       "last_changed_at": "2026-12-29T18:52:33+00:00",
       "last_status": "ok"
@@ -6753,7 +6753,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:37+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:33+00:00",
+      "last_checked_at": "2026-12-30T13:04:31+00:00",
       "first_seen_at": "2026-12-29T18:52:37+00:00",
       "last_changed_at": "2026-12-29T18:52:37+00:00",
       "last_status": "ok"
@@ -6764,7 +6764,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:37+00:00",
+      "last_checked_at": "2026-12-30T13:04:35+00:00",
       "first_seen_at": "2026-12-29T18:52:40+00:00",
       "last_changed_at": "2026-12-29T18:52:40+00:00",
       "last_status": "ok"
@@ -6775,7 +6775,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:43+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:40+00:00",
+      "last_checked_at": "2026-12-30T13:04:39+00:00",
       "first_seen_at": "2026-12-29T18:52:43+00:00",
       "last_changed_at": "2026-12-29T18:52:43+00:00",
       "last_status": "ok"
@@ -6786,7 +6786,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:47+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:44+00:00",
+      "last_checked_at": "2026-12-30T13:04:43+00:00",
       "last_status": "ok",
       "first_seen_at": "2026-12-30T10:52:44+00:00",
       "last_changed_at": "2026-12-30T10:52:44+00:00"
@@ -6797,7 +6797,7 @@
       "date": "2026-12-31",
       "first_checked_at": "2026-12-29T18:52:51+00:00",
       "change_count": 0,
-      "last_checked_at": "2026-12-30T10:52:48+00:00",
+      "last_checked_at": "2026-12-30T13:04:47+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     }
