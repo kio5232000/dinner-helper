@@ -1,0 +1,41 @@
+{
+  "source": "school_website",
+  "source_url": "https://www.rdjh.tn.edu.tw/index.php?period=2026-12-31",
+  "retrieved_at": "2026-12-31T03:08:12+00:00",
+  "first_seen_at": "2026-12-31T03:08:12+00:00",
+  "last_changed_at": "2026-12-31T03:08:12+00:00",
+  "revision_count": 0,
+  "menu_fingerprint": "430ded0b00c0dad8c2971a367575198ba963346ed6fa2317c13302fea71bf0e2",
+  "menu_options": [],
+  "menu_scope_note": "",
+  "date": "2026-12-31",
+  "school_code": "114501",
+  "school_name": "市立仁德國中",
+  "dishes": [
+    {
+      "name": "小米飯",
+      "category": "主食",
+      "photo_url": null
+    },
+    {
+      "name": "紫蘇梅雞",
+      "category": "主菜",
+      "photo_url": null
+    },
+    {
+      "name": "豆薯炒蛋",
+      "category": "副菜",
+      "photo_url": null
+    },
+    {
+      "name": "黑葉白菜",
+      "category": "蔬菜",
+      "photo_url": null
+    },
+    {
+      "name": "玉米清湯",
+      "category": "湯品",
+      "photo_url": null
+    }
+  ]
+}
