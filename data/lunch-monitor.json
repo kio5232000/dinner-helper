@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Taipei",
-  "checked_at": "2027-01-01T11:14:54+00:00",
+  "checked_at": "2027-01-01T13:54:38+00:00",
   "note": "first_seen_at is earliest OUR SYSTEM observed; not the school's publication time",
   "observations": {
     "114758:2026-12-11": {
@@ -6456,7 +6456,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:07+00:00",
+      "last_checked_at": "2027-01-01T13:52:44+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6466,7 +6466,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:26+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:10+00:00",
+      "last_checked_at": "2027-01-01T13:52:46+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6476,7 +6476,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:28+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:13+00:00",
+      "last_checked_at": "2027-01-01T13:52:49+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6486,7 +6486,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:31+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:17+00:00",
+      "last_checked_at": "2027-01-01T13:52:53+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6496,7 +6496,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:32+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:19+00:00",
+      "last_checked_at": "2027-01-01T13:52:56+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6506,7 +6506,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:33+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:22+00:00",
+      "last_checked_at": "2027-01-01T13:52:58+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6516,7 +6516,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:38+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:27+00:00",
+      "last_checked_at": "2027-01-01T13:53:02+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6526,7 +6526,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:30+00:00",
+      "last_checked_at": "2027-01-01T13:53:05+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6536,7 +6536,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:44+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:35+00:00",
+      "last_checked_at": "2027-01-01T13:53:11+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6546,7 +6546,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:48+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:40+00:00",
+      "last_checked_at": "2027-01-01T13:53:15+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6556,7 +6556,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:51+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:43+00:00",
+      "last_checked_at": "2027-01-01T13:53:19+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6566,7 +6566,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:54+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:46+00:00",
+      "last_checked_at": "2027-01-01T13:53:22+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6576,7 +6576,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:56+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:49+00:00",
+      "last_checked_at": "2027-01-01T13:53:25+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6586,7 +6586,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:46:59+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:52+00:00",
+      "last_checked_at": "2027-01-01T13:53:29+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6596,7 +6596,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:02+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:56+00:00",
+      "last_checked_at": "2027-01-01T13:53:33+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6606,7 +6606,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:04+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:13:59+00:00",
+      "last_checked_at": "2027-01-01T13:53:36+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6616,7 +6616,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:06+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:02+00:00",
+      "last_checked_at": "2027-01-01T13:53:39+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6626,7 +6626,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:08+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:05+00:00",
+      "last_checked_at": "2027-01-01T13:53:42+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6636,7 +6636,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:11+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:08+00:00",
+      "last_checked_at": "2027-01-01T13:53:46+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6646,7 +6646,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:15+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:13+00:00",
+      "last_checked_at": "2027-01-01T13:53:51+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6656,7 +6656,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:17+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:15+00:00",
+      "last_checked_at": "2027-01-01T13:53:55+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6666,7 +6666,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:21+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:19+00:00",
+      "last_checked_at": "2027-01-01T13:53:59+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6676,7 +6676,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:24+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:23+00:00",
+      "last_checked_at": "2027-01-01T13:54:03+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6686,7 +6686,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:28+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:29+00:00",
+      "last_checked_at": "2027-01-01T13:54:08+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: No matching school/date lunch heading on this page"
     },
@@ -6696,7 +6696,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:31+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:32+00:00",
+      "last_checked_at": "2027-01-01T13:54:11+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6706,7 +6706,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:34+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:36+00:00",
+      "last_checked_at": "2027-01-01T13:54:16+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6716,7 +6716,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:37+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:39+00:00",
+      "last_checked_at": "2027-01-01T13:54:21+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6726,7 +6726,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:40+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:42+00:00",
+      "last_checked_at": "2027-01-01T13:54:24+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6736,7 +6736,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:43+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:47+00:00",
+      "last_checked_at": "2027-01-01T13:54:29+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     },
@@ -6746,7 +6746,7 @@
       "date": "2027-01-02",
       "first_checked_at": "2026-12-31T18:47:47+00:00",
       "change_count": 0,
-      "last_checked_at": "2027-01-01T11:14:50+00:00",
+      "last_checked_at": "2027-01-01T13:54:33+00:00",
       "last_status": "unavailable",
       "last_error": "ValueError: Incomplete menu: neither image cards nor dated text lunch block were valid"
     }
