@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Taipei",
-  "generated_at": "2027-01-01T07:40:22+00:00",
+  "generated_at": "2027-01-01T11:14:55+00:00",
   "target_date": "2027-01-01",
   "pilot_schools": 30,
   "current_and_next": {
@@ -11,14 +11,14 @@
       "available_codes": [
         "114768"
       ],
-      "checked_for_date": true
+      "checked_for_date": false
     },
     "2027-01-02": {
       "school_count": 30,
       "available": 0,
       "unavailable": 30,
       "available_codes": [],
-      "checked_for_date": false
+      "checked_for_date": true
     }
   },
   "recent_school_days": [
